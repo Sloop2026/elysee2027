@@ -1,0 +1,396 @@
+{
+  "meta": {
+    "lastUpdated": "2026-12-03T15:00:00Z",
+    "displayDateEn": "December 3, 2026",
+    "displayDateFr": "3 décembre 2026",
+    "electionRound1": "2027-04-18",
+    "electionRound2": "2027-05-02",
+    "sources": ["Ifop-Fiducial", "OpinionWay", "Cluster17", "Harris Interactive"]
+  },
+  "institutes": [
+    { "id": "ifop", "name": "Ifop-Fiducial", "datesEn": "Nov 27–30, 2026", "datesFr": "27–30 nov. 2026", "sample": 1694 },
+    { "id": "opinionway", "name": "OpinionWay", "datesEn": "Nov 25–26, 2026", "datesFr": "25–26 nov. 2026", "sample": 912 },
+    { "id": "cluster17", "name": "Cluster17", "datesEn": "Nov 24–26, 2026", "datesFr": "24–26 nov. 2026", "sample": 1534 },
+    { "id": "harris", "name": "Harris Interactive", "datesEn": "Nov 18–19, 2026", "datesFr": "18–19 nov. 2026", "sample": 2088 }
+  ],
+  "scenarios": [
+    {
+      "id": "fragmented",
+      "titleEn": "Fragmented Baseline (All Declared Contenders)",
+      "titleFr": "Scénario Fragmenté de Référence",
+      "descEn": "Center and traditional right remain split across Lisnard, Philippe, Retailleau, and Attal.",
+      "descFr": "Le centre et la droite restent divisés entre Lisnard, Philippe, Retailleau et Attal.",
+      "bars": [
+        { "id": "lepen", "name": "Marine Le Pen", "party": "RN", "color": "#1e3a8a", "score": 34.5, "range": "28.5% – 35%" },
+        { "id": "melenchon", "name": "Jean-Luc Mélenchon", "party": "LFI", "color": "#dc2626", "score": 17.5, "range": "16% – 21%" },
+        { "id": "lisnard", "name": "David Lisnard", "party": "Nouvelle Énergie", "color": "#0284c7", "score": 15.0, "range": "10% – 15%" },
+        { "id": "glucksmann", "name": "Raphaël Glucksmann", "party": "Place Publique", "color": "#e11d48", "score": 8.0, "range": "8% – 11%" },
+        { "id": "philippe", "name": "Édouard Philippe", "party": "Horizons", "color": "#2563eb", "score": 8.0, "range": "7% – 10%" },
+        { "id": "attal", "name": "Gabriel Attal", "party": "Renaissance", "color": "#f59e0b", "score": 3.5, "range": "2% – 5%" },
+        { "id": "retailleau", "name": "Bruno Retailleau", "party": "LR", "color": "#1d4ed8", "score": 3.0, "range": "3% – 5.5%" },
+        { "id": "zemmour", "name": "Éric Zemmour", "party": "Reconquête", "color": "#312e81", "score": 2.0, "range": "2% – 4%" },
+        { "id": "tondelier", "name": "Marine Tondelier", "party": "Les Écologistes", "color": "#16a34a", "score": 2.0, "range": "1% – 2%" },
+        { "id": "villepin", "name": "Dominique de Villepin", "party": "Indépendant", "color": "#64748b", "score": 2.0, "range": "1% – 3%" }
+      ]
+    },
+    {
+      "id": "lisnard-unified",
+      "titleEn": "Unified Center-Right Behind David Lisnard",
+      "titleFr": "Union Centre-Droite derrière David Lisnard",
+      "descEn": "Ifop-Fiducial Dec 1 test: Lisnard runs as sole center-right nominee (no Philippe, Attal, or Retailleau) and overtakes Mélenchon for 2nd place.",
+      "descFr": "Test Ifop-Fiducial du 1er déc. : Lisnard candidat unique de la droite et du centre dépasse Mélenchon pour le 2nd tour.",
+      "bars": [
+        { "id": "lepen", "name": "Marine Le Pen", "party": "RN", "color": "#1e3a8a", "score": 34.0, "range": "33% – 34%" },
+        { "id": "lisnard", "name": "David Lisnard", "party": "Nouvelle Énergie / LR / Centre", "color": "#0284c7", "score": 22.0, "range": "18% – 22%" },
+        { "id": "melenchon", "name": "Jean-Luc Mélenchon", "party": "LFI", "color": "#dc2626", "score": 20.0, "range": "20% – 22%" },
+        { "id": "glucksmann", "name": "Raphaël Glucksmann", "party": "Place Publique", "color": "#e11d48", "score": 11.0, "range": "10% – 12%" },
+        { "id": "zemmour", "name": "Éric Zemmour", "party": "Reconquête", "color": "#312e81", "score": 3.0, "range": "2% – 3%" },
+        { "id": "tondelier", "name": "Marine Tondelier", "party": "Les Écologistes", "color": "#16a34a", "score": 3.0, "range": "2% – 3%" }
+      ]
+    },
+    {
+      "id": "philippe-unified",
+      "titleEn": "Unified Center-Right Behind Édouard Philippe",
+      "titleFr": "Union Centre-Droite derrière Édouard Philippe",
+      "descEn": "Philippe acts as sole center-right standard-bearer without Lisnard, Retailleau, or Attal.",
+      "descFr": "Édouard Philippe porte seul les couleurs du centre et de la droite républicaine.",
+      "bars": [
+        { "id": "lepen", "name": "Marine Le Pen", "party": "RN", "color": "#1e3a8a", "score": 36.0, "range": "35% – 36%" },
+        { "id": "melenchon", "name": "Jean-Luc Mélenchon", "party": "LFI", "color": "#dc2626", "score": 20.0, "range": "20% – 21%" },
+        { "id": "philippe", "name": "Édouard Philippe", "party": "Horizons / Bloc Central", "color": "#2563eb", "score": 19.0, "range": "18% – 19%" },
+        { "id": "glucksmann", "name": "Raphaël Glucksmann", "party": "Place Publique", "color": "#e11d48", "score": 11.5, "range": "10% – 12%" },
+        { "id": "zemmour", "name": "Éric Zemmour", "party": "Reconquête", "color": "#312e81", "score": 4.0, "range": "3% – 4%" }
+      ]
+    },
+    {
+      "id": "left-consolidated",
+      "titleEn": "Consolidated Center-Left Behind Glucksmann",
+      "titleFr": "Gauche Réformiste Consolidée derrière Glucksmann",
+      "descEn": "Following Karim Bouamrane's Dec 3 withdrawal and endorsement, minor social-democratic and green factions rally behind Glucksmann.",
+      "descFr": "Après le retrait de Karim Bouamrane le 3 déc., les sociaux-démocrates et une partie des écologistes se rassemblent.",
+      "bars": [
+        { "id": "lepen", "name": "Marine Le Pen", "party": "RN", "color": "#1e3a8a", "score": 34.0, "range": "33% – 35%" },
+        { "id": "melenchon", "name": "Jean-Luc Mélenchon", "party": "LFI", "color": "#dc2626", "score": 20.5, "range": "20% – 22%" },
+        { "id": "glucksmann", "name": "Raphaël Glucksmann", "party": "Place Publique / PS / LE", "color": "#e11d48", "score": 15.5, "range": "13% – 17%" },
+        { "id": "lisnard", "name": "David Lisnard", "party": "Nouvelle Énergie", "color": "#0284c7", "score": 14.0, "range": "12% – 15%" },
+        { "id": "philippe", "name": "Édouard Philippe", "party": "Horizons", "color": "#2563eb", "score": 8.0, "range": "7% – 9%" }
+      ]
+    }
+  ],
+  "pollTable": [
+    { "candidate": "Marine Le Pen", "party": "RN", "ifop": "34% – 35%", "opinionway": "33%", "cluster17": "28.5% – 29%", "harris": "31%" },
+    { "candidate": "Jean-Luc Mélenchon", "party": "LFI", "ifop": "17% – 17.5%", "opinionway": "16%", "cluster17": "20% – 21%", "harris": "18% – 19%" },
+    { "candidate": "David Lisnard", "party": "Nouvelle Énergie", "ifop": "15%", "opinionway": "11% – 12%", "cluster17": "10% – 11%", "harris": "11%" },
+    { "candidate": "Raphaël Glucksmann", "party": "Place Publique", "ifop": "8%", "opinionway": "10%", "cluster17": "9% – 10%", "harris": "11%" },
+    { "candidate": "Édouard Philippe", "party": "Horizons", "ifop": "8%", "opinionway": "7% – 8%", "cluster17": "8% – 8.5%", "harris": "9% – 10%" },
+    { "candidate": "Bruno Retailleau", "party": "LR", "ifop": "3%", "opinionway": "4%", "cluster17": "5% – 5.5%", "harris": "4%" },
+    { "candidate": "Gabriel Attal", "party": "Renaissance", "ifop": "3% – 3.5%", "opinionway": "4% – 5%", "cluster17": "2% – 2.5%", "harris": "4%" },
+    { "candidate": "Éric Zemmour", "party": "Reconquête", "ifop": "2%", "opinionway": "3%", "cluster17": "2% – 2.5%", "harris": "4%" },
+    { "candidate": "Marine Tondelier", "party": "Les Écologistes", "ifop": "2%", "opinionway": "1% – 2%", "cluster17": "2%", "harris": "1% – 2%" },
+    { "candidate": "Dominique de Villepin", "party": "Indépendant", "ifop": "2%", "opinionway": "2% – 3%", "cluster17": "3%", "harris": "1% – 2%" }
+  ],
+  "runoffs": [
+    {
+      "id": "lisnard",
+      "opponent": "David Lisnard",
+      "party": "Nouvelle Énergie (Right)",
+      "lePenIfop": 53,
+      "oppIfop": 47,
+      "lePenOw": 55,
+      "oppOw": 45,
+      "noteEn": "Closest challenger tested; retains conservative base while drawing reluctant center voters.",
+      "noteFr": "Adversaire le plus compétitif testé ; retient l'électorat conservateur et attire une partie du centre."
+    },
+    {
+      "id": "philippe",
+      "opponent": "Édouard Philippe",
+      "party": "Horizons (Center-Right)",
+      "lePenIfop": 57,
+      "oppIfop": 43,
+      "lePenOw": 59,
+      "oppOw": 41,
+      "noteEn": "Down 5–6 runoff points since August 2026 amid center-right fragmentation.",
+      "noteFr": "En recul de 5 à 6 points depuis août 2026 sur fond de fragmentation du bloc central."
+    },
+    {
+      "id": "glucksmann",
+      "opponent": "Raphaël Glucksmann",
+      "party": "Place Publique (Center-Left)",
+      "lePenIfop": 59,
+      "oppIfop": 41,
+      "lePenOw": 58,
+      "oppOw": 42,
+      "noteEn": "Boosted by Dec 3 Karim Bouamrane endorsement, though center-right abstention remains high.",
+      "noteFr": "Soutenu par le ralliement de Karim Bouamrane le 3 déc., mais forte abstention de la droite."
+    },
+    {
+      "id": "attal",
+      "opponent": "Gabriel Attal",
+      "party": "Renaissance (Center)",
+      "lePenIfop": 60,
+      "oppIfop": 40,
+      "lePenOw": null,
+      "oppOw": null,
+      "noteEn": "Struggles to rally left-wing and traditional conservative voters in a head-to-head runoff.",
+      "noteFr": "Peine à rassembler au-delà du socle macroniste dans un duel de second tour."
+    },
+    {
+      "id": "retailleau",
+      "opponent": "Bruno Retailleau",
+      "party": "Les Républicains (LR)",
+      "lePenIfop": 61,
+      "oppIfop": 39,
+      "lePenOw": null,
+      "oppOw": null,
+      "noteEn": "Overtaken by David Lisnard on the liberal-conservative right.",
+      "noteFr": "Dépassé par David Lisnard sur le terrain de la droite libérale et conservatrice."
+    },
+    {
+      "id": "melenchon",
+      "opponent": "Jean-Luc Mélenchon",
+      "party": "La France Insoumise (LFI)",
+      "lePenIfop": 68,
+      "oppIfop": 32,
+      "lePenOw": 69,
+      "oppOw": 31,
+      "noteEn": "Highest second-round rejection rate; massive abstention or transfer to Le Pen from center-right voters.",
+      "noteFr": "Taux de rejet le plus élevé au second tour ; fort report ou abstention de l'électorat modéré."
+    }
+  ],
+  "candidates": [
+    {
+      "id": "lepen",
+      "initials": "MLP",
+      "name": "Marine Le Pen",
+      "party": "Rassemblement National (RN)",
+      "bloc": "far-right",
+      "x": 28,
+      "y": 82,
+      "color": "#1e3a8a",
+      "pollAvg": "33.5%",
+      "statusEn": "Frontrunner — Leads all 1st & 2nd round polls",
+      "statusFr": "Favorite — En tête de tous les sondages de 1er et 2nd tours",
+      "bioEn": "Three-time presidential contender and RN parliamentary leader campaigning on national priority, purchasing power, and strict immigration referendums.",
+      "bioFr": "Trois fois candidate à la présidentielle et présidente du groupe RN à l'Assemblée, axant sa campagne sur la priorité nationale, le pouvoir d'achat et l'immigration.",
+      "pillarsEn": ["Constitutional referendum on immigration & national priority", "VAT cuts on energy and essential goods", "Protectionist industrial reshoring & nuclear expansion"],
+      "pillarsFr": ["Référendum constitutionnel sur l'immigration et la priorité nationale", "Baisse de la TVA sur l'énergie et les produits de première nécessité", "Protectionnisme industriel et relance du nucléaire"]
+    },
+    {
+      "id": "melenchon",
+      "initials": "JLM",
+      "name": "Jean-Luc Mélenchon",
+      "party": "La France Insoumise (LFI)",
+      "bloc": "left",
+      "x": -78,
+      "y": -55,
+      "color": "#dc2626",
+      "pollAvg": "18.0%",
+      "statusEn": "2nd Place in Baseline Polls",
+      "statusFr": "2e place dans les scénarios fragmentés",
+      "bioEn": "Founder of La France Insoumise advocating a Sixth Republic, wealth taxation, price freezes on essentials, and lowering the retirement age back to 60.",
+      "bioFr": "Fondateur de La France Insoumise prônant une VIe République, la taxation des superprofits, le blocage des prix et la retraite à 60 ans.",
+      "pillarsEn": ["Sixth Republic constituent assembly", "Retirement at 60 & €1,600 net minimum wage", "Ecological planning & wealth tax reinstatement (ISF)"],
+      "pillarsFr": ["Assemblée constituante pour une VIe République", "Retraite à 60 ans et SMIC à 1 600 € net", "Planification écologique et rétablissement de l'ISF"]
+    },
+    {
+      "id": "lisnard",
+      "initials": "DL",
+      "name": "David Lisnard",
+      "party": "Nouvelle Énergie",
+      "bloc": "right",
+      "x": 74,
+      "y": 38,
+      "color": "#0284c7",
+      "pollAvg": "15.0% (22% unified)",
+      "statusEn": "Surging Challenger — Top 2nd-round performer vs Le Pen",
+      "statusFr": "Dynamique en forte hausse — Meilleur adversaire face à Le Pen",
+      "bioEn": "Mayor of Cannes and head of Nouvelle Énergie combining aggressive economic liberalism (€200B spending cuts) with firm stances on security and border control.",
+      "bioFr": "Maire de Cannes et président de Nouvelle Énergie alliant libéralisme économique assumé (200 Md€ d'économies) et fermeté régalienne.",
+      "pillarsEn": ["€200B annual public spending cut & 400,000 fewer civil servants", "Capitalization pension pillar & flat-tax simplification", "Strict migration quotas & judicial sentence enforcement"],
+      "pillarsFr": ["200 Md€ d'économies annuelles et réduction de 400 000 postes publics", "Dose de retraite par capitalisation et baisse des impôts de production", "Quotas migratoires stricts et exécution intégrale des peines"]
+    },
+    {
+      "id": "glucksmann",
+      "initials": "RG",
+      "name": "Raphaël Glucksmann",
+      "party": "Place Publique",
+      "bloc": "left",
+      "x": -35,
+      "y": -32,
+      "color": "#e11d48",
+      "pollAvg": "9.5%",
+      "statusEn": "Backed by Karim Bouamrane (Dec 3, 2026)",
+      "statusFr": "Soutenu par Karim Bouamrane (3 déc. 2026)",
+      "bioEn": "MEP and Place Publique co-founder championing European strategic autonomy, ecological transition, and a social-democratic alternative outside LFI.",
+      "bioFr": "Député européen et cofondateur de Place Publique défendant la souveraineté européenne, l'écologie sociale et une gauche réformiste autonome.",
+      "pillarsEn": ["European defense & common industrial debt", "Repeal of 2023 pension reform & progressive wealth tax", "Massive green infrastructure & public school reinvestment"],
+      "pillarsFr": ["Défense européenne et emprunt industriel commun", "Abrogation de la réforme des retraites et fiscalité progressive", "Investissement massif dans l'école publique et la transition verte"]
+    },
+    {
+      "id": "philippe",
+      "initials": "EP",
+      "name": "Édouard Philippe",
+      "party": "Horizons",
+      "bloc": "center",
+      "x": 38,
+      "y": -8,
+      "color": "#2563eb",
+      "pollAvg": "8.0%",
+      "statusEn": "Center-Right Contender — Under pressure from Lisnard surge",
+      "statusFr": "Candidat Horizons — Sous pression face à la percée de Lisnard",
+      "bioEn": "Former Prime Minister (2017–2020) and Mayor of Le Havre running on fiscal discipline, gradual pension age adjustments, and institutional stability.",
+      "bioFr": "Ancien Premier ministre (2017–2020) et maire du Havre misant sur le redressement des comptes publics et la stabilité institutionnelle.",
+      "pillarsEn": ["Strict deficit reduction below 3% GDP without tax hikes", "Gradual work-duration adjustments to fund pensions", "Decentralization & municipal empowerment"],
+      "pillarsFr": ["Retour du déficit sous 3 % du PIB sans hausse d'impôts", "Allongement progressif de la durée de cotisation", "Acte majeur de décentralisation"]
+    },
+    {
+      "id": "attal",
+      "initials": "GA",
+      "name": "Gabriel Attal",
+      "party": "Renaissance",
+      "bloc": "center",
+      "x": 22,
+      "y": -18,
+      "color": "#f59e0b",
+      "pollAvg": "3.5%",
+      "statusEn": "Renaissance Leader",
+      "statusFr": "Chef de file Renaissance",
+      "bioEn": "Former Prime Minister and Renaissance secretary-general focusing on work incentives, youth authority in schools, and pro-business continuity.",
+      "bioFr": "Ancien Premier ministre et secrétaire général de Renaissance axant son discours sur la valeur travail, l'autorité à l'école et l'attractivité économique.",
+      "pillarsEn": ["Payroll tax relief for middle-income workers", "Mandatory school uniforms & strict juvenile accountability", "AI and tech-sovereignty investment"],
+      "pillarsFr": ["Désmicardisation et baisse des cotisations sur le travail", "Autorité à l'école et responsabilisation des mineurs", "Plan d'investissement IA et souveraineté numérique"]
+    },
+    {
+      "id": "retailleau",
+      "initials": "BR",
+      "name": "Bruno Retailleau",
+      "party": "Les Républicains (LR)",
+      "bloc": "right",
+      "x": 58,
+      "y": 55,
+      "color": "#1d4ed8",
+      "pollAvg": "3.5%",
+      "statusEn": "LR Standard-Bearer",
+      "statusFr": "Représentant Les Républicains",
+      "bioEn": "Conservative figure emphasizing law-and-order enforcement, border sovereignty, and traditional family values.",
+      "bioFr": "Figure conservatrice mettant en avant l'autorité de l'État, la fermeté migratoire et la défense de la ruralité.",
+      "pillarsEn": ["Zero-tolerance policing & minimum prison sentences", "End automatic birthright citizenship (droit du sol)", "Support for agriculture & nuclear energy"],
+      "pillarsFr": ["Tolérance zéro et peines planchers", "Suppression du droit du sol automatique", "Défense de l'agriculture française et du nucléaire"]
+    },
+    {
+      "id": "zemmour",
+      "initials": "EZ",
+      "name": "Éric Zemmour",
+      "party": "Reconquête",
+      "bloc": "far-right",
+      "x": 65,
+      "y": 90,
+      "color": "#312e81",
+      "pollAvg": "2.5%",
+      "statusEn": "Identitarian Right",
+      "statusFr": "Droite identitaire",
+      "bioEn": "Reconquête president advocating zero net immigration, cultural assimilation, and free-market deregulation.",
+      "bioFr": "Président de Reconquête prônant l'immigration zéro, l'assimilation culturelle et la baisse des prélèvements obligatoires.",
+      "pillarsEn": ["Zero net immigration & remigration policies", "Abolition of inheritance tax on family businesses", "Strict cultural assimilation in education"],
+      "pillarsFr": ["Immigration zéro et remigration", "Suppression des droits de succession sur la transmission", "Assimilation culturelle à l'école"]
+    },
+    {
+      "id": "tondelier",
+      "initials": "MT",
+      "name": "Marine Tondelier",
+      "party": "Les Écologistes",
+      "bloc": "left",
+      "x": -62,
+      "y": -68,
+      "color": "#16a34a",
+      "pollAvg": "2.0%",
+      "statusEn": "Open to left-wing primary / alliance",
+      "statusFr": "Ouverte à une candidature commune à gauche",
+      "bioEn": "National secretary of Les Écologistes prioritizing climate adaptation, renewable energy, and left-wing unity.",
+      "bioFr": "Secrétaire nationale des Écologistes priorisant l'adaptation climatique, les énergies renouvelables et l'union de la gauche.",
+      "pillarsEn": ["100% renewable electricity transition & thermal renovation", "Green wealth tax & public transport expansion", "Pesticide phase-out & agro-ecology transition"],
+      "pillarsFr": ["Transition vers 100 % d'énergies renouvelables et rénovation thermique", "ISF climatique et gratuité ciblée des transports", "Sortie des pesticides et soutien à l'agroécologie"]
+    },
+    {
+      "id": "villepin",
+      "initials": "DV",
+      "name": "Dominique de Villepin",
+      "party": "Indépendant (Gaullist)",
+      "bloc": "center",
+      "x": -12,
+      "y": 15,
+      "color": "#64748b",
+      "pollAvg": "2.0%",
+      "statusEn": "Declared Nov 20, 2026",
+      "statusFr": "Candidat déclaré le 20 nov. 2026",
+      "bioEn": "Former Prime Minister (2005–2007) running an independent neo-Gaullist campaign centered on diplomatic independence and national cohesion.",
+      "bioFr": "Ancien Premier ministre (2005–2007) menant une campagne néo-gaulliste indépendante axée sur la diplomatie et la cohésion nationale.",
+      "pillarsEn": ["Non-aligned French diplomacy & UN multilateralism", "Social dialogue & republican secularism without division", "Strategic sovereign investment fund"],
+      "pillarsFr": ["Diplomatie d'équilibre et indépendance stratégique", "Dialogue social et laïcité d'apaisement", "Fonds souverain d'investissement stratégique"]
+    }
+  ],
+  "news": [
+    {
+      "id": "n1",
+      "dateEn": "Dec 3, 2026",
+      "dateFr": "3 déc. 2026",
+      "source": "AFP / Le Monde",
+      "titleEn": "Karim Bouamrane withdraws from presidential race and endorses Raphaël Glucksmann",
+      "titleFr": "Karim Bouamrane retire sa candidature et rallie Raphaël Glucksmann",
+      "summaryEn": "Saint-Ouen mayor Karim Bouamrane stepped aside on December 3 to back Place Publique MEP Raphaël Glucksmann, consolidating the non-LFI social-democratic camp.",
+      "summaryFr": "Le maire de Saint-Ouen Karim Bouamrane a annoncé le 3 décembre le retrait de sa candidature au profit de Raphaël Glucksmann afin d'éviter l'émiettement de la gauche réformiste."
+    },
+    {
+      "id": "n2",
+      "dateEn": "Dec 1, 2026",
+      "dateFr": "1er déc. 2026",
+      "source": "Ifop-Fiducial / LCI / Le Figaro",
+      "titleEn": "David Lisnard surges to 15% in baseline and 22% as sole center-right candidate",
+      "titleFr": "Percée de David Lisnard à 15 % (et 22 % en candidat unique de la droite et du centre)",
+      "summaryEn": "An Ifop-Fiducial poll released December 1 shows Cannes Mayor David Lisnard overtaking Édouard Philippe and reaching the runoff if the center-right unites behind him.",
+      "summaryFr": "Le sondage Ifop-Fiducial publié le 1er décembre place le maire de Cannes devant Édouard Philippe et le qualifie au second tour en cas de candidature unique."
+    },
+    {
+      "id": "n3",
+      "dateEn": "Nov 20, 2026",
+      "dateFr": "20 nov. 2026",
+      "source": "France Info",
+      "titleEn": "Dominique de Villepin officially enters the 2027 presidential race",
+      "titleFr": "Dominique de Villepin officialise sa candidature à l'élection présidentielle",
+      "summaryEn": "Former Prime Minister Dominique de Villepin launched an independent Gaullist candidacy focused on foreign policy autonomy and social cohesion.",
+      "summaryFr": "L'ancien Premier ministre a lancé sa candidature indépendante sous la bannière gaulliste, centrée sur la diplomatie et la concorde nationale."
+    }
+  ],
+  "factChecks": [
+    {
+      "id": "fc1",
+      "dateEn": "Dec 2, 2026",
+      "dateFr": "2 déc. 2026",
+      "verdict": "CONTEXT",
+      "claimEn": "\"David Lisnard already leads Jean-Luc Mélenchon in all first-round polls.\"",
+      "claimFr": "« David Lisnard devance déjà Jean-Luc Mélenchon dans tous les sondages de 1er tour. »",
+      "analysisEn": "Needs context: Lisnard overtakes Mélenchon (22% vs 20%) ONLY in Ifop's hypothetical scenario where Philippe, Attal, and Retailleau withdraw. In multi-candidate baseline polls, Mélenchon still leads Lisnard (16%–21% vs 10%–15%).",
+      "analysisFr": "À nuancer : Lisnard ne devance Mélenchon (22 % contre 20 %) que dans l'hypothèse Ifop où Philippe, Attal et Retailleau se retirent. Dans les scénarios à candidatures multiples, Mélenchon reste deuxième (16–21 % contre 10–15 %)."
+    },
+    {
+      "id": "fc2",
+      "dateEn": "Nov 29, 2026",
+      "dateFr": "29 nov. 2026",
+      "verdict": "TRUE",
+      "claimEn": "\"No candidate currently polls above 50% of registered voters in second-round matchups.\"",
+      "claimFr": "« Aucun candidat n'atteint 50 % des inscrits dans les intentions de vote de second tour. »",
+      "analysisEn": "True: Even though Marine Le Pen leads every tested runoff in expressed votes (53% to 69%), high abstention and blank-ballot intentions mean neither finalist commands an outright majority of all registered electors.",
+      "analysisFr": "Vrai : bien que Marine Le Pen l'emporte en suffrages exprimés (53 % à 69 %), le niveau élevé d'abstention et de votes blancs laisse chaque finaliste sous les 50 % des inscrits."
+    },
+    {
+      "id": "fc3",
+      "dateEn": "Nov 25, 2026",
+      "dateFr": "25 nov. 2026",
+      "verdict": "FALSE",
+      "claimEn": "\"The 500 mayor endorsements (parrainages) deadline has already passed.\"",
+      "claimFr": "« La date limite des 500 parrainages d'élus est déjà dépassée. »",
+      "analysisEn": "False: Under French electoral law, the Constitutional Council opens the official parrainages collection window only after the presidential election decree is published in early 2027, closing in March 2027.",
+      "analysisFr": "Faux : conformément au Code électoral, le Conseil constitutionnel n'ouvre la période officielle de recueil des 500 parrainages qu'après publication du décret de convocation début 2027, jusqu'en mars 2027."
+    }
+  ]
+}
