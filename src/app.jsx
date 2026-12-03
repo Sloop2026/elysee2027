@@ -1,0 +1,731 @@
+import React, { useState, useEffect } from 'react';
+import {
+  BarChart3, Compass, Scale, Calendar, Newspaper, CheckCircle2,
+  AlertTriangle, XCircle, Globe, Clock, Users, ArrowRight, ShieldCheck
+} from 'lucide-react';
+
+export default function App() {
+  const [data, setData] = useState(null);
+  const [lang, setLang] = useState('en');
+  const [activeTab, setActiveTab] = useState('polls');
+  const [selectedScenario, setSelectedScenario] = useState('fragmented');
+  const [selectedRunoff, setSelectedRunoff] = useState('lisnard');
+  const [selectedCandidateId, setSelectedCandidateId] = useState('lepen');
+  const [blocFilter, setBlocFilter] = useState('all');
+  const [compareIds, setCompareIds] = useState(['lepen', 'lisnard', 'melenchon']);
+  const [factFilter, setFactFilter] = useState('ALL');
+
+  useEffect(() => {
+    fetch('/data/election-2027.json')
+      .then((res) => res.json())
+      .then((json) => setData(json))
+      .catch((err) => console.error('Failed to load election data:', err));
+  }, []);
+
+  if (!data) {
+    return (
+      <div className="min-h-screen flex items-center justify-center bg-slate-950 text-white">
+        <div className="text-center space-y-2">
+          <div className="text-xl font-bold tracking-tight">ÉLYSÉE 2027</div>
+          <div className="text-sm text-slate-400">Loading observatory data...</div>
+        </div>
+      </div>
+    );
+  }
+
+  const isEn = lang === 'en';
+  const daysLeft = Math.max(
+    0,
+    Math.ceil((new Date(data.meta.electionRound1) - new Date()) / (1000 * 60 * 60 * 24))
+  );
+
+  const scenario = data.scenarios.find((s) => s.id === selectedScenario) || data.scenarios[0];
+  const runoff = data.runoffs.find((r) => r.id === selectedRunoff) || data.runoffs[0];
+  const activeCandidate =
+    data.candidates.find((c) => c.id === selectedCandidateId) || data.candidates[0];
+
+  const filteredCandidates =
+    blocFilter === 'all'
+      ? data.candidates
+      : data.candidates.filter((c) => c.bloc === blocFilter);
+
+  const toggleCompare = (id) => {
+    if (compareIds.includes(id)) {
+      if (compareIds.length > 2) setCompareIds(compareIds.filter((x) => x !== id));
+    } else if (compareIds.length < 4) {
+      setCompareIds([...compareIds, id]);
+    }
+  };
+
+  const tabs = [
+    { id: 'polls', icon: BarChart3, labelEn: 'Polls & Scenarios', labelFr: 'Sondages & Scénarios' },
+    { id: 'compass', icon: Compass, labelEn: 'Candidates & Compass', labelFr: 'Candidats & Boussole' },
+    { id: 'comparator', icon: Scale, labelEn: 'Policy Comparator', labelFr: 'Comparateur' },
+    { id: 'roadmap', icon: Calendar, labelEn: 'Road to Élysée', labelFr: 'Route vers l’Élysée' },
+    { id: 'news', icon: Newspaper, labelEn: 'News & Fact-Check', labelFr: 'Actus & Fact-Check' },
+  ];
+
+  const roadmapSteps = [
+    {
+      dateEn: 'Nov 2026 – Jan 2027',
+      dateFr: 'Nov. 2026 – Janv. 2027',
+      titleEn: 'Primary Debates & Coalition Negotiations',
+      titleFr: 'Négociations d’alliances et candidatures uniques',
+      descEn: 'Center-right (Lisnard, Philippe, Retailleau) and center-left (Glucksmann, Tondelier) weigh consolidation to avoid first-round elimination.',
+      descFr: 'La droite/centre et la gauche réformiste arbitrent d’éventuelles candidatures uniques pour accéder au second tour.',
+      done: false,
+    },
+    {
+      dateEn: 'Feb – Mid-March 2027',
+      dateFr: 'Fév. – Mi-mars 2027',
+      titleEn: '500 Elected Endorsements (Parrainages)',
+      titleFr: 'Recueil des 500 parrainages d’élus',
+      descEn: 'Candidates must gather 500 validated signatures from mayors or MPs across at least 30 departments.',
+      descFr: 'Chaque candidat doit réunir 500 parrainages validés par le Conseil constitutionnel dans au moins 30 départements.',
+      done: false,
+    },
+    {
+      dateEn: 'April 5, 2027',
+      dateFr: '5 avril 2027',
+      titleEn: 'Official Campaign & Equal Airtime Rule',
+      titleFr: 'Ouverture de la campagne officielle (égalité stricte)',
+      descEn: 'ARCOM enforces strict equal broadcast speaking time for all validated presidential candidates.',
+      descFr: 'L’ARCOM applique la règle d’égalité stricte du temps de parole entre tous les candidats officiels.',
+      done: false,
+    },
+    {
+      dateEn: 'April 18, 2027',
+      dateFr: '18 avril 2027',
+      titleEn: 'First Round of the Presidential Election',
+      titleFr: 'Premier tour de l’élection présidentielle',
+      descEn: 'Top two finishers qualify for the decisive runoff two weeks later.',
+      descFr: 'Les deux candidats arrivés en tête se qualifient pour le second tour.',
+      done: false,
+    },
+    {
+      dateEn: 'May 2, 2027',
+      dateFr: '2 mai 2027',
+      titleEn: 'Second-Round Runoff & Presidential Election',
+      titleFr: 'Second tour et élection du Président de la République',
+      descEn: 'Head-to-head runoff deciding France’s next five-year presidential term.',
+      descFr: 'Duel décisif désignant le Président de la République pour un mandat de cinq ans.',
+      done: false,
+    },
+  ];
+
+  return (
+    <div className="min-h-screen bg-slate-50 text-slate-900 font-sans">
+      {/* Header */}
+      <header className="bg-slate-950 text-white border-b border-slate-800 sticky top-0 z-30">
+        <div className="max-w-7xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between gap-3">
+          <div className="flex items-center gap-3">
+            <div className="flex h-8 w-3 rounded overflow-hidden">
+              <span className="w-1 bg-blue-600" />
+              <span className="w-1 bg-white" />
+              <span className="w-1 bg-red-600" />
+            </div>
+            <div>
+              <div className="flex items-center gap-2">
+                <h1 className="text-lg font-extrabold tracking-tight">ÉLYSÉE 2027</h1>
+                <span className="text-[11px] uppercase tracking-wider bg-blue-900/70 text-blue-200 px-2 py-0.5 rounded border border-blue-700/60">
+                  elysee2027.eu
+                </span>
+              </div>
+              <p className="text-xs text-slate-400">
+                {isEn
+                  ? 'French Presidential Election Observatory — Polls, Compass & Policy Tracker'
+                  : 'Observatoire de l’Élection Présidentielle — Sondages, Boussole & Programmes'}
+              </p>
+            </div>
+          </div>
+
+          <div className="flex items-center gap-3">
+            <div className="hidden sm:flex items-center gap-2 text-xs bg-slate-900 border border-slate-800 px-3 py-1.5 rounded-lg text-slate-300">
+              <Clock className="w-3.5 h-3.5 text-blue-400" />
+              <span>
+                {isEn ? `Updated: ${data.meta.displayDateEn}` : `Mis à jour : ${data.meta.displayDateFr}`}
+              </span>
+              <span className="text-slate-600">|</span>
+              <span className="font-semibold text-amber-400">
+                {isEn ? `T-${daysLeft}d` : `J-${daysLeft}`}
+              </span>
+            </div>
+
+            {/* EN / FR Switcher */}
+            <div className="flex items-center bg-slate-900 border border-slate-700 rounded-lg p-0.5 text-xs font-semibold">
+              <button
+                onClick={() => setLang('en')}
+                className={`px-2.5 py-1 rounded-md transition ${
+                  isEn ? 'bg-blue-600 text-white' : 'text-slate-400 hover:text-white'
+                }`}
+              >
+                EN
+              </button>
+              <button
+                onClick={() => setLang('fr')}
+                className={`px-2.5 py-1 rounded-md transition ${
+                  !isEn ? 'bg-blue-600 text-white' : 'text-slate-400 hover:text-white'
+                }`}
+              >
+                FR
+              </button>
+            </div>
+          </div>
+        </div>
+
+        {/* Navigation Tabs */}
+        <nav className="max-w-7xl mx-auto px-4 flex overflow-x-auto gap-1 border-t border-slate-900">
+          {tabs.map((tab) => {
+            const Icon = tab.icon;
+            const active = activeTab === tab.id;
+            return (
+              <button
+                key={tab.id}
+                onClick={() => setActiveTab(tab.id)}
+                className={`flex items-center gap-2 px-4 py-2.5 text-xs sm:text-sm font-medium border-b-2 whitespace-nowrap transition ${
+                  active
+                    ? 'border-blue-500 text-white bg-slate-900/60'
+                    : 'border-transparent text-slate-400 hover:text-slate-200'
+                }`}
+              >
+                <Icon className="w-4 h-4" />
+                {isEn ? tab.labelEn : tab.labelFr}
+              </button>
+            );
+          })}
+        </nav>
+      </header>
+
+      {/* Main Content */}
+      <main className="max-w-7xl mx-auto px-4 py-6 space-y-6">
+        {/* TAB 1: POLLS & SCENARIOS */}
+        {activeTab === 'polls' && (
+          <div className="space-y-6">
+            {/* Multi-Scenario Simulator */}
+            <section className="bg-white rounded-xl border border-slate-200 p-5 shadow-sm">
+              <div className="flex flex-wrap items-center justify-between gap-2 mb-4">
+                <div>
+                  <h2 className="text-lg font-bold">
+                    {isEn
+                      ? 'First-Round Multi-Scenario Hypothesis Simulator'
+                      : 'Simulateur Multi-Scénarios de Premier Tour'}
+                  </h2>
+                  <p className="text-xs text-slate-500">
+                    {isEn ? scenario.descEn : scenario.descFr}
+                  </p>
+                </div>
+                <span className="text-xs bg-slate-100 text-slate-600 px-2.5 py-1 rounded-md font-medium">
+                  {isEn ? '1st Round: April 18, 2027' : '1er Tour : 18 avril 2027'}
+                </span>
+              </div>
+
+              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2 mb-6">
+                {data.scenarios.map((sc) => (
+                  <button
+                    key={sc.id}
+                    onClick={() => setSelectedScenario(sc.id)}
+                    className={`text-left p-3 rounded-lg border text-xs transition ${
+                      selectedScenario === sc.id
+                        ? 'border-blue-600 bg-blue-50/70 text-blue-950 font-semibold shadow-sm'
+                        : 'border-slate-200 hover:border-slate-300 text-slate-700'
+                    }`}
+                  >
+                    {isEn ? sc.titleEn : sc.titleFr}
+                  </button>
+                ))}
+              </div>
+
+              <div className="space-y-3">
+                {scenario.bars.map((bar, idx) => (
+                  <div key={bar.id} className="space-y-1">
+                    <div className="flex justify-between text-xs sm:text-sm">
+                      <div className="flex items-center gap-2">
+                        <span className="font-bold text-slate-800">{bar.name}</span>
+                        <span className="text-xs text-slate-500">({bar.party})</span>
+                        {idx < 2 && (
+                          <span className="text-[10px] font-bold uppercase px-1.5 py-0.5 rounded bg-emerald-100 text-emerald-800">
+                            {isEn ? 'Runoff Qual.' : 'Qualifié 2nd tour'}
+                          </span>
+                        )}
+                      </div>
+                      <div className="font-mono font-bold text-slate-900">
+                        {bar.score.toFixed(1)}%{' '}
+                        <span className="text-xs font-normal text-slate-400">({bar.range})</span>
+                      </div>
+                    </div>
+                    <div className="w-full h-3 bg-slate-100 rounded-full overflow-hidden">
+                      <div
+                        className="h-full rounded-full transition-all duration-500"
+                        style={{ width: `${Math.min(100, bar.score * 2.2)}%`, backgroundColor: bar.color }}
+                      />
+                    </div>
+                  </div>
+                ))}
+              </div>
+            </section>
+
+            {/* Second Round Simulator */}
+            <section className="bg-white rounded-xl border border-slate-200 p-5 shadow-sm">
+              <h2 className="text-lg font-bold mb-1">
+                {isEn
+                  ? 'Second-Round Runoff Matchups vs. Marine Le Pen'
+                  : 'Simulations de Second Tour face à Marine Le Pen'}
+              </h2>
+              <p className="text-xs text-slate-500 mb-4">
+                {isEn
+                  ? 'Select an opponent to compare Ifop-Fiducial (Nov 27–30) and OpinionWay (Nov 25–26) head-to-head projections.'
+                  : 'Sélectionnez un adversaire pour comparer les duels Ifop-Fiducial (27–30 nov.) et OpinionWay (25–26 nov.).'}
+              </p>
+
+              <div className="flex flex-wrap gap-2 mb-5">
+                {data.runoffs.map((r) => (
+                  <button
+                    key={r.id}
+                    onClick={() => setSelectedRunoff(r.id)}
+                    className={`px-3 py-1.5 rounded-lg text-xs font-semibold border transition ${
+                      selectedRunoff === r.id
+                        ? 'bg-slate-900 text-white border-slate-900'
+                        : 'bg-white text-slate-700 border-slate-200 hover:bg-slate-50'
+                    }`}
+                  >
+                    vs. {r.opponent}
+                  </button>
+                ))}
+              </div>
+
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <div className="p-4 rounded-lg bg-slate-50 border border-slate-200">
+                  <div className="text-xs font-semibold text-slate-500 uppercase mb-2">
+                    Ifop-Fiducial (27–30 Nov 2026)
+                  </div>
+                  <div className="flex justify-between text-sm font-bold mb-1.5">
+                    <span className="text-blue-900">Marine Le Pen: {runoff.lePenIfop}%</span>
+                    <span className="text-sky-700">
+                      {runoff.opponent}: {runoff.oppIfop}%
+                    </span>
+                  </div>
+                  <div className="w-full h-4 rounded-full overflow-hidden flex">
+                    <div
+                      className="bg-blue-900 h-full"
+                      style={{ width: `${runoff.lePenIfop}%` }}
+                    />
+                    <div
+                      className="bg-sky-600 h-full"
+                      style={{ width: `${runoff.oppIfop}%` }}
+                    />
+                  </div>
+                </div>
+
+                <div className="p-4 rounded-lg bg-slate-50 border border-slate-200">
+                  <div className="text-xs font-semibold text-slate-500 uppercase mb-2">
+                    OpinionWay (25–26 Nov 2026)
+                  </div>
+                  {runoff.lePenOw ? (
+                    <>
+                      <div className="flex justify-between text-sm font-bold mb-1.5">
+                        <span className="text-blue-900">Marine Le Pen: {runoff.lePenOw}%</span>
+                        <span className="text-sky-700">
+                          {runoff.opponent}: {runoff.oppOw}%
+                        </span>
+                      </div>
+                      <div className="w-full h-4 rounded-full overflow-hidden flex">
+                        <div
+                          className="bg-blue-900 h-full"
+                          style={{ width: `${runoff.lePenOw}%` }}
+                        />
+                        <div
+                          className="bg-sky-600 h-full"
+                          style={{ width: `${runoff.oppOw}%` }}
+                        />
+                      </div>
+                    </>
+                  ) : (
+                    <div className="text-xs text-slate-400 italic py-2">
+                      {isEn
+                        ? 'Matchup not tested in this OpinionWay wave.'
+                        : 'Duel non testé dans cette vague OpinionWay.'}
+                    </div>
+                  )}
+                </div>
+              </div>
+
+              <div className="mt-3 text-xs text-slate-600 bg-blue-50/60 border border-blue-100 rounded-lg p-3">
+                <strong>{isEn ? 'Key Dynamic: ' : 'Dynamique clé : '}</strong>
+                {isEn ? runoff.noteEn : runoff.noteFr}
+              </div>
+            </section>
+
+            {/* Full 4-Poll Table */}
+            <section className="bg-white rounded-xl border border-slate-200 p-5 shadow-sm overflow-x-auto">
+              <h2 className="text-lg font-bold mb-3">
+                {isEn
+                  ? 'Latest Multi-Candidate Polling Matrix (Baseline)'
+                  : 'Tableau Comparatif des Derniers Sondages (Scénario de Référence)'}
+              </h2>
+              <table className="w-full text-left border-collapse text-xs sm:text-sm">
+                <thead>
+                  <tr className="border-b border-slate-200 text-slate-500">
+                    <th className="py-2.5 pr-4">{isEn ? 'Candidate' : 'Candidat'}</th>
+                    <th className="py-2.5 px-3">{isEn ? 'Party' : 'Parti'}</th>
+                    <th className="py-2.5 px-3">Ifop-Fiducial<br /><span className="text-[11px] font-normal">27–30 Nov</span></th>
+                    <th className="py-2.5 px-3">OpinionWay<br /><span className="text-[11px] font-normal">25–26 Nov</span></th>
+                    <th className="py-2.5 px-3">Cluster17<br /><span className="text-[11px] font-normal">24–26 Nov</span></th>
+                    <th className="py-2.5 pl-3">Harris Int.<br /><span className="text-[11px] font-normal">18–19 Nov</span></th>
+                  </tr>
+                </thead>
+                <tbody className="divide-y divide-slate-100">
+                  {data.pollTable.map((row) => (
+                    <tr key={row.candidate} className="hover:bg-slate-50">
+                      <td className="py-2.5 pr-4 font-semibold text-slate-900">{row.candidate}</td>
+                      <td className="py-2.5 px-3 text-slate-500">{row.party}</td>
+                      <td className="py-2.5 px-3 font-mono font-semibold">{row.ifop}</td>
+                      <td className="py-2.5 px-3 font-mono">{row.opinionway}</td>
+                      <td className="py-2.5 px-3 font-mono">{row.cluster17}</td>
+                      <td className="py-2.5 pl-3 font-mono">{row.harris}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </section>
+          </div>
+        )}
+
+        {/* TAB 2: CANDIDATES & COMPASS */}
+        {activeTab === 'compass' && (
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-6">
+            <div className="lg:col-span-7 bg-white rounded-xl border border-slate-200 p-5 shadow-sm">
+              <div className="flex flex-wrap items-center justify-between gap-2 mb-4">
+                <h2 className="text-lg font-bold">
+                  {isEn ? '2027 Interactive Political Compass' : 'Boussole Politique Interactive 2027'}
+                </h2>
+                <div className="flex flex-wrap gap-1 text-xs">
+                  {[
+                    { id: 'all', labelEn: 'All', labelFr: 'Tous' },
+                    { id: 'left', labelEn: 'Left', labelFr: 'Gauche' },
+                    { id: 'center', labelEn: 'Center', labelFr: 'Centre' },
+                    { id: 'right', labelEn: 'Right', labelFr: 'Droite' },
+                    { id: 'far-right', labelEn: 'Nationalist', labelFr: 'Droite Nat.' },
+                  ].map((b) => (
+                    <button
+                      key={b.id}
+                      onClick={() => setBlocFilter(b.id)}
+                      className={`px-2.5 py-1 rounded border ${
+                        blocFilter === b.id
+                          ? 'bg-slate-900 text-white border-slate-900'
+                          : 'bg-white text-slate-600 border-slate-200'
+                      }`}
+                    >
+                      {isEn ? b.labelEn : b.labelFr}
+                    </button>
+                  ))}
+                </div>
+              </div>
+
+              {/* SVG Compass */}
+              <div className="relative aspect-square max-w-md mx-auto bg-slate-50 rounded-xl border border-slate-200 p-4">
+                <svg viewBox="-115 -115 230 230" className="w-full h-full overflow-visible">
+                  <line x1="-100" y1="0" x2="100" y2="0" stroke="#cbd5e1" strokeWidth="1.5" />
+                  <line x1="0" y1="-100" x2="0" y2="100" stroke="#cbd5e1" strokeWidth="1.5" />
+                  <rect x="-100" y="-100" width="200" height="200" fill="none" stroke="#e2e8f0" strokeWidth="1" />
+
+                  <text x="0" y="-104" textAnchor="middle" className="text-[7px] fill-slate-500 font-semibold">
+                    {isEn ? 'AUTHORITY / SOVEREIGNISM' : 'AUTORITÉ / SOUVERAINISME'}
+                  </text>
+                  <text x="0" y="111" textAnchor="middle" className="text-[7px] fill-slate-500 font-semibold">
+                    {isEn ? 'SOCIETAL LIBERALISM / EU' : 'LIBÉRALISME SOCIÉTAL / UE'}
+                  </text>
+                  <text x="-102" y="-4" textAnchor="start" className="text-[7px] fill-slate-500 font-semibold">
+                    {isEn ? 'STATE INTERVENTION' : 'INTERVENTIONNISME'}
+                  </text>
+                  <text x="102" y="-4" textAnchor="end" className="text-[7px] fill-slate-500 font-semibold">
+                    {isEn ? 'FREE MARKET' : 'LIBÉRALISME ÉCO.'}
+                  </text>
+
+                  {filteredCandidates.map((cand) => {
+                    const isSelected = cand.id === activeCandidate.id;
+                    return (
+                      <g
+                        key={cand.id}
+                        transform={`translate(${cand.x}, ${-cand.y})`}
+                        onClick={() => setSelectedCandidateId(cand.id)}
+                        className="cursor-pointer"
+                      >
+                        <circle
+                          r={isSelected ? 13 : 10}
+                          fill={cand.color}
+                          stroke={isSelected ? '#0f172a' : '#ffffff'}
+                          strokeWidth={isSelected ? 2.5 : 1.5}
+                        />
+                        <text
+                          y="3"
+                          textAnchor="middle"
+                          className="text-[6.5px] fill-white font-bold pointer-events-none"
+                        >
+                          {cand.initials}
+                        </text>
+                      </g>
+                    );
+                  })}
+                </svg>
+              </div>
+              <p className="text-center text-xs text-slate-400 mt-2">
+                {isEn
+                  ? 'Click any dot on the compass to inspect the candidate’s profile and platform.'
+                  : 'Cliquez sur un point de la boussole pour afficher la fiche et le programme du candidat.'}
+              </p>
+            </div>
+
+            {/* Candidate Detail Card */}
+            <div className="lg:col-span-5 bg-white rounded-xl border border-slate-200 p-5 shadow-sm flex flex-col justify-between">
+              <div className="space-y-4">
+                <div className="flex items-start justify-between gap-3">
+                  <div>
+                    <span
+                      className="inline-block text-xs font-bold text-white px-2.5 py-0.5 rounded mb-1"
+                      style={{ backgroundColor: activeCandidate.color }}
+                    >
+                      {activeCandidate.party}
+                    </span>
+                    <h3 className="text-xl font-extrabold text-slate-900">{activeCandidate.name}</h3>
+                  </div>
+                  <div className="text-right">
+                    <div className="text-xs text-slate-400">{isEn ? '1st Round Avg' : 'Moy. 1er Tour'}</div>
+                    <div className="text-lg font-mono font-extrabold text-slate-900">
+                      {activeCandidate.pollAvg}
+                    </div>
+                  </div>
+                </div>
+
+                <div className="text-xs font-medium bg-slate-100 text-slate-700 px-3 py-2 rounded-lg">
+                  {isEn ? activeCandidate.statusEn : activeCandidate.statusFr}
+                </div>
+
+                <p className="text-sm text-slate-600 leading-relaxed">
+                  {isEn ? activeCandidate.bioEn : activeCandidate.bioFr}
+                </p>
+
+                <div>
+                  <h4 className="text-xs font-bold uppercase tracking-wider text-slate-500 mb-2">
+                    {isEn ? 'Core Platform Pillars' : 'Axes Programmmatiques Clés'}
+                  </h4>
+                  <ul className="space-y-2">
+                    {(isEn ? activeCandidate.pillarsEn : activeCandidate.pillarsFr).map((p, i) => (
+                      <li key={i} className="flex items-start gap-2 text-xs sm:text-sm text-slate-800">
+                        <ArrowRight className="w-4 h-4 text-blue-600 shrink-0 mt-0.5" />
+                        <span>{p}</span>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              </div>
+
+              <div className="pt-4 mt-6 border-t border-slate-100 flex flex-wrap gap-1.5">
+                {data.candidates.map((c) => (
+                  <button
+                    key={c.id}
+                    onClick={() => setSelectedCandidateId(c.id)}
+                    className={`text-xs px-2 py-1 rounded border ${
+                      c.id === activeCandidate.id
+                        ? 'bg-slate-900 text-white border-slate-900'
+                        : 'bg-slate-50 text-slate-600 border-slate-200 hover:bg-slate-100'
+                    }`}
+                  >
+                    {c.name.split(' ').pop()}
+                  </button>
+                ))}
+              </div>
+            </div>
+          </div>
+        )}
+
+        {/* TAB 3: POLICY COMPARATOR */}
+        {activeTab === 'comparator' && (
+          <div className="bg-white rounded-xl border border-slate-200 p-5 shadow-sm space-y-4">
+            <div>
+              <h2 className="text-lg font-bold">
+                {isEn ? 'Side-by-Side Policy Comparator' : 'Comparateur de Programmes Côte à Côte'}
+              </h2>
+              <p className="text-xs text-slate-500">
+                {isEn
+                  ? 'Select 2 to 4 candidates to compare their platform priorities.'
+                  : 'Sélectionnez de 2 à 4 candidats pour comparer leurs priorités.'}
+              </p>
+            </div>
+
+            <div className="flex flex-wrap gap-2">
+              {data.candidates.map((c) => {
+                const active = compareIds.includes(c.id);
+                return (
+                  <button
+                    key={c.id}
+                    onClick={() => toggleCompare(c.id)}
+                    className={`px-3 py-1.5 rounded-lg text-xs font-semibold border transition ${
+                      active
+                        ? 'bg-blue-600 text-white border-blue-600'
+                        : 'bg-white text-slate-700 border-slate-200 hover:bg-slate-50'
+                    }`}
+                  >
+                    {c.name}
+                  </button>
+                );
+              })}
+            </div>
+
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 pt-2">
+              {compareIds.map((id) => {
+                const c = data.candidates.find((x) => x.id === id);
+                if (!c) return null;
+                return (
+                  <div key={c.id} className="rounded-xl border border-slate-200 p-4 bg-slate-50/60 space-y-3">
+                    <div>
+                      <span
+                        className="text-[11px] font-bold text-white px-2 py-0.5 rounded"
+                        style={{ backgroundColor: c.color }}
+                      >
+                        {c.party}
+                      </span>
+                      <h3 className="text-base font-bold mt-1">{c.name}</h3>
+                      <div className="text-xs font-mono text-slate-500">{c.pollAvg}</div>
+                    </div>
+                    <ul className="space-y-2 text-xs text-slate-700">
+                      {(isEn ? c.pillarsEn : c.pillarsFr).map((pillar, i) => (
+                        <li key={i} className="p-2 bg-white rounded border border-slate-200">
+                          {pillar}
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                );
+              })}
+            </div>
+          </div>
+        )}
+
+        {/* TAB 4: ROAD TO THE ÉLYSÉE */}
+        {activeTab === 'roadmap' && (
+          <div className="bg-white rounded-xl border border-slate-200 p-5 shadow-sm space-y-5">
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <div>
+                <h2 className="text-lg font-bold">
+                  {isEn ? 'Official Road to the Élysée (2026–2027)' : 'La Route officielle vers l’Élysée (2026–2027)'}
+                </h2>
+                <p className="text-xs text-slate-500">
+                  {isEn
+                    ? 'Key constitutional, endorsement, and campaign milestones.'
+                    : 'Étapes constitutionnelles, parrainages et dates officielles du scrutin.'}
+                </p>
+              </div>
+              <div className="bg-amber-50 border border-amber-200 text-amber-900 px-3 py-1.5 rounded-lg text-xs font-bold">
+                {isEn ? `${daysLeft} days until Round 1` : `${daysLeft} jours avant le 1er tour`}
+              </div>
+            </div>
+
+            <div className="space-y-4 border-l-2 border-blue-600 ml-3 pl-5">
+              {roadmapSteps.map((step, idx) => (
+                <div key={idx} className="relative">
+                  <span className="absolute -left-[27px] top-1 w-3 h-3 rounded-full bg-blue-600 ring-4 ring-white" />
+                  <div className="text-xs font-bold text-blue-700 uppercase">
+                    {isEn ? step.dateEn : step.dateFr}
+                  </div>
+                  <h3 className="text-sm sm:text-base font-bold text-slate-900">
+                    {isEn ? step.titleEn : step.titleFr}
+                  </h3>
+                  <p className="text-xs sm:text-sm text-slate-600 mt-0.5">
+                    {isEn ? step.descEn : step.descFr}
+                  </p>
+                </div>
+              ))}
+            </div>
+          </div>
+        )}
+
+        {/* TAB 5: NEWS & FACT-CHECK */}
+        {activeTab === 'news' && (
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
+            {/* Dated News Dispatches */}
+            <section className="bg-white rounded-xl border border-slate-200 p-5 shadow-sm space-y-4">
+              <h2 className="text-lg font-bold">
+                {isEn ? 'Latest Campaign Dispatches' : 'Dernières Dépêches de Campagne'}
+              </h2>
+              <div className="space-y-3">
+                {data.news.map((item) => (
+                  <article key={item.id} className="p-3.5 rounded-lg border border-slate-200 bg-slate-50/50 space-y-1">
+                    <div className="flex items-center justify-between text-xs text-slate-500">
+                      <span className="font-semibold text-blue-700">
+                        {isEn ? item.dateEn : item.dateFr}
+                      </span>
+                      <span>{item.source}</span>
+                    </div>
+                    <h3 className="text-sm font-bold text-slate-900">
+                      {isEn ? item.titleEn : item.titleFr}
+                    </h3>
+                    <p className="text-xs text-slate-600 leading-relaxed">
+                      {isEn ? item.summaryEn : item.summaryFr}
+                    </p>
+                  </article>
+                ))}
+              </div>
+            </section>
+
+            {/* Fact-Checking Desk */}
+            <section className="bg-white rounded-xl border border-slate-200 p-5 shadow-sm space-y-4">
+              <div className="flex flex-wrap items-center justify-between gap-2">
+                <h2 className="text-lg font-bold flex items-center gap-2">
+                  <ShieldCheck className="w-5 h-5 text-blue-600" />
+                  {isEn ? 'Fact-Checking Desk' : 'Cellule Fact-Checking'}
+                </h2>
+                <div className="flex gap-1 text-xs">
+                  {['ALL', 'TRUE', 'CONTEXT', 'FALSE'].map((v) => (
+                    <button
+                      key={v}
+                      onClick={() => setFactFilter(v)}
+                      className={`px-2 py-1 rounded border ${
+                        factFilter === v
+                          ? 'bg-slate-900 text-white border-slate-900'
+                          : 'bg-white text-slate-600 border-slate-200'
+                      }`}
+                    >
+                      {v}
+                    </button>
+                  ))}
+                </div>
+              </div>
+
+              <div className="space-y-3">
+                {data.factChecks
+                  .filter((fc) => factFilter === 'ALL' || fc.verdict === factFilter)
+                  .map((fc) => (
+                    <div key={fc.id} className="p-3.5 rounded-lg border border-slate-200 space-y-1.5">
+                      <div className="flex items-center justify-between text-xs">
+                        <span className="text-slate-400">{isEn ? fc.dateEn : fc.dateFr}</span>
+                        <span
+                          className={`inline-flex items-center gap-1 font-bold px-2 py-0.5 rounded ${
+                            fc.verdict === 'TRUE'
+                              ? 'bg-emerald-100 text-emerald-800'
+                              : fc.verdict === 'FALSE'
+                              ? 'bg-red-100 text-red-800'
+                              : 'bg-amber-100 text-amber-800'
+                          }`}
+                        >
+                          {fc.verdict === 'TRUE' && <CheckCircle2 className="w-3.5 h-3.5" />}
+                          {fc.verdict === 'CONTEXT' && <AlertTriangle className="w-3.5 h-3.5" />}
+                          {fc.verdict === 'FALSE' && <XCircle className="w-3.5 h-3.5" />}
+                          {fc.verdict}
+                        </span>
+                      </div>
+                      <p className="text-xs sm:text-sm font-semibold text-slate-900">
+                        {isEn ? fc.claimEn : fc.claimFr}
+                      </p>
+                      <p className="text-xs text-slate-600 leading-relaxed">
+                        {isEn ? fc.analysisEn : fc.analysisFr}
+                      </p>
+                    </div>
+                  ))}
+              </div>
+            </section>
+          </div>
+        )}
+      </main>
+    </div>
+  );
+}
