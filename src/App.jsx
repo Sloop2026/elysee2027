@@ -2,7 +2,7 @@ import React, { useState, useEffect } from 'react';
 import {
   BarChart3, Compass, Scale, Calendar, Newspaper, CheckCircle2,
   AlertTriangle, XCircle, Clock, ArrowRight, ShieldCheck, Home,
-  TrendingUp, Users, Vote
+  TrendingUp, Users, Vote, Landmark, FileSignature, Tv
 } from 'lucide-react';
 
 export default function App() {
@@ -97,6 +97,36 @@ export default function App() {
     },
   ];
 
+  const institutionalPillars = [
+    {
+      icon: Landmark,
+      titleEn: 'Two-Round Majority System',
+      titleFr: 'Scrutin uninominal majoritaire à deux tours',
+      bodyEn:
+        'Elected by direct universal suffrage for a five-year term (the quinquennat). If no candidate secures over 50% of valid ballots cast in Round 1, only the top two finishers advance to a decisive head-to-head runoff two weeks later—making strategic alliances and second-round vote transfers decisive.',
+      bodyFr:
+        'Élu au suffrage universel direct pour cinq ans (le quinquennat). Si aucun candidat n’obtient plus de 50 % des suffrages exprimés au premier tour, seuls les deux candidats arrivés en tête accèdent au duel décisif quinze jours plus tard — rendant déterminants les reports de voix et les accords d’appareil.',
+    },
+    {
+      icon: FileSignature,
+      titleEn: 'The 500 Parrainages Filter',
+      titleFr: 'Le filtre des 500 parrainages d’élus',
+      bodyEn:
+        'To qualify for the ballot, contenders must collect at least 500 signed endorsements from mayors, parliamentarians, or regional/departmental councillors across at least 30 departments, with no more than 10% from a single department. All names are published publicly by the Constitutional Council.',
+      bodyFr:
+        'Pour figurer sur la ligne de départ, tout prétendant doit recueillir au moins 500 signatures d’élus habilités (maires, parlementaires, conseillers régionaux ou départementaux) réparties dans au moins 30 départements, sans qu’un seul département ne dépasse 10 % du total. Le Conseil constitutionnel publie l’intégralité des noms.',
+    },
+    {
+      icon: Tv,
+      titleEn: 'Strict Equal Airtime & Blackout Rules',
+      titleFr: 'Égalité stricte du temps de parole et réserve',
+      bodyEn:
+        'Once the official campaign opens two weeks before Round 1, France’s audiovisual regulator (ARCOM) enforces strict minute-for-minute broadcast equality among every validated candidate. Polling publication and campaigning halt entirely at midnight on the Friday before each Sunday vote.',
+      bodyFr:
+        'Dès l’ouverture de la campagne officielle deux semaines avant le premier tour, l’ARCOM impose une égalité stricte du temps de parole audiovisuel entre tous les candidats officiels. Toute publication de sondage et toute propagande électorale s’interrompent le vendredi à minuit précédant chaque dimanche de scrutin.',
+    },
+  ];
+
   const roadmapSteps = [
     {
       dateEn: 'Nov 2026 – Jan 2027',
@@ -111,32 +141,32 @@ export default function App() {
       dateFr: 'Fév. – Mi-mars 2027',
       titleEn: '500 Elected Endorsements (Parrainages)',
       titleFr: 'Recueil des 500 parrainages d’élus',
-      descEn: 'Candidates must gather 500 validated signatures from mayors or MPs across at least 30 departments.',
-      descFr: 'Chaque candidat doit réunir 500 parrainages validés par le Conseil constitutionnel dans au moins 30 départements.',
+      descEn: 'Candidates must gather 500 validated signatures from mayors or MPs across at least 30 departments before the Constitutional Council publishes the official candidate list.',
+      descFr: 'Chaque candidat doit réunir 500 parrainages validés par le Conseil constitutionnel dans au moins 30 départements avant la publication de la liste officielle.',
     },
     {
       dateEn: 'April 5, 2027',
       dateFr: '5 avril 2027',
       titleEn: 'Official Campaign & Equal Airtime Rule',
       titleFr: 'Ouverture de la campagne officielle (égalité stricte)',
-      descEn: 'ARCOM enforces strict equal broadcast speaking time for all validated presidential candidates.',
-      descFr: 'L’ARCOM applique la règle d’égalité stricte du temps de parole entre tous les candidats officiels.',
+      descEn: 'ARCOM enforces strict equal broadcast speaking time for all validated presidential candidates across television and radio.',
+      descFr: 'L’ARCOM applique la règle d’égalité stricte du temps de parole entre tous les candidats officiels à la télévision et à la radio.',
     },
     {
       dateEn: 'April 18, 2027',
       dateFr: '18 avril 2027',
       titleEn: 'First Round of the Presidential Election',
       titleFr: 'Premier tour de l’élection présidentielle',
-      descEn: 'Top two finishers qualify for the decisive runoff two weeks later.',
-      descFr: 'Les deux candidats arrivés en tête se qualifient pour le second tour.',
+      descEn: 'Polling stations open across metropolitan France (and the Saturday prior in overseas territories). Top two finishers qualify for the decisive runoff.',
+      descFr: 'Ouverture des bureaux de vote en métropole (et dès le samedi dans plusieurs collectivités d’outre-mer). Les deux candidats en tête se qualifient pour le second tour.',
     },
     {
       dateEn: 'May 2, 2027',
       dateFr: '2 mai 2027',
       titleEn: 'Second-Round Runoff & Presidential Election',
       titleFr: 'Second tour et élection du Président de la République',
-      descEn: 'Head-to-head runoff deciding France’s next five-year presidential term.',
-      descFr: 'Duel décisif désignant le Président de la République pour un mandat de cinq ans.',
+      descEn: 'Following the traditional televised head-to-head debate between the two finalists, French voters elect their President for a five-year term, with inauguration taking place by mid-May 2027.',
+      descFr: 'Après le traditionnel débat télévisé d’entre-deux-tours, les Français élisent le Président de la République pour cinq ans ; la passation de pouvoirs intervient avant la mi-mai 2027.',
     },
   ];
 
@@ -806,41 +836,99 @@ export default function App() {
           </div>
         )}
 
-        {/* TAB 4: ROAD TO THE ÉLYSÉE */}
+        {/* TAB 4: ROAD TO THE ÉLYSÉE (WITH DISCURSIVE INSTITUTIONAL OVERVIEW) */}
         {activeTab === 'roadmap' && (
-          <div className="bg-white rounded-xl border border-slate-200 p-5 shadow-sm space-y-5">
-            <div className="flex flex-wrap items-center justify-between gap-2">
-              <div>
-                <h2 className="text-lg font-bold">
-                  {isEn ? 'Official Road to the Élysée (2026–2027)' : 'La Route officielle vers l’Élysée (2026–2027)'}
-                </h2>
-                <p className="text-xs text-slate-500">
+          <div className="space-y-6">
+            {/* Discursive Introduction */}
+            <section className="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm space-y-5">
+              <div className="flex flex-wrap items-start justify-between gap-3 border-b border-slate-100 pb-4">
+                <div>
+                  <span className="text-xs font-bold uppercase tracking-wider text-blue-700">
+                    {isEn ? 'Institutional Guide' : 'Guide Institutionnel'}
+                  </span>
+                  <h2 className="text-xl sm:text-2xl font-extrabold text-slate-900 mt-0.5">
+                    {isEn
+                      ? 'How France Elects Its President: Rules, Endorsements & Timeline'
+                      : 'Comment la France élit son Président : règles, parrainages et calendrier'}
+                  </h2>
+                </div>
+                <div className="bg-amber-50 border border-amber-200 text-amber-900 px-3.5 py-2 rounded-lg text-xs font-bold shrink-0">
+                  {isEn ? `${daysLeft} days until Round 1` : `${daysLeft} jours avant le 1er tour`}
+                </div>
+              </div>
+
+              <div className="space-y-3 text-sm text-slate-700 leading-relaxed max-w-4xl">
+                <p>
                   {isEn
-                    ? 'Key constitutional, endorsement, and campaign milestones.'
-                    : 'Étapes constitutionnelles, parrainages et dates officielles du scrutin.'}
+                    ? 'The French presidential election is the centerpiece of the Fifth Republic’s institutional calendar. Elected directly by universal suffrage for a five-year term (the quinquennat), the President of the Republic serves as head of state, commander-in-chief of the armed forces, and primary architect of foreign and defense policy, with constitutional power to appoint the Prime Minister and dissolve the National Assembly.'
+                    : 'L’élection présidentielle constitue la clé de voûte de la vie politique sous la Ve République. Élu au suffrage universel direct pour un mandat de cinq ans (le quinquennat), le Président de la République est le chef de l’État, le chef des armées et le garant des institutions ; il nomme le Premier ministre et dispose du pouvoir de dissolution de l’Assemblée nationale.'}
+                </p>
+                <p>
+                  {isEn
+                    ? 'Because France uses a two-round majority voting system, the race unfolds in two distinct strategic phases. In the first round (April 18, 2027), a fragmented multi-party field competes to finish in the top two; unless a candidate wins an outright majority of valid votes cast—a feat never achieved in the Fifth Republic—the two frontrunners advance to a decisive head-to-head runoff two weeks later (May 2, 2027). Reaching the Élysée therefore depends not only on core partisan support, but on the ability to assemble broad second-round voter transfers.'
+                    : 'Organisé selon un scrutin uninominal majoritaire à deux tours, le processus se déroule en deux temps bien distincts. Au premier tour (18 avril 2027), de nombreux candidats s’affrontent pour décrocher l’une des deux premières places ; sauf majorité absolue dès le premier tour — jamais atteinte sous la Ve République — les deux finalistes s’opposent lors d’un duel décisif quinze jours plus tard (2 mai 2027). L’accès à l’Élysée repose ainsi autant sur la mobilisation d’un socle électoral que sur la capacité de rassemblement au second tour.'}
+                </p>
+                <p>
+                  {isEn
+                    ? 'Before any contender appears on the official ballot, they must clear France’s constitutional sponsorship hurdle (the 500 parrainages) and abide by strict campaign finance caps and broadcast airtime equality enforced by the Constitutional Council and ARCOM.'
+                    : 'Avant de figurer sur les bulletins de vote officiels, chaque prétendant doit franchir l’étape constitutionnelle des 500 parrainages d’élus et respecter un plafonnement strict des dépenses ainsi que l’égalité du temps de parole contrôlés par le Conseil constitutionnel et l’ARCOM.'}
                 </p>
               </div>
-              <div className="bg-amber-50 border border-amber-200 text-amber-900 px-3 py-1.5 rounded-lg text-xs font-bold">
-                {isEn ? `${daysLeft} days until Round 1` : `${daysLeft} jours avant le 1er tour`}
-              </div>
-            </div>
 
-            <div className="space-y-4 border-l-2 border-blue-600 ml-3 pl-5">
-              {roadmapSteps.map((step, idx) => (
-                <div key={idx} className="relative">
-                  <span className="absolute -left-[27px] top-1 w-3 h-3 rounded-full bg-blue-600 ring-4 ring-white" />
-                  <div className="text-xs font-bold text-blue-700 uppercase">
-                    {isEn ? step.dateEn : step.dateFr}
+              {/* Three Institutional Pillars */}
+              <div className="grid grid-cols-1 md:grid-cols-3 gap-4 pt-2">
+                {institutionalPillars.map((pillar, idx) => {
+                  const Icon = pillar.icon;
+                  return (
+                    <div
+                      key={idx}
+                      className="rounded-xl border border-slate-200 bg-slate-50/70 p-4 space-y-2"
+                    >
+                      <div className="inline-flex items-center justify-center w-8 h-8 rounded-lg bg-blue-100 text-blue-700">
+                        <Icon className="w-4 h-4" />
+                      </div>
+                      <h3 className="text-sm font-bold text-slate-900">
+                        {isEn ? pillar.titleEn : pillar.titleFr}
+                      </h3>
+                      <p className="text-xs text-slate-600 leading-relaxed">
+                        {isEn ? pillar.bodyEn : pillar.bodyFr}
+                      </p>
+                    </div>
+                  );
+                })}
+              </div>
+            </section>
+
+            {/* Chronological Timeline */}
+            <section className="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm space-y-5">
+              <div>
+                <h3 className="text-lg font-bold text-slate-900">
+                  {isEn ? 'Key Milestones & Official Calendar (2026–2027)' : 'Calendrier Officiel et Étapes Clés (2026–2027)'}
+                </h3>
+                <p className="text-xs text-slate-500">
+                  {isEn
+                    ? 'Chronological roadmap from party nominations through the May 2027 presidential inauguration.'
+                    : 'Chronologie complète des investitures jusqu’à la passation de pouvoirs en mai 2027.'}
+                </p>
+              </div>
+
+              <div className="space-y-5 border-l-2 border-blue-600 ml-3 pl-5">
+                {roadmapSteps.map((step, idx) => (
+                  <div key={idx} className="relative">
+                    <span className="absolute -left-[27px] top-1 w-3 h-3 rounded-full bg-blue-600 ring-4 ring-white" />
+                    <div className="text-xs font-bold text-blue-700 uppercase">
+                      {isEn ? step.dateEn : step.dateFr}
+                    </div>
+                    <h4 className="text-sm sm:text-base font-bold text-slate-900">
+                      {isEn ? step.titleEn : step.titleFr}
+                    </h4>
+                    <p className="text-xs sm:text-sm text-slate-600 mt-0.5 leading-relaxed">
+                      {isEn ? step.descEn : step.descFr}
+                    </p>
                   </div>
-                  <h3 className="text-sm sm:text-base font-bold text-slate-900">
-                    {isEn ? step.titleEn : step.titleFr}
-                  </h3>
-                  <p className="text-xs sm:text-sm text-slate-600 mt-0.5">
-                    {isEn ? step.descEn : step.descFr}
-                  </p>
-                </div>
-              ))}
-            </div>
+                ))}
+              </div>
+            </section>
           </div>
         )}
 
