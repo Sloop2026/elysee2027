@@ -1,13 +1,14 @@
 import React, { useState, useEffect } from 'react';
 import {
   BarChart3, Compass, Scale, Calendar, Newspaper, CheckCircle2,
-  AlertTriangle, XCircle, Globe, Clock, Users, ArrowRight, ShieldCheck
+  AlertTriangle, XCircle, Clock, ArrowRight, ShieldCheck, Home,
+  TrendingUp, Users, Vote
 } from 'lucide-react';
 
 export default function App() {
   const [data, setData] = useState(null);
   const [lang, setLang] = useState('en');
-  const [activeTab, setActiveTab] = useState('polls');
+  const [activeTab, setActiveTab] = useState('overview');
   const [selectedScenario, setSelectedScenario] = useState('fragmented');
   const [selectedRunoff, setSelectedRunoff] = useState('lisnard');
   const [selectedCandidateId, setSelectedCandidateId] = useState('lepen');
@@ -58,11 +59,42 @@ export default function App() {
   };
 
   const tabs = [
+    { id: 'overview', icon: Home, labelEn: 'Overview', labelFr: 'Vue d’ensemble' },
     { id: 'polls', icon: BarChart3, labelEn: 'Polls & Scenarios', labelFr: 'Sondages & Scénarios' },
     { id: 'compass', icon: Compass, labelEn: 'Candidates & Compass', labelFr: 'Candidats & Boussole' },
     { id: 'comparator', icon: Scale, labelEn: 'Policy Comparator', labelFr: 'Comparateur' },
     { id: 'roadmap', icon: Calendar, labelEn: 'Road to Élysée', labelFr: 'Route vers l’Élysée' },
     { id: 'news', icon: Newspaper, labelEn: 'News & Fact-Check', labelFr: 'Actus & Fact-Check' },
+  ];
+
+  const keyDynamics = [
+    {
+      icon: ShieldCheck,
+      titleEn: 'Erosion of the "Republican Front"',
+      titleFr: 'Érosion du « Front républicain »',
+      bodyEn:
+        'Historically, mainstream left- and right-wing voters united in the second round to block the far right. Current polling indicates that cross-bloc voting has weakened significantly, particularly when Le Pen faces figures associated with Emmanuel Macron’s coalition (such as Édouard Philippe or Gabriel Attal, both of whom have lost 5 to 6 runoff points since August 2026) or the radical left.',
+      bodyFr:
+        'Historiquement, les électeurs de gauche et de droite se rassemblaient au second tour pour faire barrage à l’extrême droite. Les enquêtes actuelles montrent un net affaiblissement de ce report républicain, en particulier face aux figures associées à la coalition d’Emmanuel Macron (comme Édouard Philippe ou Gabriel Attal, tous deux en recul de 5 à 6 points au second tour depuis août 2026) ou à la gauche radicale.',
+    },
+    {
+      icon: Users,
+      titleEn: 'The Left-Right Paradox',
+      titleFr: 'Le paradoxe gauche-droite',
+      bodyEn:
+        'While Jean-Luc Mélenchon consistently places second in multi-candidate first-round polls, he suffers from the highest rejection rate in a head-to-head runoff, with large shares of center and traditional right voters either abstaining or backing Le Pen. Conversely, David Lisnard is better positioned to retain traditional conservative voters while attracting moderate voters reluctant to back Le Pen, though he still struggles to reach the second round unless the center-right consolidates behind him.',
+      bodyFr:
+        'Si Jean-Luc Mélenchon occupe régulièrement la deuxième place dans les sondages de premier tour à candidatures multiples, il subit le taux de rejet le plus élevé en duel de second tour, une large part des électeurs du centre et de la droite traditionnelle choisissant l’abstention ou le vote Le Pen. À l’inverse, David Lisnard est mieux placé pour retenir l’électorat conservateur tout en attirant des modérés réticents face à Le Pen, même s’il peine encore à atteindre le second tour sans union préalable de la droite et du centre.',
+    },
+    {
+      icon: Vote,
+      titleEn: 'High Abstention & Blank Ballots',
+      titleFr: 'Forte abstention et votes blancs',
+      bodyEn:
+        'Pollsters note that in almost every tested runoff, high levels of abstention, blank votes, or undecided respondents mean that neither candidate commands an outright majority of all registered French voters.',
+      bodyFr:
+        'Les instituts soulignent que dans la quasi-totalité des duels testés, l’ampleur de l’abstention, des votes blancs ou des indécis signifie qu’aucun des deux finalistes ne réunit la majorité absolue des électeurs inscrits.',
+    },
   ];
 
   const roadmapSteps = [
@@ -73,7 +105,6 @@ export default function App() {
       titleFr: 'Négociations d’alliances et candidatures uniques',
       descEn: 'Center-right (Lisnard, Philippe, Retailleau) and center-left (Glucksmann, Tondelier) weigh consolidation to avoid first-round elimination.',
       descFr: 'La droite/centre et la gauche réformiste arbitrent d’éventuelles candidatures uniques pour accéder au second tour.',
-      done: false,
     },
     {
       dateEn: 'Feb – Mid-March 2027',
@@ -82,7 +113,6 @@ export default function App() {
       titleFr: 'Recueil des 500 parrainages d’élus',
       descEn: 'Candidates must gather 500 validated signatures from mayors or MPs across at least 30 departments.',
       descFr: 'Chaque candidat doit réunir 500 parrainages validés par le Conseil constitutionnel dans au moins 30 départements.',
-      done: false,
     },
     {
       dateEn: 'April 5, 2027',
@@ -91,7 +121,6 @@ export default function App() {
       titleFr: 'Ouverture de la campagne officielle (égalité stricte)',
       descEn: 'ARCOM enforces strict equal broadcast speaking time for all validated presidential candidates.',
       descFr: 'L’ARCOM applique la règle d’égalité stricte du temps de parole entre tous les candidats officiels.',
-      done: false,
     },
     {
       dateEn: 'April 18, 2027',
@@ -100,7 +129,6 @@ export default function App() {
       titleFr: 'Premier tour de l’élection présidentielle',
       descEn: 'Top two finishers qualify for the decisive runoff two weeks later.',
       descFr: 'Les deux candidats arrivés en tête se qualifient pour le second tour.',
-      done: false,
     },
     {
       dateEn: 'May 2, 2027',
@@ -109,7 +137,6 @@ export default function App() {
       titleFr: 'Second tour et élection du Président de la République',
       descEn: 'Head-to-head runoff deciding France’s next five-year presidential term.',
       descFr: 'Duel décisif désignant le Président de la République pour un mandat de cinq ans.',
-      done: false,
     },
   ];
 
@@ -118,7 +145,10 @@ export default function App() {
       {/* Header */}
       <header className="bg-slate-950 text-white border-b border-slate-800 sticky top-0 z-30">
         <div className="max-w-7xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between gap-3">
-          <div className="flex items-center gap-3">
+          <div
+            onClick={() => setActiveTab('overview')}
+            className="flex items-center gap-3 cursor-pointer"
+          >
             <div className="flex h-8 w-3 rounded overflow-hidden">
               <span className="w-1 bg-blue-600" />
               <span className="w-1 bg-white" />
@@ -198,6 +228,181 @@ export default function App() {
 
       {/* Main Content */}
       <main className="max-w-7xl mx-auto px-4 py-6 space-y-6">
+        {/* TAB 0: OPENING OVERVIEW PAGE */}
+        {activeTab === 'overview' && (
+          <div className="space-y-6">
+            {/* Hero Briefing Card */}
+            <section className="bg-gradient-to-br from-slate-900 via-slate-900 to-blue-950 text-white rounded-2xl p-6 sm:p-8 border border-slate-800 shadow-sm">
+              <div className="flex flex-wrap items-center justify-between gap-2 mb-4">
+                <span className="inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wider bg-blue-500/20 text-blue-200 border border-blue-400/30 px-3 py-1 rounded-full">
+                  <TrendingUp className="w-3.5 h-3.5" />
+                  {isEn ? 'State of the 2027 Race' : 'État des forces — Présidentielle 2027'}
+                </span>
+                <span className="text-xs text-slate-400">
+                  {isEn
+                    ? `Data as of ${data.meta.displayDateEn} • Round 1: April 18, 2027`
+                    : `Données au ${data.meta.displayDateFr} • 1er tour : 18 avril 2027`}
+                </span>
+              </div>
+
+              <h2 className="text-2xl sm:text-3xl font-extrabold tracking-tight leading-snug max-w-4xl">
+                {isEn
+                  ? 'Marine Le Pen Leads Every Tested Second-Round Runoff, While Cannes Mayor David Lisnard Emerges as Closest Challenger'
+                  : 'Marine Le Pen en tête de tous les duels de second tour testés, David Lisnard émerge comme son principal challenger'}
+              </h2>
+
+              <div className="mt-4 space-y-3 text-sm sm:text-base text-slate-200 leading-relaxed max-w-4xl">
+                <p>
+                  {isEn
+                    ? 'Marine Le Pen currently leads every hypothetical second-round runoff matchup tested by major French polling firms, though the margin varies sharply depending on her opponent.'
+                    : 'Marine Le Pen devance actuellement tous ses adversaires potentiels dans les hypothèses de second tour testées par les principaux instituts de sondage français, même si l’écart varie fortement selon la configuration du duel.'}
+                </p>
+                <p>
+                  {isEn
+                    ? 'In the latest late-November 2026 surveys, Cannes Mayor David Lisnard emerges as her closest challenger, while Jean-Luc Mélenchon—her most frequent second-round opponent in first-round projections—trails by more than 35 percentage points.'
+                    : 'Dans les dernières enquêtes de fin novembre 2026, le maire de Cannes David Lisnard s’impose comme son opposant le plus compétitif, tandis que Jean-Luc Mélenchon — son adversaire le plus fréquent dans les projections de premier tour — accuse un retard de plus de 35 points.'}
+                </p>
+              </div>
+
+              {/* Snapshot KPI Strip */}
+              <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 mt-6 pt-6 border-t border-slate-800">
+                <div className="bg-slate-950/60 border border-slate-800 rounded-xl p-4">
+                  <div className="text-xs text-slate-400">
+                    {isEn ? '1st-Round Frontrunner (Marine Le Pen)' : 'Favorite du 1er tour (Marine Le Pen)'}
+                  </div>
+                  <div className="text-2xl font-mono font-extrabold text-white mt-1">28.5% – 35%</div>
+                  <div className="text-xs text-blue-300 mt-0.5">
+                    {isEn ? 'Leads all multi-candidate & coalition polls' : 'En tête dans toutes les configurations'}
+                  </div>
+                </div>
+                <div className="bg-slate-950/60 border border-slate-800 rounded-xl p-4">
+                  <div className="text-xs text-slate-400">
+                    {isEn ? 'Closest Runoff Matchup (vs. David Lisnard)' : 'Duel le plus serré (face à David Lisnard)'}
+                  </div>
+                  <div className="text-2xl font-mono font-extrabold text-sky-400 mt-1">53% – 47%</div>
+                  <div className="text-xs text-slate-300 mt-0.5">
+                    {isEn ? 'Ifop-Fiducial (55%–45% in OpinionWay)' : 'Ifop-Fiducial (55 %–45 % chez OpinionWay)'}
+                  </div>
+                </div>
+                <div className="bg-slate-950/60 border border-slate-800 rounded-xl p-4">
+                  <div className="text-xs text-slate-400">
+                    {isEn ? 'Widest Runoff Margin (vs. J.-L. Mélenchon)' : 'Écart le plus large (face à J.-L. Mélenchon)'}
+                  </div>
+                  <div className="text-2xl font-mono font-extrabold text-amber-400 mt-1">68% – 32%</div>
+                  <div className="text-xs text-slate-300 mt-0.5">
+                    {isEn ? '+36 to +38 pt Le Pen advantage' : '+36 à +38 pts d’avance pour Le Pen'}
+                  </div>
+                </div>
+              </div>
+            </section>
+
+            {/* Key Second-Round Dynamics Section */}
+            <section className="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm space-y-5">
+              <div className="flex flex-wrap items-center justify-between gap-2 border-b border-slate-100 pb-4">
+                <div>
+                  <h3 className="text-xl font-extrabold text-slate-900">
+                    {isEn ? 'Key Second-Round Dynamics' : 'Les Trois Dynamiques Clés du Second Tour'}
+                  </h3>
+                  <p className="text-xs text-slate-500 mt-0.5">
+                    {isEn
+                      ? 'Structural forces shaping head-to-head runoff projections ahead of May 2, 2027'
+                      : 'Les ressorts électoraux qui structurent les projections de second tour avant le 2 mai 2027'}
+                  </p>
+                </div>
+                <button
+                  onClick={() => setActiveTab('polls')}
+                  className="inline-flex items-center gap-1.5 text-xs font-semibold bg-blue-600 hover:bg-blue-700 text-white px-3.5 py-2 rounded-lg transition"
+                >
+                  {isEn ? 'Explore Full Polling & Runoff Simulator' : 'Explorer les sondages et simulateurs'}
+                  <ArrowRight className="w-3.5 h-3.5" />
+                </button>
+              </div>
+
+              <div className="grid grid-cols-1 lg:grid-cols-3 gap-5">
+                {keyDynamics.map((item, idx) => {
+                  const Icon = item.icon;
+                  return (
+                    <article
+                      key={idx}
+                      className="rounded-xl border border-slate-200 bg-slate-50/70 p-5 flex flex-col justify-between space-y-3"
+                    >
+                      <div className="space-y-2.5">
+                        <div className="inline-flex items-center justify-center w-9 h-9 rounded-lg bg-blue-100 text-blue-700">
+                          <Icon className="w-5 h-5" />
+                        </div>
+                        <h4 className="text-base font-bold text-slate-900">
+                          {isEn ? item.titleEn : item.titleFr}
+                        </h4>
+                        <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                          {isEn ? item.bodyEn : item.bodyFr}
+                        </p>
+                      </div>
+                    </article>
+                  );
+                })}
+              </div>
+            </section>
+
+            {/* Quick Navigation Cards to Other Pages */}
+            <section className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+              {[
+                {
+                  tab: 'polls',
+                  icon: BarChart3,
+                  titleEn: 'Polls & Scenarios',
+                  titleFr: 'Sondages & Scénarios',
+                  descEn: 'Compare 4 first-round coalition hypotheses & 6 head-to-head runoff matchups.',
+                  descFr: 'Comparez 4 hypothèses de 1er tour et 6 duels de second tour.',
+                },
+                {
+                  tab: 'compass',
+                  icon: Compass,
+                  titleEn: 'Candidates & Compass',
+                  titleFr: 'Candidats & Boussole',
+                  descEn: 'Click candidate nodes on the 2D political map to inspect bios & platforms.',
+                  descFr: 'Cliquez sur les candidats sur la carte 2D pour voir leurs programmes.',
+                },
+                {
+                  tab: 'comparator',
+                  icon: Scale,
+                  titleEn: 'Policy Comparator',
+                  titleFr: 'Comparateur',
+                  descEn: 'Place 2 to 4 contenders side by side across key economic and social issues.',
+                  descFr: 'Comparez de 2 à 4 candidats côte à côte sur leurs mesures clés.',
+                },
+                {
+                  tab: 'news',
+                  icon: Newspaper,
+                  titleEn: 'News & Fact-Check',
+                  titleFr: 'Actus & Fact-Check',
+                  descEn: 'Read dated campaign dispatches and verified claim checks.',
+                  descFr: 'Consultez les dépêches datées et les vérifications de déclarations.',
+                },
+              ].map((card) => {
+                const Icon = card.icon;
+                return (
+                  <button
+                    key={card.tab}
+                    onClick={() => setActiveTab(card.tab)}
+                    className="text-left bg-white hover:border-blue-400 rounded-xl border border-slate-200 p-4 shadow-sm transition group"
+                  >
+                    <div className="flex items-center justify-between mb-2">
+                      <Icon className="w-5 h-5 text-blue-600" />
+                      <ArrowRight className="w-4 h-4 text-slate-400 group-hover:text-blue-600 group-hover:translate-x-0.5 transition" />
+                    </div>
+                    <div className="font-bold text-sm text-slate-900">
+                      {isEn ? card.titleEn : card.titleFr}
+                    </div>
+                    <p className="text-xs text-slate-500 mt-1">
+                      {isEn ? card.descEn : card.descFr}
+                    </p>
+                  </button>
+                );
+              })}
+            </section>
+          </div>
+        )}
+
         {/* TAB 1: POLLS & SCENARIOS */}
         {activeTab === 'polls' && (
           <div className="space-y-6">
@@ -506,7 +711,7 @@ export default function App() {
 
                 <div>
                   <h4 className="text-xs font-bold uppercase tracking-wider text-slate-500 mb-2">
-                    {isEn ? 'Core Platform Pillars' : 'Axes Programmmatiques Clés'}
+                    {isEn ? 'Core Platform Pillars' : 'Axes Programmatiques Clés'}
                   </h4>
                   <ul className="space-y-2">
                     {(isEn ? activeCandidate.pillarsEn : activeCandidate.pillarsFr).map((p, i) => (
