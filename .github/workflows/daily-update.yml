@@ -1,0 +1,38 @@
+name: Daily Election Data Update
+
+on:
+  schedule:
+    - cron: '0 6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-data:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Fetch latest polls & campaign news
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: node scripts/update-election-data.mjs
+
+      - name: Commit and push updated JSON
+        run: |
+          git config user.name "elysee2027-bot"
+          git config user.email "bot@elysee2027.eu"
+          git add public/data/election-2027.json
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+          else
+            git commit -m "chore: daily election data update ($(date -u +'%Y-%m-%d'))"
+            git push
+          fi
