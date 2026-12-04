@@ -1,8 +1,8 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-03T15:00:00Z",
-    "displayDateEn": "December 3, 2026",
-    "displayDateFr": "3 décembre 2026",
+    "lastUpdated": "2026-12-04T11:00:00Z",
+    "displayDateEn": "December 4, 2026",
+    "displayDateFr": "4 décembre 2026",
     "electionRound1": "2027-04-18",
     "electionRound2": "2027-05-02",
     "sources": ["Ifop-Fiducial", "OpinionWay", "Cluster17", "Harris Interactive"]
@@ -16,20 +16,19 @@
   "scenarios": [
     {
       "id": "fragmented",
-      "titleEn": "Fragmented Baseline (All Declared Contenders)",
-      "titleFr": "Scénario Fragmenté de Référence",
-      "descEn": "Center and traditional right remain split across Lisnard, Philippe, Retailleau, and Attal.",
-      "descFr": "Le centre et la droite restent divisés entre Lisnard, Philippe, Retailleau et Attal.",
+      "titleEn": "Current Race (LFI–Écologistes Pact, Split Right)",
+      "titleFr": "Configuration Actuelle (Accord LFI–Écologistes, Droite Divisée)",
+      "descEn": "Reflects Marine Tondelier's Nov 30 withdrawal to back Jean-Luc Mélenchon (pending Dec 10–13 Green member vote), while the center-right remains split.",
+      "descFr": "Intègre le retrait de Marine Tondelier le 30 nov. au profit de Jean-Luc Mélenchon (soumis au vote des militants du 10 au 13 déc.), face à une droite divisée.",
       "bars": [
         { "id": "lepen", "name": "Marine Le Pen", "party": "RN", "color": "#1e3a8a", "score": 34.5, "range": "28.5% – 35%" },
-        { "id": "melenchon", "name": "Jean-Luc Mélenchon", "party": "LFI", "color": "#dc2626", "score": 17.5, "range": "16% – 21%" },
+        { "id": "melenchon", "name": "Jean-Luc Mélenchon", "party": "LFI / Les Écologistes", "color": "#dc2626", "score": 19.5, "range": "18% – 22%" },
         { "id": "lisnard", "name": "David Lisnard", "party": "Nouvelle Énergie", "color": "#0284c7", "score": 15.0, "range": "10% – 15%" },
-        { "id": "glucksmann", "name": "Raphaël Glucksmann", "party": "Place Publique", "color": "#e11d48", "score": 8.0, "range": "8% – 11%" },
+        { "id": "glucksmann", "name": "Raphaël Glucksmann", "party": "Place Publique", "color": "#e11d48", "score": 8.5, "range": "8% – 11%" },
         { "id": "philippe", "name": "Édouard Philippe", "party": "Horizons", "color": "#2563eb", "score": 8.0, "range": "7% – 10%" },
         { "id": "attal", "name": "Gabriel Attal", "party": "Renaissance", "color": "#f59e0b", "score": 3.5, "range": "2% – 5%" },
         { "id": "retailleau", "name": "Bruno Retailleau", "party": "LR", "color": "#1d4ed8", "score": 3.0, "range": "3% – 5.5%" },
         { "id": "zemmour", "name": "Éric Zemmour", "party": "Reconquête", "color": "#312e81", "score": 2.0, "range": "2% – 4%" },
-        { "id": "tondelier", "name": "Marine Tondelier", "party": "Les Écologistes", "color": "#16a34a", "score": 2.0, "range": "1% – 2%" },
         { "id": "villepin", "name": "Dominique de Villepin", "party": "Indépendant", "color": "#64748b", "score": 2.0, "range": "1% – 3%" }
       ]
     },
@@ -42,10 +41,9 @@
       "bars": [
         { "id": "lepen", "name": "Marine Le Pen", "party": "RN", "color": "#1e3a8a", "score": 34.0, "range": "33% – 34%" },
         { "id": "lisnard", "name": "David Lisnard", "party": "Nouvelle Énergie / LR / Centre", "color": "#0284c7", "score": 22.0, "range": "18% – 22%" },
-        { "id": "melenchon", "name": "Jean-Luc Mélenchon", "party": "LFI", "color": "#dc2626", "score": 20.0, "range": "20% – 22%" },
+        { "id": "melenchon", "name": "Jean-Luc Mélenchon", "party": "LFI / Les Écologistes", "color": "#dc2626", "score": 21.0, "range": "20% – 22%" },
         { "id": "glucksmann", "name": "Raphaël Glucksmann", "party": "Place Publique", "color": "#e11d48", "score": 11.0, "range": "10% – 12%" },
-        { "id": "zemmour", "name": "Éric Zemmour", "party": "Reconquête", "color": "#312e81", "score": 3.0, "range": "2% – 3%" },
-        { "id": "tondelier", "name": "Marine Tondelier", "party": "Les Écologistes", "color": "#16a34a", "score": 3.0, "range": "2% – 3%" }
+        { "id": "zemmour", "name": "Éric Zemmour", "party": "Reconquête", "color": "#312e81", "score": 3.0, "range": "2% – 3%" }
       ]
     },
     {
@@ -56,7 +54,7 @@
       "descFr": "Édouard Philippe porte seul les couleurs du centre et de la droite républicaine.",
       "bars": [
         { "id": "lepen", "name": "Marine Le Pen", "party": "RN", "color": "#1e3a8a", "score": 36.0, "range": "35% – 36%" },
-        { "id": "melenchon", "name": "Jean-Luc Mélenchon", "party": "LFI", "color": "#dc2626", "score": 20.0, "range": "20% – 21%" },
+        { "id": "melenchon", "name": "Jean-Luc Mélenchon", "party": "LFI / Les Écologistes", "color": "#dc2626", "score": 21.0, "range": "20% – 22%" },
         { "id": "philippe", "name": "Édouard Philippe", "party": "Horizons / Bloc Central", "color": "#2563eb", "score": 19.0, "range": "18% – 19%" },
         { "id": "glucksmann", "name": "Raphaël Glucksmann", "party": "Place Publique", "color": "#e11d48", "score": 11.5, "range": "10% – 12%" },
         { "id": "zemmour", "name": "Éric Zemmour", "party": "Reconquête", "color": "#312e81", "score": 4.0, "range": "3% – 4%" }
@@ -64,14 +62,14 @@
     },
     {
       "id": "left-consolidated",
-      "titleEn": "Consolidated Center-Left Behind Glucksmann",
-      "titleFr": "Gauche Réformiste Consolidée derrière Glucksmann",
-      "descEn": "Following Karim Bouamrane's Dec 3 withdrawal and endorsement, minor social-democratic and green factions rally behind Glucksmann.",
-      "descFr": "Après le retrait de Karim Bouamrane le 3 déc., les sociaux-démocrates et une partie des écologistes se rassemblent.",
+      "titleEn": "Social-Democratic Left Behind Glucksmann",
+      "titleFr": "Gauche Réformiste derrière Glucksmann",
+      "descEn": "Following Karim Bouamrane's Dec 3 endorsement, moderate left and anti-LFI ecologists rally around Glucksmann against the LFI–Écologistes alliance.",
+      "descFr": "Après le ralliement de Karim Bouamrane le 3 déc., la gauche social-démocrate se rassemble autour de Glucksmann face à l'alliance LFI–Écologistes.",
       "bars": [
         { "id": "lepen", "name": "Marine Le Pen", "party": "RN", "color": "#1e3a8a", "score": 34.0, "range": "33% – 35%" },
-        { "id": "melenchon", "name": "Jean-Luc Mélenchon", "party": "LFI", "color": "#dc2626", "score": 20.5, "range": "20% – 22%" },
-        { "id": "glucksmann", "name": "Raphaël Glucksmann", "party": "Place Publique / PS / LE", "color": "#e11d48", "score": 15.5, "range": "13% – 17%" },
+        { "id": "melenchon", "name": "Jean-Luc Mélenchon", "party": "LFI / Les Écologistes", "color": "#dc2626", "score": 21.0, "range": "20% – 22%" },
+        { "id": "glucksmann", "name": "Raphaël Glucksmann", "party": "Place Publique / PS", "color": "#e11d48", "score": 15.5, "range": "13% – 17%" },
         { "id": "lisnard", "name": "David Lisnard", "party": "Nouvelle Énergie", "color": "#0284c7", "score": 14.0, "range": "12% – 15%" },
         { "id": "philippe", "name": "Édouard Philippe", "party": "Horizons", "color": "#2563eb", "score": 8.0, "range": "7% – 9%" }
       ]
@@ -79,15 +77,15 @@
   ],
   "pollTable": [
     { "candidate": "Marine Le Pen", "party": "RN", "ifop": "34% – 35%", "opinionway": "33%", "cluster17": "28.5% – 29%", "harris": "31%" },
-    { "candidate": "Jean-Luc Mélenchon", "party": "LFI", "ifop": "17% – 17.5%", "opinionway": "16%", "cluster17": "20% – 21%", "harris": "18% – 19%" },
+    { "candidate": "Jean-Luc Mélenchon", "party": "LFI (backed by Écologistes Nov 30)", "ifop": "17% – 17.5%", "opinionway": "16%", "cluster17": "20% – 21%", "harris": "18% – 19%" },
     { "candidate": "David Lisnard", "party": "Nouvelle Énergie", "ifop": "15%", "opinionway": "11% – 12%", "cluster17": "10% – 11%", "harris": "11%" },
     { "candidate": "Raphaël Glucksmann", "party": "Place Publique", "ifop": "8%", "opinionway": "10%", "cluster17": "9% – 10%", "harris": "11%" },
     { "candidate": "Édouard Philippe", "party": "Horizons", "ifop": "8%", "opinionway": "7% – 8%", "cluster17": "8% – 8.5%", "harris": "9% – 10%" },
     { "candidate": "Bruno Retailleau", "party": "LR", "ifop": "3%", "opinionway": "4%", "cluster17": "5% – 5.5%", "harris": "4%" },
     { "candidate": "Gabriel Attal", "party": "Renaissance", "ifop": "3% – 3.5%", "opinionway": "4% – 5%", "cluster17": "2% – 2.5%", "harris": "4%" },
     { "candidate": "Éric Zemmour", "party": "Reconquête", "ifop": "2%", "opinionway": "3%", "cluster17": "2% – 2.5%", "harris": "4%" },
-    { "candidate": "Marine Tondelier", "party": "Les Écologistes", "ifop": "2%", "opinionway": "1% – 2%", "cluster17": "2%", "harris": "1% – 2%" },
-    { "candidate": "Dominique de Villepin", "party": "Indépendant", "ifop": "2%", "opinionway": "2% – 3%", "cluster17": "3%", "harris": "1% – 2%" }
+    { "candidate": "Dominique de Villepin", "party": "Indépendant", "ifop": "2%", "opinionway": "2% – 3%", "cluster17": "3%", "harris": "1% – 2%" },
+    { "candidate": "Marine Tondelier (Withdrawn Nov 30)", "party": "Les Écologistes → Endorsed Mélenchon", "ifop": "2% (pre-exit)", "opinionway": "1% – 2%", "cluster17": "2%", "harris": "1% – 2%" }
   ],
   "runoffs": [
     {
@@ -148,13 +146,13 @@
     {
       "id": "melenchon",
       "opponent": "Jean-Luc Mélenchon",
-      "party": "La France Insoumise (LFI)",
+      "party": "La France Insoumise / Écologistes",
       "lePenIfop": 68,
       "oppIfop": 32,
       "lePenOw": 69,
       "oppOw": 31,
-      "noteEn": "Highest second-round rejection rate; massive abstention or transfer to Le Pen from center-right voters.",
-      "noteFr": "Taux de rejet le plus élevé au second tour ; fort report ou abstention de l'électorat modéré."
+      "noteEn": "Backed by Marine Tondelier since Nov 30, but suffers the highest second-round rejection rate among center and right-wing voters.",
+      "noteFr": "Soutenu par Marine Tondelier depuis le 30 nov., mais souffre du taux de rejet le plus élevé chez les électeurs du centre et de la droite."
     }
   ],
   "candidates": [
@@ -164,6 +162,7 @@
       "name": "Marine Le Pen",
       "party": "Rassemblement National (RN)",
       "bloc": "far-right",
+      "withdrawn": false,
       "x": 28,
       "y": 82,
       "color": "#1e3a8a",
@@ -179,18 +178,19 @@
       "id": "melenchon",
       "initials": "JLM",
       "name": "Jean-Luc Mélenchon",
-      "party": "La France Insoumise (LFI)",
+      "party": "La France Insoumise (LFI) + Les Écologistes",
       "bloc": "left",
+      "withdrawn": false,
       "x": -78,
       "y": -55,
       "color": "#dc2626",
-      "pollAvg": "18.0%",
-      "statusEn": "2nd Place in Baseline Polls",
-      "statusFr": "2e place dans les scénarios fragmentés",
-      "bioEn": "Founder of La France Insoumise advocating a Sixth Republic, wealth taxation, price freezes on essentials, and lowering the retirement age back to 60.",
-      "bioFr": "Fondateur de La France Insoumise prônant une VIe République, la taxation des superprofits, le blocage des prix et la retraite à 60 ans.",
-      "pillarsEn": ["Sixth Republic constituent assembly", "Retirement at 60 & €1,600 net minimum wage", "Ecological planning & wealth tax reinstatement (ISF)"],
-      "pillarsFr": ["Assemblée constituante pour une VIe République", "Retraite à 60 ans et SMIC à 1 600 € net", "Planification écologique et rétablissement de l'ISF"]
+      "pollAvg": "19.5% (with Green pact)",
+      "statusEn": "Endorsed by Marine Tondelier & Les Écologistes (Nov 30, 2026)",
+      "statusFr": "Soutenu par Marine Tondelier et Les Écologistes (accord du 30 nov. 2026)",
+      "bioEn": "Founder of La France Insoumise running on a joint 'Popular Union for the 6th Republic' coalition platform with Les Écologistes following Marine Tondelier's November 30 withdrawal.",
+      "bioFr": "Fondateur de La France Insoumise portant un contrat de coalition avec Les Écologistes (« Union populaire pour la 6e République ») après le ralliement de Marine Tondelier le 30 novembre.",
+      "pillarsEn": ["Sixth Republic constituent assembly & joint LFI–Green legislative pact", "Retirement at 60 & €1,600 net minimum wage", "Ecological planning, renewable transition & wealth tax reinstatement (ISF)"],
+      "pillarsFr": ["Assemblée constituante pour une VIe République et accord législatif LFI–Écologistes", "Retraite à 60 ans et SMIC à 1 600 € net", "Planification écologique, sortie des énergies fossiles et rétablissement de l'ISF"]
     },
     {
       "id": "lisnard",
@@ -198,6 +198,7 @@
       "name": "David Lisnard",
       "party": "Nouvelle Énergie",
       "bloc": "right",
+      "withdrawn": false,
       "x": 74,
       "y": 38,
       "color": "#0284c7",
@@ -215,14 +216,15 @@
       "name": "Raphaël Glucksmann",
       "party": "Place Publique",
       "bloc": "left",
+      "withdrawn": false,
       "x": -35,
       "y": -32,
       "color": "#e11d48",
       "pollAvg": "9.5%",
-      "statusEn": "Backed by Karim Bouamrane (Dec 3, 2026)",
-      "statusFr": "Soutenu par Karim Bouamrane (3 déc. 2026)",
-      "bioEn": "MEP and Place Publique co-founder championing European strategic autonomy, ecological transition, and a social-democratic alternative outside LFI.",
-      "bioFr": "Député européen et cofondateur de Place Publique défendant la souveraineté européenne, l'écologie sociale et une gauche réformiste autonome.",
+      "statusEn": "Backed by Karim Bouamrane (Dec 3); Rival left pole to LFI–Greens",
+      "statusFr": "Soutenu par Karim Bouamrane (3 déc.) ; pôle réformiste face à l'alliance LFI–Écologistes",
+      "bioEn": "MEP and Place Publique co-founder leading the pro-European social-democratic left independently of the LFI–Écologistes alliance.",
+      "bioFr": "Député européen et cofondateur de Place Publique incarnant la gauche sociale-démocrate et européenne en dehors de l'alliance LFI–Écologistes.",
       "pillarsEn": ["European defense & common industrial debt", "Repeal of 2023 pension reform & progressive wealth tax", "Massive green infrastructure & public school reinvestment"],
       "pillarsFr": ["Défense européenne et emprunt industriel commun", "Abrogation de la réforme des retraites et fiscalité progressive", "Investissement massif dans l'école publique et la transition verte"]
     },
@@ -232,6 +234,7 @@
       "name": "Édouard Philippe",
       "party": "Horizons",
       "bloc": "center",
+      "withdrawn": false,
       "x": 38,
       "y": -8,
       "color": "#2563eb",
@@ -249,6 +252,7 @@
       "name": "Gabriel Attal",
       "party": "Renaissance",
       "bloc": "center",
+      "withdrawn": false,
       "x": 22,
       "y": -18,
       "color": "#f59e0b",
@@ -266,6 +270,7 @@
       "name": "Bruno Retailleau",
       "party": "Les Républicains (LR)",
       "bloc": "right",
+      "withdrawn": false,
       "x": 58,
       "y": 55,
       "color": "#1d4ed8",
@@ -283,6 +288,7 @@
       "name": "Éric Zemmour",
       "party": "Reconquête",
       "bloc": "far-right",
+      "withdrawn": false,
       "x": 65,
       "y": 90,
       "color": "#312e81",
@@ -295,28 +301,12 @@
       "pillarsFr": ["Immigration zéro et remigration", "Suppression des droits de succession sur la transmission", "Assimilation culturelle à l'école"]
     },
     {
-      "id": "tondelier",
-      "initials": "MT",
-      "name": "Marine Tondelier",
-      "party": "Les Écologistes",
-      "bloc": "left",
-      "x": -62,
-      "y": -68,
-      "color": "#16a34a",
-      "pollAvg": "2.0%",
-      "statusEn": "Open to left-wing primary / alliance",
-      "statusFr": "Ouverte à une candidature commune à gauche",
-      "bioEn": "National secretary of Les Écologistes prioritizing climate adaptation, renewable energy, and left-wing unity.",
-      "bioFr": "Secrétaire nationale des Écologistes priorisant l'adaptation climatique, les énergies renouvelables et l'union de la gauche.",
-      "pillarsEn": ["100% renewable electricity transition & thermal renovation", "Green wealth tax & public transport expansion", "Pesticide phase-out & agro-ecology transition"],
-      "pillarsFr": ["Transition vers 100 % d'énergies renouvelables et rénovation thermique", "ISF climatique et gratuité ciblée des transports", "Sortie des pesticides et soutien à l'agroécologie"]
-    },
-    {
       "id": "villepin",
       "initials": "DV",
       "name": "Dominique de Villepin",
       "party": "Indépendant (Gaullist)",
       "bloc": "center",
+      "withdrawn": false,
       "x": -12,
       "y": 15,
       "color": "#64748b",
@@ -327,9 +317,37 @@
       "bioFr": "Ancien Premier ministre (2005–2007) menant une campagne néo-gaulliste indépendante axée sur la diplomatie et la cohésion nationale.",
       "pillarsEn": ["Non-aligned French diplomacy & UN multilateralism", "Social dialogue & republican secularism without division", "Strategic sovereign investment fund"],
       "pillarsFr": ["Diplomatie d'équilibre et indépendance stratégique", "Dialogue social et laïcité d'apaisement", "Fonds souverain d'investissement stratégique"]
+    },
+    {
+      "id": "tondelier",
+      "initials": "MT",
+      "name": "Marine Tondelier",
+      "party": "Les Écologistes (Allied with LFI)",
+      "bloc": "left",
+      "withdrawn": true,
+      "x": -62,
+      "y": -68,
+      "color": "#16a34a",
+      "pollAvg": "Withdrawn (Endorsed Mélenchon)",
+      "statusEn": "WITHDRAWN (Nov 30, 2026) — Endorsed Jean-Luc Mélenchon (Pending Dec 10–13 Member Vote)",
+      "statusFr": "RETRAIT (30 nov. 2026) — Soutient Jean-Luc Mélenchon (vote des adhérents du 10 au 13 déc.)",
+      "bioEn": "National secretary of Les Écologistes who announced on November 30, 2026 the withdrawal of her presidential bid to campaign for Jean-Luc Mélenchon under a joint programmatic and legislative pact (95 constituencies reserved for Greens), subject to party member ratification on December 10–13.",
+      "bioFr": "Secrétaire nationale des Écologistes ayant annoncé le 30 novembre 2026 le retrait de sa candidature au profit de Jean-Luc Mélenchon dans le cadre d'un accord programmatique et législatif (95 circonscriptions réservées), soumis au vote des adhérents du 10 au 13 décembre.",
+      "pillarsEn": ["Withdrew presidential bid on Nov 30, 2026 to back Jean-Luc Mélenchon", "Joint LFI–Écologistes legislative pact reserving 95 constituencies & budget discipline", "100% renewable electricity, food social security & pesticide phase-out"],
+      "pillarsFr": ["Retrait de sa candidature le 30 nov. 2026 pour faire campagne pour Jean-Luc Mélenchon", "Accord législatif commun avec LFI réservant 95 circonscriptions aux Écologistes", "100 % d'énergies renouvelables, sécurité sociale de l'alimentation et sortie des pesticides"]
     }
   ],
   "news": [
+    {
+      "id": "n0",
+      "dateEn": "Nov 30 – Dec 1, 2026",
+      "dateFr": "30 nov. – 1er déc. 2026",
+      "source": "France 2 / LCP / AFP",
+      "titleEn": "Marine Tondelier withdraws presidential bid and signs coalition pact to back Jean-Luc Mélenchon",
+      "titleFr": "Marine Tondelier retire sa candidature et conclut un accord avec LFI pour soutenir Jean-Luc Mélenchon",
+      "summaryEn": "Speaking on France 2 on November 30, Les Écologistes leader Marine Tondelier dropped out of the presidential race to campaign for Jean-Luc Mélenchon under a joint programmatic and legislative agreement reserving 95 constituencies for the Greens. Green party members will vote to ratify the deal on December 10–13.",
+      "summaryFr": "Sur France 2 le 30 novembre, la secrétaire nationale des Écologistes Marine Tondelier a annoncé le retrait de sa candidature au profit de Jean-Luc Mélenchon, assorti d'un accord de coalition législative réservant 95 circonscriptions aux Écologistes. Les militants voteront du 10 au 13 décembre pour ratifier cet accord."
+    },
     {
       "id": "n1",
       "dateEn": "Dec 3, 2026",
@@ -357,11 +375,21 @@
       "source": "France Info",
       "titleEn": "Dominique de Villepin officially enters the 2027 presidential race",
       "titleFr": "Dominique de Villepin officialise sa candidature à l'élection présidentielle",
-      "summaryEn": "Former Prime Minister Dominique de Villepin launched an independent Gaullist candidacy focused on foreign policy autonomy and social cohesion.",
+      "summaryEn": "Former Prime Minister Dominique de Villepin launched an independent Gaullist campaign centered on foreign policy autonomy and national cohesion.",
       "summaryFr": "L'ancien Premier ministre a lancé sa candidature indépendante sous la bannière gaulliste, centrée sur la diplomatie et la concorde nationale."
     }
   ],
   "factChecks": [
+    {
+      "id": "fc0",
+      "dateEn": "Dec 2, 2026",
+      "dateFr": "2 déc. 2026",
+      "verdict": "CONTEXT",
+      "claimEn": "\"The LFI–Écologistes presidential alliance is already final and binding.\"",
+      "claimFr": "« L'accord présidentiel entre LFI et Les Écologistes est déjà définitivement entériné. »",
+      "analysisEn": "Needs context: While Marine Tondelier announced the coalition pact with Jean-Luc Mélenchon on November 30, Les Écologistes' party rules require a membership ratification vote scheduled for December 10–13, 2026 before the withdrawal becomes formal.",
+      "analysisFr": "À nuancer : si Marine Tondelier a annoncé l'accord de coalition avec Jean-Luc Mélenchon le 30 novembre, les statuts des Écologistes imposent une consultation des adhérents prévue du 10 au 13 décembre 2026 pour le valider définitivement."
+    },
     {
       "id": "fc1",
       "dateEn": "Dec 2, 2026",
@@ -369,8 +397,8 @@
       "verdict": "CONTEXT",
       "claimEn": "\"David Lisnard already leads Jean-Luc Mélenchon in all first-round polls.\"",
       "claimFr": "« David Lisnard devance déjà Jean-Luc Mélenchon dans tous les sondages de 1er tour. »",
-      "analysisEn": "Needs context: Lisnard overtakes Mélenchon (22% vs 20%) ONLY in Ifop's hypothetical scenario where Philippe, Attal, and Retailleau withdraw. In multi-candidate baseline polls, Mélenchon still leads Lisnard (16%–21% vs 10%–15%).",
-      "analysisFr": "À nuancer : Lisnard ne devance Mélenchon (22 % contre 20 %) que dans l'hypothèse Ifop où Philippe, Attal et Retailleau se retirent. Dans les scénarios à candidatures multiples, Mélenchon reste deuxième (16–21 % contre 10–15 %)."
+      "analysisEn": "Needs context: Lisnard overtakes Mélenchon (22% vs 20%) ONLY in Ifop's hypothetical scenario where Philippe, Attal, and Retailleau withdraw. In multi-candidate baseline polls, Mélenchon still leads Lisnard.",
+      "analysisFr": "À nuancer : Lisnard ne devance Mélenchon (22 % contre 20 %) que dans l'hypothèse Ifop où Philippe, Attal et Retailleau se retirent. Dans les scénarios à candidatures multiples, Mélenchon reste deuxième."
     },
     {
       "id": "fc2",
