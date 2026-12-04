@@ -2,10 +2,25 @@ import React, { useState, useEffect } from 'react';
 import {
   BarChart3, Compass, Scale, Calendar, Newspaper, CheckCircle2,
   AlertTriangle, XCircle, Clock, ArrowRight, ShieldCheck, Home,
-  TrendingUp, Users, Vote, Landmark, FileSignature, Tv, FileText, X, Info
+  TrendingUp, Users, Vote, Landmark, FileSignature, Tv, FileText, X, Info, Lock, LogOut
 } from 'lucide-react';
 
+const EXPECTED_USER = import.meta.env.VITE_SITE_USER || 'elysee';
+const EXPECTED_PASS = import.meta.env.VITE_SITE_PASS || '2027';
+const AUTH_STORAGE_KEY = 'elysee2027_auth_ok';
+
 export default function App() {
+  const [authenticated, setAuthenticated] = useState(() => {
+    try {
+      return sessionStorage.getItem(AUTH_STORAGE_KEY) === '1';
+    } catch {
+      return false;
+    }
+  });
+  const [usernameInput, setUsernameInput] = useState('');
+  const [passwordInput, setPasswordInput] = useState('');
+  const [authError, setAuthError] = useState(false);
+
   const [data, setData] = useState(null);
   const [lang, setLang] = useState('en');
   const [activeTab, setActiveTab] = useState('overview');
@@ -16,14 +31,149 @@ export default function App() {
   const [showWithdrawn, setShowWithdrawn] = useState(true);
   const [compareIds, setCompareIds] = useState(['lepen', 'lisnard', 'melenchon']);
   const [factFilter, setFactFilter] = useState('ALL');
-  const [legalModalTab, setLegalModalTab] = useState(null); // null | 'legal' | 'methodology'
+  const [legalModalTab, setLegalModalTab] = useState(null);
 
   useEffect(() => {
+    if (!authenticated) return;
     fetch('/data/election-2027.json')
       .then((res) => res.json())
       .then((json) => setData(json))
       .catch((err) => console.error('Failed to load election data:', err));
-  }, []);
+  }, [authenticated]);
+
+  const isEn = lang === 'en';
+
+  const handleLogin = (e) => {
+    e.preventDefault();
+    if (
+      usernameInput.trim() === EXPECTED_USER &&
+      passwordInput === EXPECTED_PASS
+    ) {
+      setAuthenticated(true);
+      setAuthError(false);
+      setPasswordInput('');
+      try {
+        sessionStorage.setItem(AUTH_STORAGE_KEY, '1');
+      } catch {
+        // Ignore storage errors in restricted browsing modes
+      }
+    } else {
+      setAuthError(true);
+    }
+  };
+
+  const handleLogout = () => {
+    setAuthenticated(false);
+    setPasswordInput('');
+    try {
+      sessionStorage.removeItem(AUTH_STORAGE_KEY);
+    } catch {
+      // Ignore storage errors
+    }
+  };
+
+  if (!authenticated) {
+    return (
+      <div className="min-h-screen bg-slate-950 text-white flex items-center justify-center p-4 font-sans">
+        <div className="w-full max-w-md bg-slate-900 border border-slate-800 rounded-2xl p-6 sm:p-8 shadow-xl space-y-6">
+          <div className="flex items-center justify-between">
+            <div className="flex items-center gap-3">
+              <div className="flex h-8 w-3 rounded overflow-hidden">
+                <span className="w-1 bg-blue-600" />
+                <span className="w-1 bg-white" />
+                <span className="w-1 bg-red-600" />
+              </div>
+              <div>
+                <h1 className="text-lg font-extrabold tracking-tight">ÉLYSÉE 2027</h1>
+                <p className="text-xs text-slate-400">elysee2027.eu</p>
+              </div>
+            </div>
+
+            <div className="flex items-center bg-slate-950 border border-slate-800 rounded-lg p-0.5 text-xs font-semibold">
+              <button
+                type="button"
+                onClick={() => setLang('en')}
+                className={`px-2.5 py-1 rounded-md transition ${
+                  isEn ? 'bg-blue-600 text-white' : 'text-slate-400 hover:text-white'
+                }`}
+              >
+                EN
+              </button>
+              <button
+                type="button"
+                onClick={() => setLang('fr')}
+                className={`px-2.5 py-1 rounded-md transition ${
+                  !isEn ? 'bg-blue-600 text-white' : 'text-slate-400 hover:text-white'
+                }`}
+              >
+                FR
+              </button>
+            </div>
+          </div>
+
+          <div className="space-y-1.5">
+            <div className="inline-flex items-center gap-1.5 text-xs font-semibold text-blue-300 bg-blue-950/80 border border-blue-800/60 px-2.5 py-1 rounded-full">
+              <Lock className="w-3.5 h-3.5" />
+              {isEn ? 'Restricted Access' : 'Accès réservé'}
+            </div>
+            <h2 className="text-xl font-bold">
+              {isEn ? 'Sign in to Observatory' : 'Connexion à l’Observatoire'}
+            </h2>
+            <p className="text-xs text-slate-400">
+              {isEn
+                ? 'Enter your username and password to view 2027 polling, scenarios, and analysis.'
+                : 'Saisissez votre identifiant et votre mot de passe pour accéder aux données 2027.'}
+            </p>
+          </div>
+
+          <form onSubmit={handleLogin} className="space-y-4">
+            <div className="space-y-1">
+              <label className="block text-xs font-semibold text-slate-300">
+                {isEn ? 'Username' : 'Identifiant'}
+              </label>
+              <input
+                type="text"
+                autoComplete="username"
+                value={usernameInput}
+                onChange={(e) => setUsernameInput(e.target.value)}
+                className="w-full px-3.5 py-2 rounded-lg bg-slate-950 border border-slate-700 text-sm text-white focus:outline-none focus:border-blue-500"
+                required
+              />
+            </div>
+
+            <div className="space-y-1">
+              <label className="block text-xs font-semibold text-slate-300">
+                {isEn ? 'Password' : 'Mot de passe'}
+              </label>
+              <input
+                type="password"
+                autoComplete="current-password"
+                value={passwordInput}
+                onChange={(e) => setPasswordInput(e.target.value)}
+                className="w-full px-3.5 py-2 rounded-lg bg-slate-950 border border-slate-700 text-sm text-white focus:outline-none focus:border-blue-500"
+                required
+              />
+            </div>
+
+            {authError && (
+              <div className="text-xs text-red-300 bg-red-950/60 border border-red-800/70 rounded-lg px-3 py-2">
+                {isEn
+                  ? 'Incorrect username or password. Please try again.'
+                  : 'Identifiant ou mot de passe incorrect. Veuillez réessayer.'}
+              </div>
+            )}
+
+            <button
+              type="submit"
+              className="w-full py-2.5 px-4 rounded-lg bg-blue-600 hover:bg-blue-500 text-white text-sm font-semibold transition cursor-pointer"
+            >
+              {isEn ? 'Unlock Observatory' : 'Accéder à l’observatoire'}
+            </button>
+          </form>
+        </div>
+      </div>
+    );
+  }
 
   if (!data) {
     return (
@@ -36,7 +186,6 @@ export default function App() {
     );
   }
 
-  const isEn = lang === 'en';
   const daysLeft = Math.max(
     0,
     Math.ceil((new Date(data.meta.electionRound1) - new Date()) / (1000 * 60 * 60 * 24))
@@ -233,6 +382,15 @@ export default function App() {
                 FR
               </button>
             </div>
+
+            <button
+              onClick={handleLogout}
+              title={isEn ? 'Lock site' : 'Verrouiller'}
+              className="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg bg-slate-900 hover:bg-slate-800 text-slate-300 hover:text-white border border-slate-700 text-xs font-medium transition cursor-pointer"
+            >
+              <LogOut className="w-3.5 h-3.5" />
+              <span className="hidden md:inline">{isEn ? 'Lock' : 'Verrouiller'}</span>
+            </button>
           </div>
         </div>
 
@@ -625,7 +783,6 @@ export default function App() {
                 </tbody>
               </table>
 
-              {/* Statutory Law of 19 July 1977 Disclosure Bar */}
               <div className="text-xs text-slate-600 bg-slate-50 border border-slate-200 rounded-lg p-3.5 flex flex-wrap items-center justify-between gap-2">
                 <div>
                   <span className="font-semibold text-slate-800">
@@ -681,7 +838,6 @@ export default function App() {
                 </div>
               </div>
 
-              {/* Toggle & Legend for Withdrawn / Allied Contenders */}
               <div className="flex flex-wrap items-center justify-between gap-2 mb-4 text-xs text-slate-500 bg-slate-50 px-3 py-2 rounded-lg border border-slate-200">
                 <div className="flex items-center gap-3">
                   <span className="inline-flex items-center gap-1.5">
@@ -704,7 +860,6 @@ export default function App() {
                 </label>
               </div>
 
-              {/* SVG Compass */}
               <div className="relative aspect-square max-w-md mx-auto bg-slate-50 rounded-xl border border-slate-200 p-4">
                 <svg viewBox="-115 -115 230 230" className="w-full h-full overflow-visible">
                   <line x1="-100" y1="0" x2="100" y2="0" stroke="#cbd5e1" strokeWidth="1.5" />
@@ -769,7 +924,6 @@ export default function App() {
               </p>
             </div>
 
-            {/* Candidate Detail Card */}
             <div className="lg:col-span-5 bg-white rounded-xl border border-slate-200 p-5 shadow-sm flex flex-col justify-between">
               <div className="space-y-4">
                 <div className="flex items-start justify-between gap-3">
@@ -934,7 +1088,6 @@ export default function App() {
         {/* TAB 4: ROAD TO THE ÉLYSÉE */}
         {activeTab === 'roadmap' && (
           <div className="space-y-6">
-            {/* Discursive Introduction */}
             <section className="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm space-y-5">
               <div className="flex flex-wrap items-start justify-between gap-3 border-b border-slate-100 pb-4">
                 <div>
@@ -970,7 +1123,6 @@ export default function App() {
                 </p>
               </div>
 
-              {/* Three Institutional Pillars */}
               <div className="grid grid-cols-1 md:grid-cols-3 gap-4 pt-2">
                 {institutionalPillars.map((pillar, idx) => {
                   const Icon = pillar.icon;
@@ -994,7 +1146,6 @@ export default function App() {
               </div>
             </section>
 
-            {/* Chronological Timeline */}
             <section className="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm space-y-5">
               <div>
                 <h3 className="text-lg font-bold text-slate-900">
@@ -1030,7 +1181,6 @@ export default function App() {
         {/* TAB 5: NEWS & FACT-CHECK */}
         {activeTab === 'news' && (
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
-            {/* Dated News Dispatches */}
             <section className="bg-white rounded-xl border border-slate-200 p-5 shadow-sm space-y-4">
               <h2 className="text-lg font-bold">
                 {isEn ? 'Latest Campaign Dispatches' : 'Dernières Dépêches de Campagne'}
@@ -1055,7 +1205,6 @@ export default function App() {
               </div>
             </section>
 
-            {/* Fact-Checking Desk */}
             <section className="bg-white rounded-xl border border-slate-200 p-5 shadow-sm space-y-4">
               <div className="flex flex-wrap items-center justify-between gap-2">
                 <h2 className="text-lg font-bold flex items-center gap-2">
@@ -1158,7 +1307,6 @@ export default function App() {
             className="bg-white rounded-2xl max-w-2xl w-full max-h-[85vh] flex flex-col border border-slate-200 shadow-xl overflow-hidden"
             onClick={(e) => e.stopPropagation()}
           >
-            {/* Modal Header & Switcher */}
             <div className="px-5 py-4 bg-slate-900 text-white flex items-center justify-between gap-3">
               <div className="flex items-center gap-2">
                 <button
@@ -1191,7 +1339,6 @@ export default function App() {
               </button>
             </div>
 
-            {/* Modal Body */}
             <div className="p-6 overflow-y-auto space-y-4 text-xs sm:text-sm text-slate-700 leading-relaxed">
               {legalModalTab === 'legal' ? (
                 <>
@@ -1207,8 +1354,8 @@ export default function App() {
                     </h4>
                     <p>
                       {isEn
-                        ? 'Website: elysee2027.eu — Published on a non-professional, independent informational basis by John Brand, Publication Director. Contact: [contact@elysee2027.eu]. Pursuant to Article 6-III-2 of French Law No. 2004-575 of 21 June 2004 (LCEN), the publisher’s personal residential address has been duly communicated to the hosting provider and domain registrar.'
-                        : 'Site : elysee2027.eu — Édité à titre non professionnel et indépendant par John Brand, Directeur de la publication. Contact : [contact@elysee2027.eu]. Conformément à l’article 6-III-2 de la loi n° 2004-575 du 21 juin 2004 (LCEN), les coordonnées personnelles de l’éditeur ont été communiquées à l’hébergeur et au bureau d’enregistrement.'}
+                        ? 'Website: elysee2027.eu — Published on a non-professional, independent informational basis by [Your Full Name], Publication Director. Contact: [contact@elysee2027.eu]. Pursuant to Article 6-III-2 of French Law No. 2004-575 of 21 June 2004 (LCEN), the publisher’s personal residential address has been duly communicated to the hosting provider and domain registrar.'
+                        : 'Site : elysee2027.eu — Édité à titre non professionnel et indépendant par [Votre Nom et Prénom], Directeur de la publication. Contact : [contact@elysee2027.eu]. Conformément à l’article 6-III-2 de la loi n° 2004-575 du 21 juin 2004 (LCEN), les coordonnées personnelles de l’éditeur ont été communiquées à l’hébergeur et au bureau d’enregistrement.'}
                     </p>
                   </div>
 
@@ -1305,7 +1452,6 @@ export default function App() {
               )}
             </div>
 
-            {/* Modal Footer */}
             <div className="px-6 py-3 bg-slate-50 border-t border-slate-200 flex justify-end">
               <button
                 onClick={() => setLegalModalTab(null)}
