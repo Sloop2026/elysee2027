@@ -2,7 +2,7 @@ import React, { useState, useEffect } from 'react';
 import {
   BarChart3, Compass, Scale, Calendar, Newspaper, CheckCircle2,
   AlertTriangle, XCircle, Clock, ArrowRight, ShieldCheck, Home,
-  TrendingUp, Users, Vote, Landmark, FileSignature, Tv
+  TrendingUp, Users, Vote, Landmark, FileSignature, Tv, FileText, X, Info
 } from 'lucide-react';
 
 export default function App() {
@@ -16,6 +16,7 @@ export default function App() {
   const [showWithdrawn, setShowWithdrawn] = useState(true);
   const [compareIds, setCompareIds] = useState(['lepen', 'lisnard', 'melenchon']);
   const [factFilter, setFactFilter] = useState('ALL');
+  const [legalModalTab, setLegalModalTab] = useState(null); // null | 'legal' | 'methodology'
 
   useEffect(() => {
     fetch('/data/election-2027.json')
@@ -173,7 +174,7 @@ export default function App() {
   ];
 
   return (
-    <div className="min-h-screen bg-slate-50 text-slate-900 font-sans">
+    <div className="min-h-screen flex flex-col bg-slate-50 text-slate-900 font-sans">
       {/* Header */}
       <header className="bg-slate-950 text-white border-b border-slate-800 sticky top-0 z-30">
         <div className="max-w-7xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between gap-3">
@@ -259,7 +260,7 @@ export default function App() {
       </header>
 
       {/* Main Content */}
-      <main className="max-w-7xl mx-auto px-4 py-6 space-y-6">
+      <main className="flex-1 max-w-7xl w-full mx-auto px-4 py-6 space-y-6">
         {/* TAB 0: OPENING OVERVIEW PAGE */}
         {activeTab === 'overview' && (
           <div className="space-y-6">
@@ -592,9 +593,9 @@ export default function App() {
               </div>
             </section>
 
-            {/* Full 4-Poll Table */}
-            <section className="bg-white rounded-xl border border-slate-200 p-5 shadow-sm overflow-x-auto">
-              <h2 className="text-lg font-bold mb-3">
+            {/* Full 4-Poll Table + Statutory Disclosure */}
+            <section className="bg-white rounded-xl border border-slate-200 p-5 shadow-sm overflow-x-auto space-y-4">
+              <h2 className="text-lg font-bold">
                 {isEn
                   ? 'Latest Multi-Candidate Polling Matrix (Baseline)'
                   : 'Tableau Comparatif des Derniers Sondages (Scénario de Référence)'}
@@ -623,11 +624,33 @@ export default function App() {
                   ))}
                 </tbody>
               </table>
+
+              {/* Statutory Law of 19 July 1977 Disclosure Bar */}
+              <div className="text-xs text-slate-600 bg-slate-50 border border-slate-200 rounded-lg p-3.5 flex flex-wrap items-center justify-between gap-2">
+                <div>
+                  <span className="font-semibold text-slate-800">
+                    {isEn ? 'Statutory Disclosure (Law of 19 July 1977): ' : 'Mentions obligatoires (Loi du 19 juillet 1977) : '}
+                  </span>
+                  {data.institutes
+                    .map((inst) => `${inst.name} (${isEn ? inst.datesEn : inst.datesFr}, n=${inst.sample})`)
+                    .join(' • ')}
+                  .{' '}
+                  {isEn
+                    ? 'Polls measure snapshots of opinion within statistical margins of error, not election predictions.'
+                    : 'Les sondages mesurent un rapport de force à un instant donné dans la limite des marges d’erreur, et non une prédiction.'}
+                </div>
+                <button
+                  onClick={() => setLegalModalTab('methodology')}
+                  className="text-blue-700 hover:underline font-semibold whitespace-nowrap"
+                >
+                  {isEn ? 'Full methodology & Commission des sondages →' : 'Méthodologie & Commission des sondages →'}
+                </button>
+              </div>
             </section>
           </div>
         )}
 
-        {/* TAB 2: CANDIDATES & COMPASS (WITH VISUAL POLISH FOR WITHDRAWN / ALLIED CONTENDERS) */}
+        {/* TAB 2: CANDIDATES & COMPASS */}
         {activeTab === 'compass' && (
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-6">
             <div className="lg:col-span-7 bg-white rounded-xl border border-slate-200 p-5 shadow-sm">
@@ -1091,6 +1114,209 @@ export default function App() {
           </div>
         )}
       </main>
+
+      {/* Bilingual Footer */}
+      <footer className="bg-slate-950 text-slate-400 border-t border-slate-800 mt-10">
+        <div className="max-w-7xl mx-auto px-4 py-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-xs">
+          <div className="space-y-1">
+            <div className="text-slate-200 font-semibold">
+              ÉLYSÉE 2027 — elysee2027.eu
+            </div>
+            <p>
+              {isEn
+                ? 'Independent bilingual electoral observatory. No tracking cookies or personal data collected.'
+                : 'Observatoire électoral bilingue indépendant. Aucun cookie traceur ni donnée personnelle collectée.'}
+            </p>
+          </div>
+
+          <div className="flex flex-wrap items-center gap-3">
+            <button
+              onClick={() => setLegalModalTab('legal')}
+              className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-slate-900 hover:bg-slate-800 text-slate-200 border border-slate-700 transition font-medium"
+            >
+              <FileText className="w-3.5 h-3.5 text-blue-400" />
+              {isEn ? 'Legal Notice (LCEN)' : 'Mentions légales'}
+            </button>
+            <button
+              onClick={() => setLegalModalTab('methodology')}
+              className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-slate-900 hover:bg-slate-800 text-slate-200 border border-slate-700 transition font-medium"
+            >
+              <Info className="w-3.5 h-3.5 text-blue-400" />
+              {isEn ? 'Polling Methodology & 1977 Law' : 'Méthodologie & Loi de 1977'}
+            </button>
+          </div>
+        </div>
+      </footer>
+
+      {/* Legal Notice & Polling Methodology Modal */}
+      {legalModalTab && (
+        <div
+          className="fixed inset-0 z-50 bg-slate-950/75 backdrop-blur-xs flex items-center justify-center p-4"
+          onClick={() => setLegalModalTab(null)}
+        >
+          <div
+            className="bg-white rounded-2xl max-w-2xl w-full max-h-[85vh] flex flex-col border border-slate-200 shadow-xl overflow-hidden"
+            onClick={(e) => e.stopPropagation()}
+          >
+            {/* Modal Header & Switcher */}
+            <div className="px-5 py-4 bg-slate-900 text-white flex items-center justify-between gap-3">
+              <div className="flex items-center gap-2">
+                <button
+                  onClick={() => setLegalModalTab('legal')}
+                  className={`px-3 py-1.5 rounded-lg text-xs font-semibold transition ${
+                    legalModalTab === 'legal'
+                      ? 'bg-blue-600 text-white'
+                      : 'bg-slate-800 text-slate-300 hover:text-white'
+                  }`}
+                >
+                  {isEn ? 'Legal Notice (LCEN)' : 'Mentions légales'}
+                </button>
+                <button
+                  onClick={() => setLegalModalTab('methodology')}
+                  className={`px-3 py-1.5 rounded-lg text-xs font-semibold transition ${
+                    legalModalTab === 'methodology'
+                      ? 'bg-blue-600 text-white'
+                      : 'bg-slate-800 text-slate-300 hover:text-white'
+                  }`}
+                >
+                  {isEn ? 'Polling Methodology' : 'Méthodologie des sondages'}
+                </button>
+              </div>
+              <button
+                onClick={() => setLegalModalTab(null)}
+                aria-label="Close"
+                className="p-1.5 rounded-lg text-slate-400 hover:text-white hover:bg-slate-800 transition"
+              >
+                <X className="w-4 h-4" />
+              </button>
+            </div>
+
+            {/* Modal Body */}
+            <div className="p-6 overflow-y-auto space-y-4 text-xs sm:text-sm text-slate-700 leading-relaxed">
+              {legalModalTab === 'legal' ? (
+                <>
+                  <h3 className="text-lg font-extrabold text-slate-900">
+                    {isEn
+                      ? 'Legal Notice — French Digital Economy Law (LCEN)'
+                      : 'Mentions légales — Loi pour la confiance dans l’économie numérique (LCEN)'}
+                  </h3>
+
+                  <div className="space-y-1.5">
+                    <h4 className="font-bold text-slate-900">
+                      {isEn ? '1. Site Publisher & Publication Director' : '1. Éditeur du site et Directeur de la publication'}
+                    </h4>
+                    <p>
+                      {isEn
+                        ? 'Website: elysee2027.eu — Published on a non-professional, independent informational basis by [Your Full Name], Publication Director. Contact: [contact@elysee2027.eu]. Pursuant to Article 6-III-2 of French Law No. 2004-575 of 21 June 2004 (LCEN), the publisher’s personal residential address has been duly communicated to the hosting provider and domain registrar.'
+                        : 'Site : elysee2027.eu — Édité à titre non professionnel et indépendant par [Votre Nom et Prénom], Directeur de la publication. Contact : [contact@elysee2027.eu]. Conformément à l’article 6-III-2 de la loi n° 2004-575 du 21 juin 2004 (LCEN), les coordonnées personnelles de l’éditeur ont été communiquées à l’hébergeur et au bureau d’enregistrement.'}
+                    </p>
+                  </div>
+
+                  <div className="space-y-1.5">
+                    <h4 className="font-bold text-slate-900">
+                      {isEn ? '2. Hosting Provider' : '2. Hébergement'}
+                    </h4>
+                    <p>
+                      {isEn
+                        ? 'Hosted by Vercel Inc., 440 N Barranca Ave #4133, Covina, CA 91723, United States (https://vercel.com). Domain registration managed via One.com.'
+                        : 'Hébergé par Vercel Inc., 440 N Barranca Ave #4133, Covina, CA 91723, États-Unis (https://vercel.com). Nom de domaine enregistré auprès de One.com.'}
+                    </p>
+                  </div>
+
+                  <div className="space-y-1.5">
+                    <h4 className="font-bold text-slate-900">
+                      {isEn ? '3. Intellectual Property & Editorial Sources' : '3. Propriété intellectuelle et sources éditoriales'}
+                    </h4>
+                    <p>
+                      {isEn
+                        ? 'Original visual visualizations, interface code, and analytical summaries are the property of elysee2027.eu. Polling figures and public institutional dates remain the property of their respective polling institutes and public bodies and are cited strictly for informational and analytical purposes with source attribution.'
+                        : 'Les visualisations originales, le code de l’interface et les synthèses analytiques sont propres à elysee2027.eu. Les données de sondage et dates institutionnelles demeurent la propriété de leurs instituts et organismes respectifs et sont citées à titre purement informatif et analytique avec mention de leur source.'}
+                    </p>
+                  </div>
+
+                  <div className="space-y-1.5">
+                    <h4 className="font-bold text-slate-900">
+                      {isEn ? '4. Privacy & Cookies (GDPR / RGPD)' : '4. Données personnelles et cookies (RGPD)'}
+                    </h4>
+                    <p>
+                      {isEn
+                        ? 'elysee2027.eu does not use advertising trackers, behavioral profiling, or third-party cookies, and collects no personal data from visitors.'
+                        : 'Le site elysee2027.eu n’utilise aucun cookie publicitaire, traceur comportemental ou outil de profilage tiers, et ne collecte aucune donnée personnelle auprès de ses visiteurs.'}
+                    </p>
+                  </div>
+                </>
+              ) : (
+                <>
+                  <h3 className="text-lg font-extrabold text-slate-900">
+                    {isEn
+                      ? 'Polling Methodology & French Electoral Regulations'
+                      : 'Méthodologie des sondages et cadre légal français'}
+                  </h3>
+
+                  <div className="space-y-1.5">
+                    <h4 className="font-bold text-slate-900">
+                      {isEn
+                        ? '1. Mandatory Disclosures (Law of 19 July 1977)'
+                        : '1. Mentions obligatoires (Loi du 19 juillet 1977)'}
+                    </h4>
+                    <p>
+                      {isEn
+                        ? 'In accordance with French Law No. 77-808 of 19 July 1977 relating to the publication and broadcasting of certain opinion polls, each survey cited on this site specifies the polling institute, fieldwork dates, and sample size:'
+                        : 'Conformément à la loi n° 77-808 du 19 juillet 1977 relative à la publication et à la diffusion de certains sondages d’opinion, chaque enquête présentée précise l’institut réalisateur, les dates de terrain et la taille de l’échantillon :'}
+                    </p>
+                    <ul className="list-disc pl-5 space-y-1 text-slate-600">
+                      {data.institutes.map((inst) => (
+                        <li key={inst.id}>
+                          <strong>{inst.name}</strong> — {isEn ? inst.datesEn : inst.datesFr} (
+                          {isEn ? `sample: ${inst.sample} respondents, quota method` : `échantillon : ${inst.sample} personnes, méthode des quotas`})
+                        </li>
+                      ))}
+                    </ul>
+                    <p className="pt-1">
+                      {isEn
+                        ? 'Every voter has the right to consult the complete technical notice filed by each polling institute with the French Commission des sondages (https://www.commission-des-sondages.fr).'
+                        : 'Tout citoyen dispose du droit de consulter la notice technique complète déposée par chaque institut auprès de la Commission des sondages (https://www.commission-des-sondages.fr).'}
+                    </p>
+                  </div>
+
+                  <div className="space-y-1.5">
+                    <h4 className="font-bold text-slate-900">
+                      {isEn ? '2. Margins of Error & Interpretation' : '2. Marges d’erreur et interprétation'}
+                    </h4>
+                    <p>
+                      {isEn
+                        ? 'Opinion polls provide an indicative snapshot of voting intentions at the time of fieldwork, not a forecast of election outcomes. For samples of 900 to 2,100 respondents at a 95% confidence level, statistical margins of error typically range between ±1.4 and ±3.2 percentage points depending on the score observed.'
+                        : 'Les sondages constituent une photographie indicative des intentions de vote au moment du terrain et non une prévision du résultat final. Pour des échantillons de 900 à 2 100 personnes (intervalle de confiance à 95 %), les marges d’erreur statistiques se situent généralement entre ±1,4 et ±3,2 points selon le niveau du score mesuré.'}
+                    </p>
+                  </div>
+
+                  <div className="space-y-1.5">
+                    <h4 className="font-bold text-slate-900">
+                      {isEn ? '3. Pre-Election Blackout Period (Période de réserve)'
+                      : '3. Période de réserve électorale (Code électoral)'}
+                    </h4>
+                    <p>
+                      {isEn
+                        ? 'Pursuant to Article L. 52-2 of the French Electoral Code and Article 11 of the Law of 19 July 1977, publication or commentary on any electoral poll is suspended from midnight on the Friday preceding each ballot—specifically April 17–18, 2027 (Round 1) and May 1–2, 2027 (Round 2)—until polls close at 20:00 CET.'
+                        : 'En application de l’article L. 52-2 du Code électoral et de l’article 11 de la loi du 19 juillet 1977, toute publication ou commentaire de sondage électoral est suspendu à compter du vendredi à minuit précédant chaque tour de scrutin — soit les 17–18 avril 2027 (1er tour) et 1er–2 mai 2027 (2nd tour) — jusqu’à la fermeture des derniers bureaux de vote à 20 h.'}
+                    </p>
+                  </div>
+                </>
+              )}
+            </div>
+
+            {/* Modal Footer */}
+            <div className="px-6 py-3 bg-slate-50 border-t border-slate-200 flex justify-end">
+              <button
+                onClick={() => setLegalModalTab(null)}
+                className="px-4 py-1.5 rounded-lg bg-slate-900 hover:bg-slate-800 text-white text-xs font-semibold transition"
+              >
+                {isEn ? 'Close' : 'Fermer'}
+              </button>
+            </div>
+          </div>
+        </div>
+      )}
     </div>
   );
 }
