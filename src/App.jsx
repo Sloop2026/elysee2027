@@ -13,6 +13,7 @@ export default function App() {
   const [selectedRunoff, setSelectedRunoff] = useState('lisnard');
   const [selectedCandidateId, setSelectedCandidateId] = useState('lepen');
   const [blocFilter, setBlocFilter] = useState('all');
+  const [showWithdrawn, setShowWithdrawn] = useState(true);
   const [compareIds, setCompareIds] = useState(['lepen', 'lisnard', 'melenchon']);
   const [factFilter, setFactFilter] = useState('ALL');
 
@@ -45,10 +46,11 @@ export default function App() {
   const activeCandidate =
     data.candidates.find((c) => c.id === selectedCandidateId) || data.candidates[0];
 
-  const filteredCandidates =
-    blocFilter === 'all'
-      ? data.candidates
-      : data.candidates.filter((c) => c.bloc === blocFilter);
+  const filteredCandidates = data.candidates.filter((c) => {
+    const matchesBloc = blocFilter === 'all' || c.bloc === blocFilter;
+    const matchesStatus = showWithdrawn || !c.withdrawn;
+    return matchesBloc && matchesStatus;
+  });
 
   const toggleCompare = (id) => {
     if (compareIds.includes(id)) {
@@ -133,8 +135,8 @@ export default function App() {
       dateFr: 'Nov. 2026 – Janv. 2027',
       titleEn: 'Primary Debates & Coalition Negotiations',
       titleFr: 'Négociations d’alliances et candidatures uniques',
-      descEn: 'Center-right (Lisnard, Philippe, Retailleau) and center-left (Glucksmann, Tondelier) weigh consolidation to avoid first-round elimination.',
-      descFr: 'La droite/centre et la gauche réformiste arbitrent d’éventuelles candidatures uniques pour accéder au second tour.',
+      descEn: 'Center-right (Lisnard, Philippe, Retailleau) and center-left (Glucksmann) weigh consolidation while Les Écologistes vote Dec 10–13 on ratifying their Nov 30 pact backing Jean-Luc Mélenchon.',
+      descFr: 'La droite/centre et la gauche réformiste arbitrent d’éventuelles candidatures uniques tandis que Les Écologistes votent du 10 au 13 déc. sur la ratification de leur accord du 30 nov. avec Jean-Luc Mélenchon.',
     },
     {
       dateEn: 'Feb – Mid-March 2027',
@@ -625,15 +627,15 @@ export default function App() {
           </div>
         )}
 
-        {/* TAB 2: CANDIDATES & COMPASS */}
+        {/* TAB 2: CANDIDATES & COMPASS (WITH VISUAL POLISH FOR WITHDRAWN / ALLIED CONTENDERS) */}
         {activeTab === 'compass' && (
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-6">
             <div className="lg:col-span-7 bg-white rounded-xl border border-slate-200 p-5 shadow-sm">
-              <div className="flex flex-wrap items-center justify-between gap-2 mb-4">
+              <div className="flex flex-wrap items-center justify-between gap-2 mb-3">
                 <h2 className="text-lg font-bold">
                   {isEn ? '2027 Interactive Political Compass' : 'Boussole Politique Interactive 2027'}
                 </h2>
-                <div className="flex flex-wrap gap-1 text-xs">
+                <div className="flex flex-wrap items-center gap-1 text-xs">
                   {[
                     { id: 'all', labelEn: 'All', labelFr: 'Tous' },
                     { id: 'left', labelEn: 'Left', labelFr: 'Gauche' },
@@ -654,6 +656,29 @@ export default function App() {
                     </button>
                   ))}
                 </div>
+              </div>
+
+              {/* Toggle & Legend for Withdrawn / Allied Contenders */}
+              <div className="flex flex-wrap items-center justify-between gap-2 mb-4 text-xs text-slate-500 bg-slate-50 px-3 py-2 rounded-lg border border-slate-200">
+                <div className="flex items-center gap-3">
+                  <span className="inline-flex items-center gap-1.5">
+                    <span className="w-3 h-3 rounded-full bg-blue-600 inline-block" />
+                    {isEn ? 'Active contender' : 'Candidat actif'}
+                  </span>
+                  <span className="inline-flex items-center gap-1.5">
+                    <span className="w-3 h-3 rounded-full border-2 border-dashed border-amber-600 bg-emerald-600/70 inline-block" />
+                    {isEn ? 'Withdrawn / Allied' : 'Retrait / Rallié'}
+                  </span>
+                </div>
+                <label className="inline-flex items-center gap-1.5 cursor-pointer font-medium text-slate-700">
+                  <input
+                    type="checkbox"
+                    checked={showWithdrawn}
+                    onChange={(e) => setShowWithdrawn(e.target.checked)}
+                    className="rounded border-slate-300 text-blue-600"
+                  />
+                  {isEn ? 'Show withdrawn' : 'Afficher les retraits'}
+                </label>
               </div>
 
               {/* SVG Compass */}
@@ -678,13 +703,24 @@ export default function App() {
 
                   {filteredCandidates.map((cand) => {
                     const isSelected = cand.id === activeCandidate.id;
+                    const isWithdrawn = Boolean(cand.withdrawn);
                     return (
                       <g
                         key={cand.id}
                         transform={`translate(${cand.x}, ${-cand.y})`}
                         onClick={() => setSelectedCandidateId(cand.id)}
                         className="cursor-pointer"
+                        opacity={isWithdrawn && !isSelected ? 0.72 : 1}
                       >
+                        {isWithdrawn && (
+                          <circle
+                            r={isSelected ? 16 : 13}
+                            fill="none"
+                            stroke="#d97706"
+                            strokeWidth="1.5"
+                            strokeDasharray="2.5 2"
+                          />
+                        )}
                         <circle
                           r={isSelected ? 13 : 10}
                           fill={cand.color}
@@ -705,8 +741,8 @@ export default function App() {
               </div>
               <p className="text-center text-xs text-slate-400 mt-2">
                 {isEn
-                  ? 'Click any dot on the compass to inspect the candidate’s profile and platform.'
-                  : 'Cliquez sur un point de la boussole pour afficher la fiche et le programme du candidat.'}
+                  ? 'Click any dot on the compass to inspect the candidate’s profile, alliance status, and platform.'
+                  : 'Cliquez sur un point de la boussole pour afficher la fiche, les ralliements et le programme.'}
               </p>
             </div>
 
@@ -715,23 +751,36 @@ export default function App() {
               <div className="space-y-4">
                 <div className="flex items-start justify-between gap-3">
                   <div>
-                    <span
-                      className="inline-block text-xs font-bold text-white px-2.5 py-0.5 rounded mb-1"
-                      style={{ backgroundColor: activeCandidate.color }}
-                    >
-                      {activeCandidate.party}
-                    </span>
+                    <div className="flex flex-wrap items-center gap-1.5 mb-1">
+                      <span
+                        className="inline-block text-xs font-bold text-white px-2.5 py-0.5 rounded"
+                        style={{ backgroundColor: activeCandidate.color }}
+                      >
+                        {activeCandidate.party}
+                      </span>
+                      {activeCandidate.withdrawn && (
+                        <span className="inline-block text-[11px] font-extrabold uppercase tracking-wide bg-amber-100 text-amber-900 border border-amber-300 px-2 py-0.5 rounded">
+                          {isEn ? 'Withdrawn / Allied' : 'Retrait / Rallié'}
+                        </span>
+                      )}
+                    </div>
                     <h3 className="text-xl font-extrabold text-slate-900">{activeCandidate.name}</h3>
                   </div>
                   <div className="text-right">
-                    <div className="text-xs text-slate-400">{isEn ? '1st Round Avg' : 'Moy. 1er Tour'}</div>
-                    <div className="text-lg font-mono font-extrabold text-slate-900">
+                    <div className="text-xs text-slate-400">{isEn ? 'Status / Avg' : 'Statut / Moy.'}</div>
+                    <div className="text-sm sm:text-base font-mono font-extrabold text-slate-900">
                       {activeCandidate.pollAvg}
                     </div>
                   </div>
                 </div>
 
-                <div className="text-xs font-medium bg-slate-100 text-slate-700 px-3 py-2 rounded-lg">
+                <div
+                  className={`text-xs font-medium px-3 py-2 rounded-lg border ${
+                    activeCandidate.withdrawn
+                      ? 'bg-amber-50 text-amber-950 border-amber-200'
+                      : 'bg-slate-100 text-slate-700 border-slate-200'
+                  }`}
+                >
                   {isEn ? activeCandidate.statusEn : activeCandidate.statusFr}
                 </div>
 
@@ -741,7 +790,7 @@ export default function App() {
 
                 <div>
                   <h4 className="text-xs font-bold uppercase tracking-wider text-slate-500 mb-2">
-                    {isEn ? 'Core Platform Pillars' : 'Axes Programmatiques Clés'}
+                    {isEn ? 'Core Platform & Coalition Pillars' : 'Axes Programmatiques & Accords Clés'}
                   </h4>
                   <ul className="space-y-2">
                     {(isEn ? activeCandidate.pillarsEn : activeCandidate.pillarsFr).map((p, i) => (
@@ -759,13 +808,20 @@ export default function App() {
                   <button
                     key={c.id}
                     onClick={() => setSelectedCandidateId(c.id)}
-                    className={`text-xs px-2 py-1 rounded border ${
+                    className={`text-xs px-2 py-1 rounded border flex items-center gap-1 ${
                       c.id === activeCandidate.id
                         ? 'bg-slate-900 text-white border-slate-900'
+                        : c.withdrawn
+                        ? 'bg-amber-50/70 text-amber-900 border-amber-200 hover:bg-amber-100/70'
                         : 'bg-slate-50 text-slate-600 border-slate-200 hover:bg-slate-100'
                     }`}
                   >
-                    {c.name.split(' ').pop()}
+                    <span>{c.name.split(' ').pop()}</span>
+                    {c.withdrawn && (
+                      <span className="text-[10px] opacity-75">
+                        {isEn ? '(Out)' : '(Retrait)'}
+                      </span>
+                    )}
                   </button>
                 ))}
               </div>
@@ -782,8 +838,8 @@ export default function App() {
               </h2>
               <p className="text-xs text-slate-500">
                 {isEn
-                  ? 'Select 2 to 4 candidates to compare their platform priorities.'
-                  : 'Sélectionnez de 2 à 4 candidats pour comparer leurs priorités.'}
+                  ? 'Select 2 to 4 candidates to compare their platform priorities and coalition agreements.'
+                  : 'Sélectionnez de 2 à 4 candidats pour comparer leurs priorités et accords de coalition.'}
               </p>
             </div>
 
@@ -797,10 +853,12 @@ export default function App() {
                     className={`px-3 py-1.5 rounded-lg text-xs font-semibold border transition ${
                       active
                         ? 'bg-blue-600 text-white border-blue-600'
+                        : c.withdrawn
+                        ? 'bg-amber-50/70 text-amber-900 border-amber-200 hover:bg-amber-100/70'
                         : 'bg-white text-slate-700 border-slate-200 hover:bg-slate-50'
                     }`}
                   >
-                    {c.name}
+                    {c.name} {c.withdrawn ? (isEn ? '(Withdrawn)' : '(Retrait)') : ''}
                   </button>
                 );
               })}
@@ -811,15 +869,29 @@ export default function App() {
                 const c = data.candidates.find((x) => x.id === id);
                 if (!c) return null;
                 return (
-                  <div key={c.id} className="rounded-xl border border-slate-200 p-4 bg-slate-50/60 space-y-3">
+                  <div
+                    key={c.id}
+                    className={`rounded-xl border p-4 space-y-3 ${
+                      c.withdrawn
+                        ? 'border-amber-300 bg-amber-50/40'
+                        : 'border-slate-200 bg-slate-50/60'
+                    }`}
+                  >
                     <div>
-                      <span
-                        className="text-[11px] font-bold text-white px-2 py-0.5 rounded"
-                        style={{ backgroundColor: c.color }}
-                      >
-                        {c.party}
-                      </span>
-                      <h3 className="text-base font-bold mt-1">{c.name}</h3>
+                      <div className="flex flex-wrap items-center gap-1.5">
+                        <span
+                          className="text-[11px] font-bold text-white px-2 py-0.5 rounded"
+                          style={{ backgroundColor: c.color }}
+                        >
+                          {c.party}
+                        </span>
+                        {c.withdrawn && (
+                          <span className="text-[10px] font-extrabold uppercase bg-amber-100 text-amber-900 border border-amber-300 px-1.5 py-0.5 rounded">
+                            {isEn ? 'Withdrawn' : 'Retrait'}
+                          </span>
+                        )}
+                      </div>
+                      <h3 className="text-base font-bold mt-1.5">{c.name}</h3>
                       <div className="text-xs font-mono text-slate-500">{c.pollAvg}</div>
                     </div>
                     <ul className="space-y-2 text-xs text-slate-700">
@@ -836,7 +908,7 @@ export default function App() {
           </div>
         )}
 
-        {/* TAB 4: ROAD TO THE ÉLYSÉE (WITH DISCURSIVE INSTITUTIONAL OVERVIEW) */}
+        {/* TAB 4: ROAD TO THE ÉLYSÉE */}
         {activeTab === 'roadmap' && (
           <div className="space-y-6">
             {/* Discursive Introduction */}
