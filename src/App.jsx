@@ -2,12 +2,17 @@ import React, { useState, useEffect } from 'react';
 import {
   BarChart3, Compass, Scale, Calendar, Newspaper, CheckCircle2,
   AlertTriangle, XCircle, Clock, ArrowRight, ShieldCheck, Home,
-  TrendingUp, Users, Vote, Landmark, FileSignature, Tv, FileText, X, Info, Lock, LogOut
+  TrendingUp, Users, Vote, Landmark, FileSignature, Tv, FileText,
+  X, Info, Lock, LogOut, MessageSquare
 } from 'lucide-react';
 
 const EXPECTED_USER = import.meta.env.VITE_SITE_USER || 'elysee';
 const EXPECTED_PASS = import.meta.env.VITE_SITE_PASS || '2027';
 const AUTH_STORAGE_KEY = 'elysee2027_auth_ok';
+
+// Update with your preferred contact email and optional Formspree/Web3Forms endpoint
+const CONTACT_EMAIL = 'feedback@elysee2027.eu';
+const FEEDBACK_ENDPOINT = ''; // e.g. 'https://formspree.io/f/yourFormId' for silent direct delivery
 
 export default function App() {
   const [authenticated, setAuthenticated] = useState(() => {
@@ -32,6 +37,15 @@ export default function App() {
   const [compareIds, setCompareIds] = useState(['lepen', 'lisnard', 'melenchon']);
   const [factFilter, setFactFilter] = useState('ALL');
   const [legalModalTab, setLegalModalTab] = useState(null);
+
+  // Feedback modal state
+  const [feedbackOpen, setFeedbackOpen] = useState(false);
+  const [fbRating, setFbRating] = useState('Prefer not to say');
+  const [fbMessage, setFbMessage] = useState('');
+  const [fbName, setFbName] = useState('');
+  const [fbEmail, setFbEmail] = useState('');
+  const [fbOrg, setFbOrg] = useState('');
+  const [fbStatus, setFbStatus] = useState('idle'); // 'idle' | 'sending' | 'sent' | 'error'
 
   useEffect(() => {
     if (!authenticated) return;
@@ -70,6 +84,67 @@ export default function App() {
     } catch {
       // Ignore storage errors
     }
+  };
+
+  const openFeedbackModal = () => {
+    setFbStatus('idle');
+    setFeedbackOpen(true);
+  };
+
+  const handleFeedbackSubmit = async (e) => {
+    e.preventDefault();
+    if (!fbMessage.trim()) return;
+
+    const currentPageLabel = `/${activeTab}`;
+    const payload = {
+      site: 'elysee2027.eu',
+      page: currentPageLabel,
+      language: lang.toUpperCase(),
+      easeOfUse: fbRating,
+      feedback: fbMessage.trim(),
+      name: fbName.trim() || '(not provided)',
+      email: fbEmail.trim() || '(not provided)',
+      organisationOrRole: fbOrg.trim() || '(not provided)',
+    };
+
+    if (FEEDBACK_ENDPOINT) {
+      setFbStatus('sending');
+      try {
+        const res = await fetch(FEEDBACK_ENDPOINT, {
+          method: 'POST',
+          headers: {
+            'Content-Type': 'application/json',
+            Accept: 'application/json',
+          },
+          body: JSON.stringify(payload),
+        });
+        if (!res.ok) throw new Error('Submission failed');
+        setFbStatus('sent');
+        setFbMessage('');
+      } catch {
+        setFbStatus('error');
+      }
+      return;
+    }
+
+    // Default zero-backend mailto fallback pre-filled with all fields
+    const subject = encodeURIComponent(`[Élysée 2027 Feedback] Page ${currentPageLabel}`);
+    const bodyLines = [
+      `Page: ${currentPageLabel} (${lang.toUpperCase()})`,
+      `Ease of use (1-5): ${fbRating}`,
+      ``,
+      `Feedback:`,
+      fbMessage.trim(),
+      ``,
+      `--- About the sender ---`,
+      `Name: ${fbName.trim() || 'Not provided'}`,
+      `Email: ${fbEmail.trim() || 'Not provided'}`,
+      `Organisation or role: ${fbOrg.trim() || 'Not provided'}`,
+    ];
+    const body = encodeURIComponent(bodyLines.join('\n'));
+    window.location.href = `mailto:${CONTACT_EMAIL}?subject=${subject}&body=${body}`;
+    setFbStatus('sent');
+    setFbMessage('');
   };
 
   if (!authenticated) {
@@ -321,6 +396,8 @@ export default function App() {
       descFr: 'Après le traditionnel débat télévisé d’entre-deux-tours, les Français élisent le Président de la République pour cinq ans ; la passation de pouvoirs intervient avant la mi-mai 2027.',
     },
   ];
+
+  const ratingOptions = ['1', '2', '3', '4', '5', 'Prefer not to say'];
 
   return (
     <div className="min-h-screen flex flex-col bg-slate-50 text-slate-900 font-sans">
@@ -1264,8 +1341,43 @@ export default function App() {
         )}
       </main>
 
+      {/* Feedback Strip Banner (Above Footer on Every Page) */}
+      <section className="bg-amber-100/90 border-t border-amber-200/90 mt-10">
+        <div className="max-w-7xl mx-auto px-4 py-4 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+          <div className="flex items-start gap-3">
+            <MessageSquare className="w-5 h-5 text-blue-700 shrink-0 mt-0.5" />
+            <div>
+              <h3 className="text-sm font-extrabold text-slate-900">
+                {isEn ? 'Observatory feedback' : 'Votre avis sur l’observatoire'}
+              </h3>
+              <p className="text-xs sm:text-sm text-slate-700 mt-0.5">
+                {isEn
+                  ? 'You are viewing the Élysée 2027 observatory. Tell us what works, what is confusing, or what data is missing.'
+                  : 'Vous consultez l’observatoire Élysée 2027. Dites-nous ce qui fonctionne bien, ce qui manque ou ce qui pourrait être amélioré.'}
+              </p>
+            </div>
+          </div>
+
+          <div className="flex flex-wrap items-center gap-3 shrink-0">
+            <button
+              onClick={openFeedbackModal}
+              className="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-700 hover:bg-blue-800 text-white text-xs sm:text-sm font-semibold shadow-xs transition cursor-pointer"
+            >
+              <MessageSquare className="w-4 h-4" />
+              {isEn ? 'Send feedback' : 'Donner mon avis'}
+            </button>
+            <a
+              href={`mailto:${CONTACT_EMAIL}`}
+              className="text-xs sm:text-sm text-slate-800 underline hover:text-blue-800 font-medium"
+            >
+              {isEn ? `or email ${CONTACT_EMAIL}` : `ou écrire à ${CONTACT_EMAIL}`}
+            </a>
+          </div>
+        </div>
+      </section>
+
       {/* Bilingual Footer */}
-      <footer className="bg-slate-950 text-slate-400 border-t border-slate-800 mt-10">
+      <footer className="bg-slate-950 text-slate-400 border-t border-slate-800">
         <div className="max-w-7xl mx-auto px-4 py-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-xs">
           <div className="space-y-1">
             <div className="text-slate-200 font-semibold">
@@ -1296,6 +1408,225 @@ export default function App() {
           </div>
         </div>
       </footer>
+
+      {/* Feedback Modal */}
+      {feedbackOpen && (
+        <div
+          className="fixed inset-0 z-50 bg-slate-950/75 backdrop-blur-xs flex items-center justify-center p-4"
+          onClick={() => setFeedbackOpen(false)}
+        >
+          <div
+            className="bg-white rounded-2xl max-w-xl w-full max-h-[90vh] overflow-y-auto border border-slate-200 shadow-2xl p-6 sm:p-7 space-y-5 relative"
+            onClick={(e) => e.stopPropagation()}
+          >
+            <button
+              onClick={() => setFeedbackOpen(false)}
+              aria-label="Close"
+              className="absolute top-5 right-5 p-1.5 rounded-lg text-slate-400 hover:text-slate-700 hover:bg-slate-100 transition"
+            >
+              <X className="w-5 h-5" />
+            </button>
+
+            <div className="space-y-1.5 pr-8">
+              <h3 className="text-xl font-extrabold text-slate-900">
+                {isEn ? 'Send feedback on Élysée 2027' : 'Envoyer un commentaire sur Élysée 2027'}
+              </h3>
+              <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                {isEn
+                  ? 'Thank you for visiting elysee2027.eu. Your feedback goes straight to the observatory team. Only the feedback box is required.'
+                  : 'Merci de consulter elysee2027.eu. Vos remarques sont transmises directement à l’équipe de l’observatoire. Seul le champ commentaire est obligatoire.'}
+              </p>
+            </div>
+
+            <div className="bg-slate-100 text-slate-700 text-xs sm:text-sm px-4 py-2.5 rounded-xl">
+              {isEn
+                ? `We'll include the page you came from (/${activeTab}), so you don't need to say where you were.`
+                : `Nous inclurons automatiquement la section consultée (/${activeTab}), inutile de la préciser.`}
+            </div>
+
+            {fbStatus === 'sent' ? (
+              <div className="rounded-xl bg-emerald-50 border border-emerald-200 p-4 space-y-2 text-sm text-emerald-900">
+                <div className="font-bold flex items-center gap-2">
+                  <CheckCircle2 className="w-4 h-4 text-emerald-600" />
+                  {isEn ? 'Thank you — feedback prepared!' : 'Merci — votre retour a bien été pris en compte !'}
+                </div>
+                <p className="text-xs text-emerald-800">
+                  {FEEDBACK_ENDPOINT
+                    ? isEn
+                      ? 'Your message has been delivered directly.'
+                      : 'Votre message a bien été transmis.'
+                    : isEn
+                    ? `Your email draft to ${CONTACT_EMAIL} has been opened with your details pre-filled.`
+                    : `Votre message pré-rempli à destination de ${CONTACT_EMAIL} a été ouvert dans votre messagerie.`}
+                </p>
+                <button
+                  onClick={() => setFeedbackOpen(false)}
+                  className="mt-2 px-4 py-1.5 rounded-lg bg-emerald-700 hover:bg-emerald-800 text-white text-xs font-semibold transition"
+                >
+                  {isEn ? 'Back to observatory' : 'Retour à l’observatoire'}
+                </button>
+              </div>
+            ) : (
+              <form onSubmit={handleFeedbackSubmit} className="space-y-5">
+                {/* Ease of Use 1–5 + Prefer not to say */}
+                <div className="space-y-1.5">
+                  <div className="text-sm font-bold text-slate-900">
+                    {isEn ? 'How easy was it to use?' : 'Le site vous a-t-il paru facile à utiliser ?'}
+                  </div>
+                  <div className="text-xs text-slate-500">
+                    {isEn ? '1 means very hard, 5 means very easy.' : '1 signifie très difficile, 5 signifie très facile.'}
+                  </div>
+                  <div className="flex flex-wrap gap-2 pt-1">
+                    {ratingOptions.map((opt) => {
+                      const selected = fbRating === opt;
+                      const label =
+                        opt === 'Prefer not to say'
+                          ? isEn
+                            ? 'Prefer not to say'
+                            : 'Ne se prononce pas'
+                          : opt;
+                      return (
+                        <button
+                          key={opt}
+                          type="button"
+                          onClick={() => setFbRating(opt)}
+                          className={`px-3.5 py-2 rounded-xl text-sm font-semibold border transition cursor-pointer ${
+                            selected
+                              ? 'border-blue-700 bg-blue-50/70 text-blue-950 ring-1 ring-blue-700'
+                              : 'border-slate-200 bg-white text-slate-800 hover:border-slate-300'
+                          }`}
+                        >
+                          {label}
+                        </button>
+                      );
+                    })}
+                  </div>
+                </div>
+
+                {/* Required Feedback Box */}
+                <div className="space-y-1.5">
+                  <label className="block text-sm font-bold text-slate-900">
+                    {isEn ? 'Your feedback' : 'Votre commentaire'}
+                  </label>
+                  <textarea
+                    rows={4}
+                    required
+                    value={fbMessage}
+                    onChange={(e) => setFbMessage(e.target.value)}
+                    placeholder={
+                      isEn
+                        ? 'Write your thoughts, corrections, or suggestions...'
+                        : 'Partagez vos remarques, corrections ou suggestions...'
+                    }
+                    className="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm text-slate-900 focus:outline-none focus:border-blue-600 focus:ring-1 focus:ring-blue-600"
+                  />
+                  <p className="text-xs text-slate-500">
+                    {isEn
+                      ? 'What worked well? What was confusing, slow or missing? Which page or data were you looking at?'
+                      : 'Qu’est-ce qui a bien fonctionné ? Qu’est-ce qui était confus ou manquant ?'}
+                  </p>
+                </div>
+
+                {/* Optional About You Section */}
+                <div className="space-y-3 pt-1">
+                  <div>
+                    <h4 className="text-base font-extrabold text-slate-900">
+                      {isEn ? 'About you' : 'À propos de vous'}
+                    </h4>
+                    <p className="text-xs text-slate-500">
+                      {isEn
+                        ? 'All optional. Leave your email only if you would like a reply.'
+                        : 'Tous les champs sont facultatifs. Indiquez votre e-mail uniquement si vous souhaitez une réponse.'}
+                    </p>
+                  </div>
+
+                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                    <div className="space-y-1">
+                      <label className="block text-xs font-bold text-slate-800">
+                        {isEn ? 'Your name' : 'Votre nom'}{' '}
+                        <span className="font-normal text-slate-400">
+                          {isEn ? '(optional)' : '(facultatif)'}
+                        </span>
+                      </label>
+                      <input
+                        type="text"
+                        value={fbName}
+                        onChange={(e) => setFbName(e.target.value)}
+                        className="w-full rounded-xl border border-slate-300 px-3.5 py-2 text-sm text-slate-900 focus:outline-none focus:border-blue-600"
+                      />
+                    </div>
+
+                    <div className="space-y-1">
+                      <label className="block text-xs font-bold text-slate-800">
+                        {isEn ? 'Your email' : 'Votre e-mail'}{' '}
+                        <span className="font-normal text-slate-400">
+                          {isEn ? '(optional)' : '(facultatif)'}
+                        </span>
+                      </label>
+                      <input
+                        type="email"
+                        value={fbEmail}
+                        onChange={(e) => setFbEmail(e.target.value)}
+                        className="w-full rounded-xl border border-slate-300 px-3.5 py-2 text-sm text-slate-900 focus:outline-none focus:border-blue-600"
+                      />
+                    </div>
+                  </div>
+
+                  <div className="space-y-1">
+                    <label className="block text-xs font-bold text-slate-800">
+                      {isEn ? 'Your organisation or role' : 'Votre organisation ou fonction'}{' '}
+                      <span className="font-normal text-slate-400">
+                        {isEn ? '(optional)' : '(facultatif)'}
+                      </span>
+                    </label>
+                    <input
+                      type="text"
+                      value={fbOrg}
+                      onChange={(e) => setFbOrg(e.target.value)}
+                      className="w-full rounded-xl border border-slate-300 px-3.5 py-2 text-sm text-slate-900 focus:outline-none focus:border-blue-600"
+                    />
+                  </div>
+                </div>
+
+                {fbStatus === 'error' && (
+                  <div className="text-xs text-red-700 bg-red-50 border border-red-200 rounded-lg p-2.5">
+                    {isEn
+                      ? `Could not submit automatically. You can email ${CONTACT_EMAIL} directly.`
+                      : `L’envoi automatique a échoué. Vous pouvez écrire directement à ${CONTACT_EMAIL}.`}
+                  </div>
+                )}
+
+                <div className="space-y-3 pt-1">
+                  <button
+                    type="submit"
+                    disabled={fbStatus === 'sending'}
+                    className="px-5 py-2.5 rounded-xl bg-blue-700 hover:bg-blue-800 disabled:opacity-60 text-white text-sm font-semibold transition cursor-pointer"
+                  >
+                    {fbStatus === 'sending'
+                      ? isEn
+                        ? 'Sending...'
+                        : 'Envoi...'
+                      : isEn
+                      ? 'Send feedback'
+                      : 'Envoyer le commentaire'}
+                  </button>
+
+                  <p className="text-xs sm:text-sm text-slate-600">
+                    {isEn ? 'You can also email ' : 'Vous pouvez également écrire à '}
+                    <a
+                      href={`mailto:${CONTACT_EMAIL}`}
+                      className="text-blue-700 hover:underline font-medium"
+                    >
+                      {CONTACT_EMAIL}
+                    </a>
+                    .
+                  </p>
+                </div>
+              </form>
+            )}
+          </div>
+        </div>
+      )}
 
       {/* Legal Notice & Polling Methodology Modal */}
       {legalModalTab && (
@@ -1354,8 +1685,8 @@ export default function App() {
                     </h4>
                     <p>
                       {isEn
-                        ? 'Website: elysee2027.eu — Published on a non-professional, independent informational basis by John Brand, Publication Director. Contact: contact@elysee2027.eu. Pursuant to Article 6-III-2 of French Law No. 2004-575 of 21 June 2004 (LCEN), the publisher’s personal residential address has been duly communicated to the hosting provider and domain registrar.'
-                        : 'Site : elysee2027.eu — Édité à titre non professionnel et indépendant par John Brand, Directeur de la publication. Contact : contact@elysee2027.eu. Conformément à l’article 6-III-2 de la loi n° 2004-575 du 21 juin 2004 (LCEN), les coordonnées personnelles de l’éditeur ont été communiquées à l’hébergeur et au bureau d’enregistrement.'}
+                        ? `Website: elysee2027.eu — Published on a non-professional, independent informational basis by John Brand, Publication Director. Contact: ${CONTACT_EMAIL}. Pursuant to Article 6-III-2 of French Law No. 2004-575 of 21 June 2004 (LCEN), the publisher’s personal residential address has been duly communicated to the hosting provider and domain registrar.`
+                        : `Site : elysee2027.eu — Édité à titre non professionnel et indépendant par John Brand, Directeur de la publication. Contact : ${CONTACT_EMAIL}. Conformément à l’article 6-III-2 de la loi n° 2004-575 du 21 juin 2004 (LCEN), les coordonnées personnelles de l’éditeur ont été communiquées à l’hébergeur et au bureau d’enregistrement.`}
                     </p>
                   </div>
 
