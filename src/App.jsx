@@ -1367,10 +1367,10 @@ export default function App() {
               {isEn ? 'Send feedback' : 'Donner mon avis'}
             </button>
             <a
-              href={`mailto:${CONTACT_EMAIL}`}
+              href={`mailto:${Contact@elysee2027.eu}`}
               className="text-xs sm:text-sm text-slate-800 underline hover:text-blue-800 font-medium"
             >
-              {isEn ? `or email ${CONTACT_EMAIL}` : `ou écrire à ${CONTACT_EMAIL}`}
+              {isEn ? `or email ${Contact@elysee2027.eu}` : `ou écrire à ${Contact@elysee2027.eu}`}
             </a>
           </div>
         </div>
@@ -1685,8 +1685,8 @@ export default function App() {
                     </h4>
                     <p>
                       {isEn
-                        ? `Website: elysee2027.eu — Published on a non-professional, independent informational basis by [Your Full Name], Publication Director. Contact: ${CONTACT_EMAIL}. Pursuant to Article 6-III-2 of French Law No. 2004-575 of 21 June 2004 (LCEN), the publisher’s personal residential address has been duly communicated to the hosting provider and domain registrar.`
-                        : `Site : elysee2027.eu — Édité à titre non professionnel et indépendant par [Votre Nom et Prénom], Directeur de la publication. Contact : ${CONTACT_EMAIL}. Conformément à l’article 6-III-2 de la loi n° 2004-575 du 21 juin 2004 (LCEN), les coordonnées personnelles de l’éditeur ont été communiquées à l’hébergeur et au bureau d’enregistrement.`}
+                        ? `Website: elysee2027.eu — Published on a non-professional, independent informational basis by John Brand, Publication Director. Contact: ${Contact@elysee2027.eu}. Pursuant to Article 6-III-2 of French Law No. 2004-575 of 21 June 2004 (LCEN), the publisher’s personal residential address has been duly communicated to the hosting provider and domain registrar.`
+                        : `Site : elysee2027.eu — Édité à titre non professionnel et indépendant par John Brand, Directeur de la publication. Contact : ${Contact@elysee2027.eu}. Conformément à l’article 6-III-2 de la loi n° 2004-575 du 21 juin 2004 (LCEN), les coordonnées personnelles de l’éditeur ont été communiquées à l’hébergeur et au bureau d’enregistrement.`}
                     </p>
                   </div>
 
