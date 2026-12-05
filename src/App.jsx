@@ -22,6 +22,7 @@ export default function App() {
       return false;
     }
   });
+  const [loggedOut, setLoggedOut] = useState(false);
   const [usernameInput, setUsernameInput] = useState('');
   const [passwordInput, setPasswordInput] = useState('');
   const [authError, setAuthError] = useState(false);
@@ -64,6 +65,7 @@ export default function App() {
       passwordInput === EXPECTED_PASS
     ) {
       setAuthenticated(true);
+      setLoggedOut(false);
       setAuthError(false);
       setPasswordInput('');
       try {
@@ -78,7 +80,9 @@ export default function App() {
 
   const handleLogout = () => {
     setAuthenticated(false);
+    setLoggedOut(true);
     setPasswordInput('');
+    setAuthError(false);
     try {
       sessionStorage.removeItem(AUTH_STORAGE_KEY);
     } catch {
@@ -146,6 +150,69 @@ export default function App() {
     setFbStatus('sent');
     setFbMessage('');
   };
+
+  if (!authenticated && loggedOut) {
+    return (
+      <div className="min-h-screen bg-slate-950 text-white flex items-center justify-center p-4 font-sans">
+        <div className="w-full max-w-md bg-slate-900 border border-slate-800 rounded-2xl p-6 sm:p-8 shadow-xl space-y-6">
+          <div className="flex items-center justify-between">
+            <div className="flex items-center gap-3">
+              <div className="flex h-8 w-3 rounded overflow-hidden">
+                <span className="w-1 bg-blue-600" />
+                <span className="w-1 bg-white" />
+                <span className="w-1 bg-red-600" />
+              </div>
+              <div>
+                <h1 className="text-lg font-extrabold tracking-tight">ÉLYSÉE 2027</h1>
+                <p className="text-xs text-slate-400">elysee2027.eu</p>
+              </div>
+            </div>
+
+            <div className="flex items-center bg-slate-950 border border-slate-800 rounded-lg p-0.5 text-xs font-semibold">
+              <button
+                type="button"
+                onClick={() => setLang('en')}
+                className={`px-2.5 py-1 rounded-md transition ${
+                  isEn ? 'bg-blue-600 text-white' : 'text-slate-400 hover:text-white'
+                }`}
+              >
+                EN
+              </button>
+              <button
+                type="button"
+                onClick={() => setLang('fr')}
+                className={`px-2.5 py-1 rounded-md transition ${
+                  !isEn ? 'bg-blue-600 text-white' : 'text-slate-400 hover:text-white'
+                }`}
+              >
+                FR
+              </button>
+            </div>
+          </div>
+
+          <div className="space-y-3 py-2">
+            <div className="inline-flex items-center gap-1.5 text-xs font-semibold text-emerald-300 bg-emerald-950/70 border border-emerald-800/60 px-2.5 py-1 rounded-full">
+              <CheckCircle2 className="w-3.5 h-3.5" />
+              {isEn ? 'Signed out' : 'Déconnecté'}
+            </div>
+            <h2 className="text-xl font-bold leading-snug">
+              {isEn
+                ? 'Thank you for your visit. We hope you found it useful. You are now logged out.'
+                : 'Merci de votre visite. Nous espérons que vous l’avez trouvée utile. Vous êtes maintenant déconnecté.'}
+            </h2>
+          </div>
+
+          <button
+            type="button"
+            onClick={() => setLoggedOut(false)}
+            className="w-full py-2.5 px-4 rounded-lg bg-blue-600 hover:bg-blue-500 text-white text-sm font-semibold transition cursor-pointer"
+          >
+            {isEn ? 'Sign in again' : 'Se reconnecter'}
+          </button>
+        </div>
+      </div>
+    );
+  }
 
   if (!authenticated) {
     return (
@@ -462,11 +529,11 @@ export default function App() {
 
             <button
               onClick={handleLogout}
-              title={isEn ? 'Lock site' : 'Verrouiller'}
-              className="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg bg-slate-900 hover:bg-slate-800 text-slate-300 hover:text-white border border-slate-700 text-xs font-medium transition cursor-pointer"
+              title={isEn ? 'Log out' : 'Déconnexion'}
+              className="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg bg-slate-900 hover:bg-slate-800 text-slate-300 hover:text-white border border-slate-700 text-xs font-medium transition cursor-pointer"
             >
               <LogOut className="w-3.5 h-3.5" />
-              <span className="hidden md:inline">{isEn ? 'Lock' : 'Verrouiller'}</span>
+              <span>{isEn ? 'Log out' : 'Déconnexion'}</span>
             </button>
           </div>
         </div>
