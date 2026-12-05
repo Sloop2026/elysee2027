@@ -1342,6 +1342,7 @@ export default function App() {
       </main>
 
       {/* Feedback Strip Banner (Above Footer on Every Page) */}
+           {/* Feedback Strip Banner (Above Footer on Every Page) */}
       <section className="bg-amber-100/90 border-t border-amber-200/90 mt-10">
         <div className="max-w-7xl mx-auto px-4 py-4 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
           <div className="flex items-start gap-3">
@@ -1352,8 +1353,8 @@ export default function App() {
               </h3>
               <p className="text-xs sm:text-sm text-slate-700 mt-0.5">
                 {isEn
-                  ? 'You are viewing the Élysée 2027 observatory. Tell us what works, what is confusing, or what data is missing.'
-                  : 'Vous consultez l’observatoire Élysée 2027. Dites-nous ce qui fonctionne bien, ce qui manque ou ce qui pourrait être amélioré.'}
+                  ? 'This is a development version of the Élysée2027 Observatory. Please tell us what works, what doesn’t work, and any other data you would like to see.'
+                  : 'Ceci est une version de développement de l’Observatoire Élysée2027. Dites-nous ce qui fonctionne bien, ce qui ne fonctionne pas et quelles autres données vous aimeriez voir.'}
               </p>
             </div>
           </div>
@@ -1375,6 +1376,7 @@ export default function App() {
           </div>
         </div>
       </section>
+</section>
 
       {/* Bilingual Footer */}
       <footer className="bg-slate-950 text-slate-400 border-t border-slate-800">
