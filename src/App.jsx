@@ -10,9 +10,9 @@ const EXPECTED_USER = import.meta.env.VITE_SITE_USER || 'elysee';
 const EXPECTED_PASS = import.meta.env.VITE_SITE_PASS || '2027';
 const AUTH_STORAGE_KEY = 'elysee2027_auth_ok';
 
-// Update with your preferred contact email and optional Formspree/Web3Forms endpoint
-const CONTACT_EMAIL = 'feedback@elysee2027.eu';
-const FEEDBACK_ENDPOINT = ''; // e.g. 'https://formspree.io/f/yourFormId' for silent direct delivery
+// Update with your preferred contact email and Formspree endpoint
+const CONTACT_EMAIL = 'contact@elysee2027.eu';
+const FEEDBACK_ENDPOINT = ''; // e.g. 'https://formspree.io/f/yourFormId'
 
 export default function App() {
   const [authenticated, setAuthenticated] = useState(() => {
@@ -96,27 +96,27 @@ export default function App() {
     if (!fbMessage.trim()) return;
 
     const currentPageLabel = `/${activeTab}`;
-    const payload = {
-      site: 'elysee2027.eu',
-      page: currentPageLabel,
-      language: lang.toUpperCase(),
-      easeOfUse: fbRating,
-      feedback: fbMessage.trim(),
-      name: fbName.trim() || '(not provided)',
-      email: fbEmail.trim() || '(not provided)',
-      organisationOrRole: fbOrg.trim() || '(not provided)',
-    };
 
     if (FEEDBACK_ENDPOINT) {
       setFbStatus('sending');
       try {
+        const formData = new FormData();
+        formData.append('_subject', `[Élysée 2027 Feedback] Page ${currentPageLabel}`);
+        formData.append('site', 'elysee2027.eu');
+        formData.append('page', currentPageLabel);
+        formData.append('language', lang.toUpperCase());
+        formData.append('ease_of_use', fbRating);
+        formData.append('message', fbMessage.trim());
+        if (fbName.trim()) formData.append('name', fbName.trim());
+        if (fbEmail.trim()) formData.append('email', fbEmail.trim());
+        if (fbOrg.trim()) formData.append('organisation_or_role', fbOrg.trim());
+
         const res = await fetch(FEEDBACK_ENDPOINT, {
           method: 'POST',
           headers: {
-            'Content-Type': 'application/json',
             Accept: 'application/json',
           },
-          body: JSON.stringify(payload),
+          body: formData,
         });
         if (!res.ok) throw new Error('Submission failed');
         setFbStatus('sent');
@@ -189,10 +189,10 @@ export default function App() {
           <div className="space-y-1.5">
             <div className="inline-flex items-center gap-1.5 text-xs font-semibold text-blue-300 bg-blue-950/80 border border-blue-800/60 px-2.5 py-1 rounded-full">
               <Lock className="w-3.5 h-3.5" />
-              {isEn ? 'Restricted Access' : 'Accès réservé'}
+              {isEn ? 'Restricted access' : 'Accès réservé'}
             </div>
             <h2 className="text-xl font-bold">
-              {isEn ? 'Sign in to Observatory' : 'Connexion à l’Observatoire'}
+              {isEn ? 'Sign in to the observatory' : 'Connexion à l’Observatoire'}
             </h2>
             <p className="text-xs text-slate-400">
               {isEn
@@ -242,7 +242,7 @@ export default function App() {
               type="submit"
               className="w-full py-2.5 px-4 rounded-lg bg-blue-600 hover:bg-blue-500 text-white text-sm font-semibold transition cursor-pointer"
             >
-              {isEn ? 'Unlock Observatory' : 'Accéder à l’observatoire'}
+              {isEn ? 'Unlock observatory' : 'Accéder à l’observatoire'}
             </button>
           </form>
         </div>
@@ -287,17 +287,17 @@ export default function App() {
 
   const tabs = [
     { id: 'overview', icon: Home, labelEn: 'Overview', labelFr: 'Vue d’ensemble' },
-    { id: 'polls', icon: BarChart3, labelEn: 'Polls & Scenarios', labelFr: 'Sondages & Scénarios' },
-    { id: 'compass', icon: Compass, labelEn: 'Candidates & Compass', labelFr: 'Candidats & Boussole' },
-    { id: 'comparator', icon: Scale, labelEn: 'Policy Comparator', labelFr: 'Comparateur' },
-    { id: 'roadmap', icon: Calendar, labelEn: 'Road to Élysée', labelFr: 'Route vers l’Élysée' },
-    { id: 'news', icon: Newspaper, labelEn: 'News & Fact-Check', labelFr: 'Actus & Fact-Check' },
+    { id: 'polls', icon: BarChart3, labelEn: 'Polls & scenarios', labelFr: 'Sondages & Scénarios' },
+    { id: 'compass', icon: Compass, labelEn: 'Candidates & compass', labelFr: 'Candidats & Boussole' },
+    { id: 'comparator', icon: Scale, labelEn: 'Policy comparator', labelFr: 'Comparateur' },
+    { id: 'roadmap', icon: Calendar, labelEn: 'Road to the Élysée', labelFr: 'Route vers l’Élysée' },
+    { id: 'news', icon: Newspaper, labelEn: 'News & fact-check', labelFr: 'Actus & Fact-Check' },
   ];
 
   const keyDynamics = [
     {
       icon: ShieldCheck,
-      titleEn: 'Erosion of the "Republican Front"',
+      titleEn: 'Erosion of the “republican front”',
       titleFr: 'Érosion du « Front républicain »',
       bodyEn:
         'Historically, mainstream left- and right-wing voters united in the second round to block the far right. Current polling indicates that cross-bloc voting has weakened significantly, particularly when Le Pen faces figures associated with Emmanuel Macron’s coalition (such as Édouard Philippe or Gabriel Attal, both of whom have lost 5 to 6 runoff points since August 2026) or the radical left.',
@@ -306,16 +306,16 @@ export default function App() {
     },
     {
       icon: Users,
-      titleEn: 'The Left-Right Paradox',
+      titleEn: 'The left-right paradox',
       titleFr: 'Le paradoxe gauche-droite',
       bodyEn:
-        'While Jean-Luc Mélenchon consistently places second in multi-candidate first-round polls, he suffers from the highest rejection rate in a head-to-head runoff, with large shares of center and traditional right voters either abstaining or backing Le Pen. Conversely, David Lisnard is better positioned to retain traditional conservative voters while attracting moderate voters reluctant to back Le Pen, though he still struggles to reach the second round unless the center-right consolidates behind him.',
+        'While Jean-Luc Mélenchon consistently places second in multi-candidate first-round polls, he suffers from the highest rejection rate in a head-to-head runoff, with large shares of centre and traditional right voters either abstaining or backing Le Pen. Conversely, David Lisnard is better positioned to retain traditional conservative voters while attracting moderate voters reluctant to back Le Pen, though he still struggles to reach the second round unless the centre-right consolidates behind him.',
       bodyFr:
         'Si Jean-Luc Mélenchon occupe régulièrement la deuxième place dans les sondages de premier tour à candidatures multiples, il subit le taux de rejet le plus élevé en duel de second tour, une large part des électeurs du centre et de la droite traditionnelle choisissant l’abstention ou le vote Le Pen. À l’inverse, David Lisnard est mieux placé pour retenir l’électorat conservateur tout en attirant des modérés réticents face à Le Pen, même s’il peine encore à atteindre le second tour sans union préalable de la droite et du centre.',
     },
     {
       icon: Vote,
-      titleEn: 'High Abstention & Blank Ballots',
+      titleEn: 'High abstention & blank ballots',
       titleFr: 'Forte abstention et votes blancs',
       bodyEn:
         'Pollsters note that in almost every tested runoff, high levels of abstention, blank votes, or undecided respondents mean that neither candidate commands an outright majority of all registered French voters.',
@@ -327,7 +327,7 @@ export default function App() {
   const institutionalPillars = [
     {
       icon: Landmark,
-      titleEn: 'Two-Round Majority System',
+      titleEn: 'Two-round majority system',
       titleFr: 'Scrutin uninominal majoritaire à deux tours',
       bodyEn:
         'Elected by direct universal suffrage for a five-year term (the quinquennat). If no candidate secures over 50% of valid ballots cast in Round 1, only the top two finishers advance to a decisive head-to-head runoff two weeks later—making strategic alliances and second-round vote transfers decisive.',
@@ -336,7 +336,7 @@ export default function App() {
     },
     {
       icon: FileSignature,
-      titleEn: 'The 500 Parrainages Filter',
+      titleEn: 'The 500 parrainages filter',
       titleFr: 'Le filtre des 500 parrainages d’élus',
       bodyEn:
         'To qualify for the ballot, contenders must collect at least 500 signed endorsements from mayors, parliamentarians, or regional/departmental councillors across at least 30 departments, with no more than 10% from a single department. All names are published publicly by the Constitutional Council.',
@@ -345,7 +345,7 @@ export default function App() {
     },
     {
       icon: Tv,
-      titleEn: 'Strict Equal Airtime & Blackout Rules',
+      titleEn: 'Strict equal airtime & blackout rules',
       titleFr: 'Égalité stricte du temps de parole et réserve',
       bodyEn:
         'Once the official campaign opens two weeks before Round 1, France’s audiovisual regulator (ARCOM) enforces strict minute-for-minute broadcast equality among every validated candidate. Polling publication and campaigning halt entirely at midnight on the Friday before each Sunday vote.',
@@ -358,15 +358,15 @@ export default function App() {
     {
       dateEn: 'Nov 2026 – Jan 2027',
       dateFr: 'Nov. 2026 – Janv. 2027',
-      titleEn: 'Primary Debates & Coalition Negotiations',
+      titleEn: 'Primary debates & coalition negotiations',
       titleFr: 'Négociations d’alliances et candidatures uniques',
-      descEn: 'Center-right (Lisnard, Philippe, Retailleau) and center-left (Glucksmann) weigh consolidation while Les Écologistes vote Dec 10–13 on ratifying their Nov 30 pact backing Jean-Luc Mélenchon.',
+      descEn: 'Centre-right (Lisnard, Philippe, Retailleau) and centre-left (Glucksmann) weigh consolidation while Les Écologistes vote Dec 10–13 on ratifying their Nov 30 pact backing Jean-Luc Mélenchon.',
       descFr: 'La droite/centre et la gauche réformiste arbitrent d’éventuelles candidatures uniques tandis que Les Écologistes votent du 10 au 13 déc. sur la ratification de leur accord du 30 nov. avec Jean-Luc Mélenchon.',
     },
     {
       dateEn: 'Feb – Mid-March 2027',
       dateFr: 'Fév. – Mi-mars 2027',
-      titleEn: '500 Elected Endorsements (Parrainages)',
+      titleEn: '500 elected endorsements (parrainages)',
       titleFr: 'Recueil des 500 parrainages d’élus',
       descEn: 'Candidates must gather 500 validated signatures from mayors or MPs across at least 30 departments before the Constitutional Council publishes the official candidate list.',
       descFr: 'Chaque candidat doit réunir 500 parrainages validés par le Conseil constitutionnel dans au moins 30 départements avant la publication de la liste officielle.',
@@ -374,7 +374,7 @@ export default function App() {
     {
       dateEn: 'April 5, 2027',
       dateFr: '5 avril 2027',
-      titleEn: 'Official Campaign & Equal Airtime Rule',
+      titleEn: 'Official campaign & equal airtime rule',
       titleFr: 'Ouverture de la campagne officielle (égalité stricte)',
       descEn: 'ARCOM enforces strict equal broadcast speaking time for all validated presidential candidates across television and radio.',
       descFr: 'L’ARCOM applique la règle d’égalité stricte du temps de parole entre tous les candidats officiels à la télévision et à la radio.',
@@ -382,7 +382,7 @@ export default function App() {
     {
       dateEn: 'April 18, 2027',
       dateFr: '18 avril 2027',
-      titleEn: 'First Round of the Presidential Election',
+      titleEn: 'First round of the presidential election',
       titleFr: 'Premier tour de l’élection présidentielle',
       descEn: 'Polling stations open across metropolitan France (and the Saturday prior in overseas territories). Top two finishers qualify for the decisive runoff.',
       descFr: 'Ouverture des bureaux de vote en métropole (et dès le samedi dans plusieurs collectivités d’outre-mer). Les deux candidats en tête se qualifient pour le second tour.',
@@ -390,7 +390,7 @@ export default function App() {
     {
       dateEn: 'May 2, 2027',
       dateFr: '2 mai 2027',
-      titleEn: 'Second-Round Runoff & Presidential Election',
+      titleEn: 'Second-round runoff & presidential election',
       titleFr: 'Second tour et élection du Président de la République',
       descEn: 'Following the traditional televised head-to-head debate between the two finalists, French voters elect their President for a five-year term, with inauguration taking place by mid-May 2027.',
       descFr: 'Après le traditionnel débat télévisé d’entre-deux-tours, les Français élisent le Président de la République pour cinq ans ; la passation de pouvoirs intervient avant la mi-mai 2027.',
@@ -422,7 +422,7 @@ export default function App() {
               </div>
               <p className="text-xs text-slate-400">
                 {isEn
-                  ? 'French Presidential Election Observatory — Polls, Compass & Policy Tracker'
+                  ? 'French presidential election observatory — polls, compass & policy tracker'
                   : 'Observatoire de l’Élection Présidentielle — Sondages, Boussole & Programmes'}
               </p>
             </div>
@@ -504,7 +504,7 @@ export default function App() {
               <div className="flex flex-wrap items-center justify-between gap-2 mb-4">
                 <span className="inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wider bg-blue-500/20 text-blue-200 border border-blue-400/30 px-3 py-1 rounded-full">
                   <TrendingUp className="w-3.5 h-3.5" />
-                  {isEn ? 'State of the 2027 Race' : 'État des forces — Présidentielle 2027'}
+                  {isEn ? 'State of the 2027 race' : 'État des forces — Présidentielle 2027'}
                 </span>
                 <span className="text-xs text-slate-400">
                   {isEn
@@ -515,7 +515,7 @@ export default function App() {
 
               <h2 className="text-2xl sm:text-3xl font-extrabold tracking-tight leading-snug max-w-4xl">
                 {isEn
-                  ? 'Marine Le Pen Leads Every Tested Second-Round Runoff, While Cannes Mayor David Lisnard Emerges as Closest Challenger'
+                  ? 'Marine Le Pen leads every tested second-round runoff, while Cannes mayor David Lisnard emerges as closest challenger'
                   : 'Marine Le Pen en tête de tous les duels de second tour testés, David Lisnard émerge comme son principal challenger'}
               </h2>
 
@@ -527,7 +527,7 @@ export default function App() {
                 </p>
                 <p>
                   {isEn
-                    ? 'In the latest late-November 2026 surveys, Cannes Mayor David Lisnard emerges as her closest challenger, while Jean-Luc Mélenchon—her most frequent second-round opponent in first-round projections—trails by more than 35 percentage points.'
+                    ? 'In the latest late-November 2026 surveys, Cannes mayor David Lisnard emerges as her closest challenger, while Jean-Luc Mélenchon—her most frequent second-round opponent in first-round projections—trails by more than 35 percentage points.'
                     : 'Dans les dernières enquêtes de fin novembre 2026, le maire de Cannes David Lisnard s’impose comme son opposant le plus compétitif, tandis que Jean-Luc Mélenchon — son adversaire le plus fréquent dans les projections de premier tour — accuse un retard de plus de 35 points.'}
                 </p>
               </div>
@@ -536,7 +536,7 @@ export default function App() {
               <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 mt-6 pt-6 border-t border-slate-800">
                 <div className="bg-slate-950/60 border border-slate-800 rounded-xl p-4">
                   <div className="text-xs text-slate-400">
-                    {isEn ? '1st-Round Frontrunner (Marine Le Pen)' : 'Favorite du 1er tour (Marine Le Pen)'}
+                    {isEn ? '1st-round frontrunner (Marine Le Pen)' : 'Favorite du 1er tour (Marine Le Pen)'}
                   </div>
                   <div className="text-2xl font-mono font-extrabold text-white mt-1">28.5% – 35%</div>
                   <div className="text-xs text-blue-300 mt-0.5">
@@ -545,7 +545,7 @@ export default function App() {
                 </div>
                 <div className="bg-slate-950/60 border border-slate-800 rounded-xl p-4">
                   <div className="text-xs text-slate-400">
-                    {isEn ? 'Closest Runoff Matchup (vs. David Lisnard)' : 'Duel le plus serré (face à David Lisnard)'}
+                    {isEn ? 'Closest runoff matchup (vs. David Lisnard)' : 'Duel le plus serré (face à David Lisnard)'}
                   </div>
                   <div className="text-2xl font-mono font-extrabold text-sky-400 mt-1">53% – 47%</div>
                   <div className="text-xs text-slate-300 mt-0.5">
@@ -554,7 +554,7 @@ export default function App() {
                 </div>
                 <div className="bg-slate-950/60 border border-slate-800 rounded-xl p-4">
                   <div className="text-xs text-slate-400">
-                    {isEn ? 'Widest Runoff Margin (vs. J.-L. Mélenchon)' : 'Écart le plus large (face à J.-L. Mélenchon)'}
+                    {isEn ? 'Widest runoff margin (vs. J.-L. Mélenchon)' : 'Écart le plus large (face à J.-L. Mélenchon)'}
                   </div>
                   <div className="text-2xl font-mono font-extrabold text-amber-400 mt-1">68% – 32%</div>
                   <div className="text-xs text-slate-300 mt-0.5">
@@ -569,7 +569,7 @@ export default function App() {
               <div className="flex flex-wrap items-center justify-between gap-2 border-b border-slate-100 pb-4">
                 <div>
                   <h3 className="text-xl font-extrabold text-slate-900">
-                    {isEn ? 'Key Second-Round Dynamics' : 'Les Trois Dynamiques Clés du Second Tour'}
+                    {isEn ? 'Key second-round dynamics' : 'Les Trois Dynamiques Clés du Second Tour'}
                   </h3>
                   <p className="text-xs text-slate-500 mt-0.5">
                     {isEn
@@ -581,7 +581,7 @@ export default function App() {
                   onClick={() => setActiveTab('polls')}
                   className="inline-flex items-center gap-1.5 text-xs font-semibold bg-blue-600 hover:bg-blue-700 text-white px-3.5 py-2 rounded-lg transition"
                 >
-                  {isEn ? 'Explore Full Polling & Runoff Simulator' : 'Explorer les sondages et simulateurs'}
+                  {isEn ? 'Explore full polling & runoff simulator' : 'Explorer les sondages et simulateurs'}
                   <ArrowRight className="w-3.5 h-3.5" />
                 </button>
               </div>
@@ -617,7 +617,7 @@ export default function App() {
                 {
                   tab: 'polls',
                   icon: BarChart3,
-                  titleEn: 'Polls & Scenarios',
+                  titleEn: 'Polls & scenarios',
                   titleFr: 'Sondages & Scénarios',
                   descEn: 'Compare 4 first-round coalition hypotheses & 6 head-to-head runoff matchups.',
                   descFr: 'Comparez 4 hypothèses de 1er tour et 6 duels de second tour.',
@@ -625,7 +625,7 @@ export default function App() {
                 {
                   tab: 'compass',
                   icon: Compass,
-                  titleEn: 'Candidates & Compass',
+                  titleEn: 'Candidates & compass',
                   titleFr: 'Candidats & Boussole',
                   descEn: 'Click candidate nodes on the 2D political map to inspect bios & platforms.',
                   descFr: 'Cliquez sur les candidats sur la carte 2D pour voir leurs programmes.',
@@ -633,7 +633,7 @@ export default function App() {
                 {
                   tab: 'comparator',
                   icon: Scale,
-                  titleEn: 'Policy Comparator',
+                  titleEn: 'Policy comparator',
                   titleFr: 'Comparateur',
                   descEn: 'Place 2 to 4 contenders side by side across key economic and social issues.',
                   descFr: 'Comparez de 2 à 4 candidats côte à côte sur leurs mesures clés.',
@@ -641,7 +641,7 @@ export default function App() {
                 {
                   tab: 'news',
                   icon: Newspaper,
-                  titleEn: 'News & Fact-Check',
+                  titleEn: 'News & fact-check',
                   titleFr: 'Actus & Fact-Check',
                   descEn: 'Read dated campaign dispatches and verified claim checks.',
                   descFr: 'Consultez les dépêches datées et les vérifications de déclarations.',
@@ -680,7 +680,7 @@ export default function App() {
                 <div>
                   <h2 className="text-lg font-bold">
                     {isEn
-                      ? 'First-Round Multi-Scenario Hypothesis Simulator'
+                      ? 'First-round multi-scenario hypothesis simulator'
                       : 'Simulateur Multi-Scénarios de Premier Tour'}
                   </h2>
                   <p className="text-xs text-slate-500">
@@ -688,7 +688,7 @@ export default function App() {
                   </p>
                 </div>
                 <span className="text-xs bg-slate-100 text-slate-600 px-2.5 py-1 rounded-md font-medium">
-                  {isEn ? '1st Round: April 18, 2027' : '1er Tour : 18 avril 2027'}
+                  {isEn ? '1st round: April 18, 2027' : '1er Tour : 18 avril 2027'}
                 </span>
               </div>
 
@@ -717,7 +717,7 @@ export default function App() {
                         <span className="text-xs text-slate-500">({bar.party})</span>
                         {idx < 2 && (
                           <span className="text-[10px] font-bold uppercase px-1.5 py-0.5 rounded bg-emerald-100 text-emerald-800">
-                            {isEn ? 'Runoff Qual.' : 'Qualifié 2nd tour'}
+                            {isEn ? 'Runoff qual.' : 'Qualifié 2nd tour'}
                           </span>
                         )}
                       </div>
@@ -741,7 +741,7 @@ export default function App() {
             <section className="bg-white rounded-xl border border-slate-200 p-5 shadow-sm">
               <h2 className="text-lg font-bold mb-1">
                 {isEn
-                  ? 'Second-Round Runoff Matchups vs. Marine Le Pen'
+                  ? 'Second-round runoff matchups vs. Marine Le Pen'
                   : 'Simulations de Second Tour face à Marine Le Pen'}
               </h2>
               <p className="text-xs text-slate-500 mb-4">
@@ -823,7 +823,7 @@ export default function App() {
               </div>
 
               <div className="mt-3 text-xs text-slate-600 bg-blue-50/60 border border-blue-100 rounded-lg p-3">
-                <strong>{isEn ? 'Key Dynamic: ' : 'Dynamique clé : '}</strong>
+                <strong>{isEn ? 'Key dynamic: ' : 'Dynamique clé : '}</strong>
                 {isEn ? runoff.noteEn : runoff.noteFr}
               </div>
             </section>
@@ -832,7 +832,7 @@ export default function App() {
             <section className="bg-white rounded-xl border border-slate-200 p-5 shadow-sm overflow-x-auto space-y-4">
               <h2 className="text-lg font-bold">
                 {isEn
-                  ? 'Latest Multi-Candidate Polling Matrix (Baseline)'
+                  ? 'Latest multi-candidate polling matrix (baseline)'
                   : 'Tableau Comparatif des Derniers Sondages (Scénario de Référence)'}
               </h2>
               <table className="w-full text-left border-collapse text-xs sm:text-sm">
@@ -863,7 +863,7 @@ export default function App() {
               <div className="text-xs text-slate-600 bg-slate-50 border border-slate-200 rounded-lg p-3.5 flex flex-wrap items-center justify-between gap-2">
                 <div>
                   <span className="font-semibold text-slate-800">
-                    {isEn ? 'Statutory Disclosure (Law of 19 July 1977): ' : 'Mentions obligatoires (Loi du 19 juillet 1977) : '}
+                    {isEn ? 'Statutory disclosure (Law of 19 July 1977): ' : 'Mentions obligatoires (Loi du 19 juillet 1977) : '}
                   </span>
                   {data.institutes
                     .map((inst) => `${inst.name} (${isEn ? inst.datesEn : inst.datesFr}, n=${inst.sample})`)
@@ -890,13 +890,13 @@ export default function App() {
             <div className="lg:col-span-7 bg-white rounded-xl border border-slate-200 p-5 shadow-sm">
               <div className="flex flex-wrap items-center justify-between gap-2 mb-3">
                 <h2 className="text-lg font-bold">
-                  {isEn ? '2027 Interactive Political Compass' : 'Boussole Politique Interactive 2027'}
+                  {isEn ? '2027 interactive political compass' : 'Boussole Politique Interactive 2027'}
                 </h2>
                 <div className="flex flex-wrap items-center gap-1 text-xs">
                   {[
                     { id: 'all', labelEn: 'All', labelFr: 'Tous' },
                     { id: 'left', labelEn: 'Left', labelFr: 'Gauche' },
-                    { id: 'center', labelEn: 'Center', labelFr: 'Centre' },
+                    { id: 'center', labelEn: 'Centre', labelFr: 'Centre' },
                     { id: 'right', labelEn: 'Right', labelFr: 'Droite' },
                     { id: 'far-right', labelEn: 'Nationalist', labelFr: 'Droite Nat.' },
                   ].map((b) => (
@@ -923,7 +923,7 @@ export default function App() {
                   </span>
                   <span className="inline-flex items-center gap-1.5">
                     <span className="w-3 h-3 rounded-full border-2 border-dashed border-amber-600 bg-emerald-600/70 inline-block" />
-                    {isEn ? 'Withdrawn / Allied' : 'Retrait / Rallié'}
+                    {isEn ? 'Withdrawn / allied' : 'Retrait / Rallié'}
                   </span>
                 </div>
                 <label className="inline-flex items-center gap-1.5 cursor-pointer font-medium text-slate-700">
@@ -1014,14 +1014,14 @@ export default function App() {
                       </span>
                       {activeCandidate.withdrawn && (
                         <span className="inline-block text-[11px] font-extrabold uppercase tracking-wide bg-amber-100 text-amber-900 border border-amber-300 px-2 py-0.5 rounded">
-                          {isEn ? 'Withdrawn / Allied' : 'Retrait / Rallié'}
+                          {isEn ? 'Withdrawn / allied' : 'Retrait / Rallié'}
                         </span>
                       )}
                     </div>
                     <h3 className="text-xl font-extrabold text-slate-900">{activeCandidate.name}</h3>
                   </div>
                   <div className="text-right">
-                    <div className="text-xs text-slate-400">{isEn ? 'Status / Avg' : 'Statut / Moy.'}</div>
+                    <div className="text-xs text-slate-400">{isEn ? 'Status / avg' : 'Statut / Moy.'}</div>
                     <div className="text-sm sm:text-base font-mono font-extrabold text-slate-900">
                       {activeCandidate.pollAvg}
                     </div>
@@ -1044,7 +1044,7 @@ export default function App() {
 
                 <div>
                   <h4 className="text-xs font-bold uppercase tracking-wider text-slate-500 mb-2">
-                    {isEn ? 'Core Platform & Coalition Pillars' : 'Axes Programmatiques & Accords Clés'}
+                    {isEn ? 'Core platform & coalition pillars' : 'Axes Programmatiques & Accords Clés'}
                   </h4>
                   <ul className="space-y-2">
                     {(isEn ? activeCandidate.pillarsEn : activeCandidate.pillarsFr).map((p, i) => (
@@ -1088,7 +1088,7 @@ export default function App() {
           <div className="bg-white rounded-xl border border-slate-200 p-5 shadow-sm space-y-4">
             <div>
               <h2 className="text-lg font-bold">
-                {isEn ? 'Side-by-Side Policy Comparator' : 'Comparateur de Programmes Côte à Côte'}
+                {isEn ? 'Side-by-side policy comparator' : 'Comparateur de Programmes Côte à Côte'}
               </h2>
               <p className="text-xs text-slate-500">
                 {isEn
@@ -1169,11 +1169,11 @@ export default function App() {
               <div className="flex flex-wrap items-start justify-between gap-3 border-b border-slate-100 pb-4">
                 <div>
                   <span className="text-xs font-bold uppercase tracking-wider text-blue-700">
-                    {isEn ? 'Institutional Guide' : 'Guide Institutionnel'}
+                    {isEn ? 'Institutional guide' : 'Guide Institutionnel'}
                   </span>
                   <h2 className="text-xl sm:text-2xl font-extrabold text-slate-900 mt-0.5">
                     {isEn
-                      ? 'How France Elects Its President: Rules, Endorsements & Timeline'
+                      ? 'How France elects its president: rules, endorsements & timeline'
                       : 'Comment la France élit son Président : règles, parrainages et calendrier'}
                   </h2>
                 </div>
@@ -1185,7 +1185,7 @@ export default function App() {
               <div className="space-y-3 text-sm text-slate-700 leading-relaxed max-w-4xl">
                 <p>
                   {isEn
-                    ? 'The French presidential election is the centerpiece of the Fifth Republic’s institutional calendar. Elected directly by universal suffrage for a five-year term (the quinquennat), the President of the Republic serves as head of state, commander-in-chief of the armed forces, and primary architect of foreign and defense policy, with constitutional power to appoint the Prime Minister and dissolve the National Assembly.'
+                    ? 'The French presidential election is the centrepiece of the Fifth Republic’s institutional calendar. Elected directly by universal suffrage for a five-year term (the quinquennat), the President of the Republic serves as head of state, commander-in-chief of the armed forces, and primary architect of foreign and defence policy, with constitutional power to appoint the Prime Minister and dissolve the National Assembly.'
                     : 'L’élection présidentielle constitue la clé de voûte de la vie politique sous la Ve République. Élu au suffrage universel direct pour un mandat de cinq ans (le quinquennat), le Président de la République est le chef de l’État, le chef des armées et le garant des institutions ; il nomme le Premier ministre et dispose du pouvoir de dissolution de l’Assemblée nationale.'}
                 </p>
                 <p>
@@ -1226,7 +1226,7 @@ export default function App() {
             <section className="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm space-y-5">
               <div>
                 <h3 className="text-lg font-bold text-slate-900">
-                  {isEn ? 'Key Milestones & Official Calendar (2026–2027)' : 'Calendrier Officiel et Étapes Clés (2026–2027)'}
+                  {isEn ? 'Key milestones & official calendar (2026–2027)' : 'Calendrier Officiel et Étapes Clés (2026–2027)'}
                 </h3>
                 <p className="text-xs text-slate-500">
                   {isEn
@@ -1260,7 +1260,7 @@ export default function App() {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
             <section className="bg-white rounded-xl border border-slate-200 p-5 shadow-sm space-y-4">
               <h2 className="text-lg font-bold">
-                {isEn ? 'Latest Campaign Dispatches' : 'Dernières Dépêches de Campagne'}
+                {isEn ? 'Latest campaign dispatches' : 'Dernières Dépêches de Campagne'}
               </h2>
               <div className="space-y-3">
                 {data.news.map((item) => (
@@ -1286,7 +1286,7 @@ export default function App() {
               <div className="flex flex-wrap items-center justify-between gap-2">
                 <h2 className="text-lg font-bold flex items-center gap-2">
                   <ShieldCheck className="w-5 h-5 text-blue-600" />
-                  {isEn ? 'Fact-Checking Desk' : 'Cellule Fact-Checking'}
+                  {isEn ? 'Fact-checking desk' : 'Cellule Fact-Checking'}
                 </h2>
                 <div className="flex gap-1 text-xs">
                   {['ALL', 'TRUE', 'CONTEXT', 'FALSE'].map((v) => (
@@ -1352,8 +1352,8 @@ export default function App() {
               </h3>
               <p className="text-xs sm:text-sm text-slate-700 mt-0.5">
                 {isEn
-                  ? 'This is a development version of the Élysée 2027 observatory. Please tell us what works, what is confusing, or what other data you would like to see.'
-                  : 'Il s'agit d'une version de développement de l’observatoire Élysée 2027. Dites-nous ce qui fonctionne bien, ce qui manque ou ce qui pourrait être amélioré.'}
+                  ? 'You are viewing the Élysée 2027 observatory. Tell us what works, what is confusing, or what data is missing.'
+                  : 'Vous consultez l’observatoire Élysée 2027. Dites-nous ce qui fonctionne bien, ce qui manque ou ce qui pourrait être amélioré.'}
               </p>
             </div>
           </div>
@@ -1396,14 +1396,14 @@ export default function App() {
               className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-slate-900 hover:bg-slate-800 text-slate-200 border border-slate-700 transition font-medium"
             >
               <FileText className="w-3.5 h-3.5 text-blue-400" />
-              {isEn ? 'Legal Notice (LCEN)' : 'Mentions légales'}
+              {isEn ? 'Legal notice (LCEN)' : 'Mentions légales'}
             </button>
             <button
               onClick={() => setLegalModalTab('methodology')}
               className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-slate-900 hover:bg-slate-800 text-slate-200 border border-slate-700 transition font-medium"
             >
               <Info className="w-3.5 h-3.5 text-blue-400" />
-              {isEn ? 'Polling Methodology & 1977 Law' : 'Méthodologie & Loi de 1977'}
+              {isEn ? 'Polling methodology & 1977 Law' : 'Méthodologie & Loi de 1977'}
             </button>
           </div>
         </div>
@@ -1648,7 +1648,7 @@ export default function App() {
                       : 'bg-slate-800 text-slate-300 hover:text-white'
                   }`}
                 >
-                  {isEn ? 'Legal Notice (LCEN)' : 'Mentions légales'}
+                  {isEn ? 'Legal notice (LCEN)' : 'Mentions légales'}
                 </button>
                 <button
                   onClick={() => setLegalModalTab('methodology')}
@@ -1658,7 +1658,7 @@ export default function App() {
                       : 'bg-slate-800 text-slate-300 hover:text-white'
                   }`}
                 >
-                  {isEn ? 'Polling Methodology' : 'Méthodologie des sondages'}
+                  {isEn ? 'Polling methodology' : 'Méthodologie des sondages'}
                 </button>
               </div>
               <button
@@ -1675,24 +1675,24 @@ export default function App() {
                 <>
                   <h3 className="text-lg font-extrabold text-slate-900">
                     {isEn
-                      ? 'Legal Notice — French Digital Economy Law (LCEN)'
+                      ? 'Legal notice — French Digital Economy Law (LCEN)'
                       : 'Mentions légales — Loi pour la confiance dans l’économie numérique (LCEN)'}
                   </h3>
 
                   <div className="space-y-1.5">
                     <h4 className="font-bold text-slate-900">
-                      {isEn ? '1. Site Publisher & Publication Director' : '1. Éditeur du site et Directeur de la publication'}
+                      {isEn ? '1. Site publisher & publication director' : '1. Éditeur du site et Directeur de la publication'}
                     </h4>
                     <p>
                       {isEn
-                        ? `Website: elysee2027.eu — Published on a non-professional, independent informational basis by John Brand, Publication Director. Contact: ${CONTACT_EMAIL}. Pursuant to Article 6-III-2 of French Law No. 2004-575 of 21 June 2004 (LCEN), the publisher’s personal residential address has been duly communicated to the hosting provider and domain registrar.`
-                        : `Site : elysee2027.eu — Édité à titre non professionnel et indépendant par John Brand, Directeur de la publication. Contact : ${CONTACT_EMAIL}. Conformément à l’article 6-III-2 de la loi n° 2004-575 du 21 juin 2004 (LCEN), les coordonnées personnelles de l’éditeur ont été communiquées à l’hébergeur et au bureau d’enregistrement.`}
+                        ? `Website: elysee2027.eu — Published on a non-professional, independent informational basis by [Your Full Name], Publication Director. Contact: ${CONTACT_EMAIL}. Pursuant to Article 6-III-2 of French Law No. 2004-575 of 21 June 2004 (LCEN), the publisher’s personal residential address has been duly communicated to the hosting provider and domain registrar.`
+                        : `Site : elysee2027.eu — Édité à titre non professionnel et indépendant par [Votre Nom et Prénom], Directeur de la publication. Contact : ${CONTACT_EMAIL}. Conformément à l’article 6-III-2 de la loi n° 2004-575 du 21 juin 2004 (LCEN), les coordonnées personnelles de l’éditeur ont été communiquées à l’hébergeur et au bureau d’enregistrement.`}
                     </p>
                   </div>
 
                   <div className="space-y-1.5">
                     <h4 className="font-bold text-slate-900">
-                      {isEn ? '2. Hosting Provider' : '2. Hébergement'}
+                      {isEn ? '2. Hosting provider' : '2. Hébergement'}
                     </h4>
                     <p>
                       {isEn
@@ -1703,22 +1703,22 @@ export default function App() {
 
                   <div className="space-y-1.5">
                     <h4 className="font-bold text-slate-900">
-                      {isEn ? '3. Intellectual Property & Editorial Sources' : '3. Propriété intellectuelle et sources éditoriales'}
+                      {isEn ? '3. Intellectual property & editorial sources' : '3. Propriété intellectuelle et sources éditoriales'}
                     </h4>
                     <p>
                       {isEn
-                        ? 'Original visual visualizations, interface code, and analytical summaries are the property of elysee2027.eu. Polling figures and public institutional dates remain the property of their respective polling institutes and public bodies and are cited strictly for informational and analytical purposes with source attribution.'
+                        ? 'Original visualisations, interface code, and analytical summaries are the property of elysee2027.eu. Polling figures and public institutional dates remain the property of their respective polling institutes and public bodies and are cited strictly for informational and analytical purposes with source attribution.'
                         : 'Les visualisations originales, le code de l’interface et les synthèses analytiques sont propres à elysee2027.eu. Les données de sondage et dates institutionnelles demeurent la propriété de leurs instituts et organismes respectifs et sont citées à titre purement informatif et analytique avec mention de leur source.'}
                     </p>
                   </div>
 
                   <div className="space-y-1.5">
                     <h4 className="font-bold text-slate-900">
-                      {isEn ? '4. Privacy & Cookies (GDPR / RGPD)' : '4. Données personnelles et cookies (RGPD)'}
+                      {isEn ? '4. Privacy & cookies (GDPR / RGPD)' : '4. Données personnelles et cookies (RGPD)'}
                     </h4>
                     <p>
                       {isEn
-                        ? 'elysee2027.eu does not use advertising trackers, behavioral profiling, or third-party cookies, and collects no personal data from visitors.'
+                        ? 'elysee2027.eu does not use advertising trackers, behavioural profiling, or third-party cookies, and collects no personal data from visitors.'
                         : 'Le site elysee2027.eu n’utilise aucun cookie publicitaire, traceur comportemental ou outil de profilage tiers, et ne collecte aucune donnée personnelle auprès de ses visiteurs.'}
                     </p>
                   </div>
@@ -1727,14 +1727,14 @@ export default function App() {
                 <>
                   <h3 className="text-lg font-extrabold text-slate-900">
                     {isEn
-                      ? 'Polling Methodology & French Electoral Regulations'
+                      ? 'Polling methodology & French electoral regulations'
                       : 'Méthodologie des sondages et cadre légal français'}
                   </h3>
 
                   <div className="space-y-1.5">
                     <h4 className="font-bold text-slate-900">
                       {isEn
-                        ? '1. Mandatory Disclosures (Law of 19 July 1977)'
+                        ? '1. Mandatory disclosures (Law of 19 July 1977)'
                         : '1. Mentions obligatoires (Loi du 19 juillet 1977)'}
                     </h4>
                     <p>
@@ -1759,7 +1759,7 @@ export default function App() {
 
                   <div className="space-y-1.5">
                     <h4 className="font-bold text-slate-900">
-                      {isEn ? '2. Margins of Error & Interpretation' : '2. Marges d’erreur et interprétation'}
+                      {isEn ? '2. Margins of error & interpretation' : '2. Marges d’erreur et interprétation'}
                     </h4>
                     <p>
                       {isEn
@@ -1770,7 +1770,7 @@ export default function App() {
 
                   <div className="space-y-1.5">
                     <h4 className="font-bold text-slate-900">
-                      {isEn ? '3. Pre-Election Blackout Period (Période de réserve)'
+                      {isEn ? '3. Pre-election blackout period (Période de réserve)'
                       : '3. Période de réserve électorale (Code électoral)'}
                     </h4>
                     <p>
