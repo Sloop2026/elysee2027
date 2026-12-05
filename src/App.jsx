@@ -10,7 +10,7 @@ const EXPECTED_USER = import.meta.env.VITE_SITE_USER || 'elysee';
 const EXPECTED_PASS = import.meta.env.VITE_SITE_PASS || '2027';
 const AUTH_STORAGE_KEY = 'elysee2027_auth_ok';
 
-// Update with your preferred contact email and Formspree endpoint
+// Contact email and Formspree endpoint
 const CONTACT_EMAIL = 'contact@elysee2027.eu';
 const FEEDBACK_ENDPOINT = ''; // e.g. 'https://formspree.io/f/yourFormId'
 
@@ -1367,10 +1367,10 @@ export default function App() {
               {isEn ? 'Send feedback' : 'Donner mon avis'}
             </button>
             <a
-              href={`mailto:${Contact@elysee2027.eu}`}
+              href={`mailto:${CONTACT_EMAIL}`}
               className="text-xs sm:text-sm text-slate-800 underline hover:text-blue-800 font-medium"
             >
-              {isEn ? `or email ${Contact@elysee2027.eu}` : `ou écrire à ${Contact@elysee2027.eu}`}
+              {isEn ? `or email ${CONTACT_EMAIL}` : `ou écrire à ${CONTACT_EMAIL}`}
             </a>
           </div>
         </div>
@@ -1456,8 +1456,8 @@ export default function App() {
                       ? 'Your message has been delivered directly.'
                       : 'Votre message a bien été transmis.'
                     : isEn
-                    ? `Your email draft to ${Contact@elysee2027.eu} has been opened with your details pre-filled.`
-                    : `Votre message pré-rempli à destination de ${Contact@elysee2027.eu} a été ouvert dans votre messagerie.`}
+                    ? `Your email draft to ${CONTACT_EMAIL} has been opened with your details pre-filled.`
+                    : `Votre message pré-rempli à destination de ${CONTACT_EMAIL} a été ouvert dans votre messagerie.`}
                 </p>
                 <button
                   onClick={() => setFeedbackOpen(false)}
@@ -1591,8 +1591,8 @@ export default function App() {
                 {fbStatus === 'error' && (
                   <div className="text-xs text-red-700 bg-red-50 border border-red-200 rounded-lg p-2.5">
                     {isEn
-                      ? `Could not submit automatically. You can email ${Contact@elysee2027.eu} directly.`
-                      : `L’envoi automatique a échoué. Vous pouvez écrire directement à ${Contact@elysee2027.eu}.`}
+                      ? `Could not submit automatically. You can email ${CONTACT_EMAIL} directly.`
+                      : `L’envoi automatique a échoué. Vous pouvez écrire directement à ${CONTACT_EMAIL}.`}
                   </div>
                 )}
 
@@ -1614,7 +1614,7 @@ export default function App() {
                   <p className="text-xs sm:text-sm text-slate-600">
                     {isEn ? 'You can also email ' : 'Vous pouvez également écrire à '}
                     <a
-                      href={`mailto:${Contact@elysee2027.eu}`}
+                      href={`mailto:${CONTACT_EMAIL}`}
                       className="text-blue-700 hover:underline font-medium"
                     >
                       {CONTACT_EMAIL}
@@ -1685,8 +1685,8 @@ export default function App() {
                     </h4>
                     <p>
                       {isEn
-                        ? `Website: elysee2027.eu — Published on a non-professional, independent informational basis by John Brand, Publication Director. Contact: ${Contact@elysee2027.eu}. Pursuant to Article 6-III-2 of French Law No. 2004-575 of 21 June 2004 (LCEN), the publisher’s personal residential address has been duly communicated to the hosting provider and domain registrar.`
-                        : `Site : elysee2027.eu — Édité à titre non professionnel et indépendant par John Brand, Directeur de la publication. Contact : ${Contact@elysee2027.eu}. Conformément à l’article 6-III-2 de la loi n° 2004-575 du 21 juin 2004 (LCEN), les coordonnées personnelles de l’éditeur ont été communiquées à l’hébergeur et au bureau d’enregistrement.`}
+                        ? `Website: elysee2027.eu — Published on a non-professional, independent informational basis by John Brand, Publication Director. Contact: ${CONTACT_EMAIL}. Pursuant to Article 6-III-2 of French Law No. 2004-575 of 21 June 2004 (LCEN), the publisher’s personal residential address has been duly communicated to the hosting provider and domain registrar.`
+                        : `Site : elysee2027.eu — Édité à titre non professionnel et indépendant par John Brand, Directeur de la publication. Contact : ${CONTACT_EMAIL}. Conformément à l’article 6-III-2 de la loi n° 2004-575 du 21 juin 2004 (LCEN), les coordonnées personnelles de l’éditeur ont été communiquées à l’hébergeur et au bureau d’enregistrement.`}
                     </p>
                   </div>
 
