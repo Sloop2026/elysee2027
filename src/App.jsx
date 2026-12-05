@@ -1341,7 +1341,7 @@ export default function App() {
         )}
       </main>
 
-            {/* Feedback Strip Banner (Above Footer on Every Page) */}
+      {/* Feedback Strip Banner (Above Footer on Every Page) */}
       <section className="bg-amber-100/90 border-t border-amber-200/90 mt-10">
         <div className="max-w-7xl mx-auto px-4 py-4 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
           <div className="flex items-start gap-3">
@@ -1375,8 +1375,6 @@ export default function App() {
           </div>
         </div>
       </section>
-
-</section>
 
       {/* Bilingual Footer */}
       <footer className="bg-slate-950 text-slate-400 border-t border-slate-800">
