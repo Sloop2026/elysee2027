@@ -1352,8 +1352,8 @@ export default function App() {
               </h3>
               <p className="text-xs sm:text-sm text-slate-700 mt-0.5">
                 {isEn
-                  ? 'You are viewing a development version of the Élysée 2027 observatory. Please tell us what works, what is confusing, or what data is missing.'
-                  : 'Vous consultez une version de développement de l’observatoire Élysée 2027. Dites-nous ce qui fonctionne bien, ce qui manque ou ce qui pourrait être amélioré.'}
+                  ? 'This is a development version of the Élysée 2027 observatory. Please tell us what works, what is confusing, or what other data you would like to see.'
+                  : 'Il s'agit d'une version de développement de l’observatoire Élysée 2027. Dites-nous ce qui fonctionne bien, ce qui manque ou ce qui pourrait être amélioré.'}
               </p>
             </div>
           </div>
