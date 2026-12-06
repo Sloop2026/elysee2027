@@ -1,6 +1,5 @@
-- **New Polling Added**: Integrated the Toluna Harris Interactive survey (fieldwork Dec 2–3, 2026, sample n=2,103) showing Marine Le Pen leading at 31%, Jean-Luc Mélenchon at 17%, and David Lisnard surging to 16% (reaching a 50–50 tie with Le Pen in runoff simulation).
-- **Campaign Rallies & Events**: Recorded Jean-Luc Mélenchon's major rally in Le Havre on Dec 5, 2026, and Raphaël Glucksmann's first major campaign meeting in Paris on Dec 6, 2026.
-- **Center-Right & Parliamentary Developments**: Updated center-right dynamics noting Édouard Philippe and other contenders accepting a televised debate format proposed by 187 lawmakers, alongside high-profile macronist defections (including Guillaume Kasbarian) backing David Lisnard.
-- **News Feed Refreshed**: Maintained the 10 most recent verified developments up to December 6, 2026.
-- **Fact-Checks Added**: Added a new contextual fact-check regarding the parliamentary debate proposal signed by 187 lawmakers.
-- **Metadata Updated**: Set `meta.lastUpdated` to "2026-12-06" with matching English and French display dates.
+- **Polls & Data Synchronized**: Updated all polling references across `overview`, `institutes`, `pollTable`, `runoffs`, and `scenarios` to explicitly cite Toluna Harris Interactive (fieldwork Dec 2–3, published Dec 6, 2026, sample 2,103) where David Lisnard reaches 16% and ties Marine Le Pen 50-50 in the runoff, alongside Ifop-Fiducial (fieldwork Nov 27–30, published Dec 1, 2026, sample 1,694).
+- **Center-Right Realignments & Debates**: Added news covering Édouard Philippe, Gabriel Attal, and Bruno Retailleau accepting the January 12 televised debate proposed by 187 cross-party parliamentarians, and former minister Guillaume Kasbarian breaking away from Renaissance to endorse David Lisnard.
+- **Left-Wing Campaign Rallies**: Added reports on Raphaël Glucksmann's major campaign meeting at the Paris Event Center in La Villette on December 6 warning against a 'suicidal second round', and Jean-Luc Mélenchon's large rally in Le Havre on December 5.
+- **Fact-Checks Added**: Included a new fact-check analyzing the legal and structural context of the 187-lawmaker debate proposal versus an official party primary.
+- **Metadata Updates**: Advanced `lastUpdated` to `2026-12-06` with corresponding English and French display dates.
