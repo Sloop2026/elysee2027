@@ -59,20 +59,21 @@ CURRENT JSON:
 ${JSON.stringify(currentData, null, 2)}
 `;
 
-  const response = await fetch(
-    `[https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=$](https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=$){API_KEY}`,
-    {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({
-        contents: [{ role: 'user', parts: [{ text: prompt }] }],
-        tools: [{ google_search: {} }],
-        generationConfig: {
-          temperature: 0.1,
-        },
-      }),
-    }
-  );
+  const host = 'generativelanguage.googleapis.com';
+  const model = 'gemini-2.5-flash';
+  const apiUrl = `https://${host}/v1beta/models/${model}:generateContent?key=${API_KEY}`;
+
+  const response = await fetch(apiUrl, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({
+      contents: [{ role: 'user', parts: [{ text: prompt }] }],
+      tools: [{ google_search: {} }],
+      generationConfig: {
+        temperature: 0.1,
+      },
+    }),
+  });
 
   if (!response.ok) {
     const errText = await response.text();
@@ -85,7 +86,6 @@ ${JSON.stringify(currentData, null, 2)}
     throw new Error('Empty response from Gemini API.');
   }
 
-  // Strip markdown code fences if present
   text = text.replace(/^```json\s*/i, '').replace(/```\s*$/i, '').trim();
 
   const parsed = JSON.parse(text);
