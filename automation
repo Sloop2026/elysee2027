@@ -1,0 +1,28 @@
+# Élysée 2027 — Daily Data Automation & Editorial Workflow
+
+## How the Pipeline Works
+1. **Automated Daily Run (06:00 UTC / 07:00 Paris time):**
+   - Triggered by `.github/workflows/daily-update.yml`.
+   - Runs `scripts/update-election-data.mjs` using `gemini-3.5-flash-lite` (`thinkingLevel: HIGH`) with Google Search grounding.
+   - Executes a 5-step search protocol covering polls, rolling averages (Sondax / La Sonde), right/centre dynamics, left/far-right developments, and fact-checks.
+   - Enforces cross-section consistency across `overview`, `scenarios`, `runoffs`, `pollTable`, `news`, and `factChecks` in `public/data/election-2027.json`.
+   - Opens or updates the **Daily Observatory Update — Review & Merge** Pull Request with a bulleted changelog.
+
+2. **Daily Editorial Review (1-Click Publish):**
+   - Open the **Pull requests** tab on GitHub and click **Daily Observatory Update — Review & Merge**.
+   - Verify the changelog and JSON diff (specifically checking poll institute names, fieldwork dates, and cross-section alignment).
+   - Click **Merge pull request** → **Confirm merge**. Vercel automatically rebuilds and publishes the updated site within ~30 seconds.
+
+3. **Manual Trigger (Anytime):**
+   - Go to **Actions → Daily Observatory Data Check → Run workflow** to force an immediate check outside the 06:00 UTC schedule.
+
+---
+
+## Optional Future Upgrades (Hands-Free Modes)
+If you ever decide to switch from manual PR review to fully unattended publishing, update `.github/workflows/daily-update.yml` using one of the two options below:
+
+- **Option A — Keep PR History with Auto-Merge:**
+  Add a step right after `Create Pull Request for Review` using `gh pr merge --auto --squash` (with `GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}`) so any PR that passes JSON validation merges automatically.
+
+- **Option B — Direct Commit to `main`:**
+  Replace the `peter-evans/create-pull-request` step with a direct `git commit` and `git push` to `main`, triggering Vercel immediately on every daily run without opening a PR.
