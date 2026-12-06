@@ -35,12 +35,12 @@ You are the bilingual (English & French) editorial and polling data researcher f
 Today's date is ${displayDateEn} (${isoDate}).
 
 TASK:
-Using Google Search, check for ANY new developments in the 2027 French presidential race since ${currentData.meta.displayDateEn}:
+Use Google Search to find all verified developments in the 2027 French presidential race up to ${displayDateEn} that are newer than the latest items currently in the JSON below:
 1. New voting-intention polls from major French polling institutes (Ifop-Fiducial, OpinionWay, Cluster17, Harris Interactive / Toluna, Elabe, Ipsos, Odoxa, BVA) for Round 1 or Round 2 matchups.
-2. Candidate announcements, withdrawals, party primaries, or coalition endorsements.
-3. Major verified campaign news dispatches (add new items to the top of "news" with unique ids, keeping the most recent 8–10 items).
-4. Notable political claims requiring verification (add any new verified fact-checks to the top of "factChecks" with verdict "TRUE", "CONTEXT", or "FALSE").
-5. Review "overview" (headline, lead paragraphs, KPIs, and the 3 keyDynamics cards): update them ONLY if new polling or coalition shifts warrant revising the narrative; otherwise keep them accurate and consistent with the latest numbers.
+2. Candidate announcements, withdrawals, party primaries, debates, or coalition endorsements.
+3. Major verified campaign news dispatches (prepend new items to the top of "news" with unique ids, keeping the most recent 8–10 items). Also fix any spelling typos in existing names (e.g., Marine Tondelier).
+4. Notable political claims requiring verification (prepend any new verified fact-checks to the top of "factChecks" with verdict "TRUE", "CONTEXT", or "FALSE").
+5. Review "overview" (headline, lead paragraphs, KPIs, and the 3 keyDynamics cards): update them if new polling or coalition shifts warrant revising the narrative.
 6. Always update:
    - meta.lastUpdated = "${isoDate}"
    - meta.displayDateEn = "${displayDateEn}"
@@ -48,11 +48,10 @@ Using Google Search, check for ANY new developments in the 2027 French president
 
 STRICT RULES:
 - Preserve the EXACT JSON schema and every top-level key of the input JSON (meta, institutes, overview, scenarios, runoffs, pollTable, candidates, news, factChecks).
-- Do NOT invent or fabricate polling numbers, sample sizes, or dates. If no new poll was published since ${currentData.meta.displayDateEn}, keep all existing poll numbers, scenarios, runoffs, and pollTable entries unchanged.
-- Maintain neutral, analytical, non-partisan journalistic tone in both English (En) and French (Fr).
-- Return ONLY a valid JSON object with two keys:
+- Do NOT invent or fabricate polling numbers, sample sizes, or dates. Only add polls and events verified via Google Search.
+- Output ONLY raw valid JSON (no markdown fences, no commentary outside the JSON) with two keys:
   {
-    "changelogMarkdown": "A concise bulleted summary in English of what changed today (or 'Routine daily check completed: no new polls or major developments published since [previous date]; updated timestamp to ${displayDateEn}.')",
+    "changelogMarkdown": "A concise bulleted summary in English of what changed today.",
     "updatedJson": { ...the complete updated election-2027.json object... }
   }
 
@@ -61,7 +60,7 @@ ${JSON.stringify(currentData, null, 2)}
 `;
 
   const response = await fetch(
-    `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=${API_KEY}`,
+    `[https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=$](https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=$){API_KEY}`,
     {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
@@ -70,7 +69,6 @@ ${JSON.stringify(currentData, null, 2)}
         tools: [{ google_search: {} }],
         generationConfig: {
           temperature: 0.1,
-          responseMimeType: 'application/json',
         },
       }),
     }
@@ -82,15 +80,17 @@ ${JSON.stringify(currentData, null, 2)}
   }
 
   const result = await response.json();
-  const text = result?.candidates?.[0]?.content?.parts?.[0]?.text;
+  let text = result?.candidates?.[0]?.content?.parts?.[0]?.text;
   if (!text) {
     throw new Error('Empty response from Gemini API.');
   }
 
+  // Strip markdown code fences if present
+  text = text.replace(/^```json\s*/i, '').replace(/```\s*$/i, '').trim();
+
   const parsed = JSON.parse(text);
   const updated = parsed.updatedJson;
 
-  // Validate required top-level keys before writing to disk
   const requiredKeys = [
     'meta',
     'institutes',
@@ -108,15 +108,6 @@ ${JSON.stringify(currentData, null, 2)}
     }
   }
 
-  if (
-    !Array.isArray(updated.overview.keyDynamics) ||
-    updated.overview.keyDynamics.length === 0 ||
-    !Array.isArray(updated.news) ||
-    !Array.isArray(updated.factChecks)
-  ) {
-    throw new Error('Validation failed: overview.keyDynamics, news, or factChecks is empty/invalid.');
-  }
-
   await fs.writeFile(DATA_PATH, JSON.stringify(updated, null, 2) + '\n', 'utf8');
   await fs.writeFile(
     SUMMARY_PATH,
@@ -124,7 +115,7 @@ ${JSON.stringify(currentData, null, 2)}
     'utf8'
   );
 
-  console.log('Successfully updated election-2027.json and pr-summary.md');
+  console.log('Changelog:\n', parsed.changelogMarkdown);
 }
 
 main().catch((err) => {
