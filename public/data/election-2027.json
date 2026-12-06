@@ -12,13 +12,13 @@
       "Harris Interactive"
     ]
   },
-    "overview": {
+  "overview": {
     "headlineEn": "Marine Le Pen leads every tested second-round runoff, while Cannes mayor David Lisnard emerges as closest challenger",
     "headlineFr": "Marine Le Pen en tête de tous les duels de second tour testés, David Lisnard émerge comme son principal challenger",
     "leadParagraph1En": "Marine Le Pen currently leads every hypothetical second-round runoff matchup tested by major French polling firms, though the margin varies sharply depending on her opponent.",
     "leadParagraph1Fr": "Marine Le Pen devance actuellement tous ses adversaires potentiels dans les hypothèses de second tour testées par les principaux instituts de sondage français, même si l’écart varie fortement selon la configuration du duel.",
-    "leadParagraph2En": "In the latest late-November 2026 surveys, Cannes mayor David Lisnard emerges as her closest challenger, while Jean-Luc Mélenchon—her most frequent second-round opponent in first-round projections—trails by more than 35 percentage points.",
-    "leadParagraph2Fr": "Dans les dernières enquêtes de fin novembre 2026, le maire de Cannes David Lisnard s’impose comme son opposant le plus compétitif, tandis que Jean-Luc Mélenchon — son adversaire le plus fréquent dans les projections de premier tour — accuse un retard de plus de 35 points.",
+    "leadParagraph2En": "In the latest early-December 2026 surveys, Cannes mayor David Lisnard emerges as her closest challenger, even reaching a statistical tie in recent Harris Interactive polling, while Jean-Luc Mélenchon—her most frequent second-round opponent in first-round projections—trails by more than 35 percentage points.",
+    "leadParagraph2Fr": "Dans les dernières enquêtes de début décembre 2026, le maire de Cannes David Lisnard s’impose comme son opposant le plus compétitif, atteignant même l’égalité parfaite dans un récent sondage Harris Interactive, tandis que Jean-Luc Mélenchon — son adversaire le plus fréquent dans les projections de premier tour — accuse un retard de plus de 35 points.",
     "kpis": [
       {
         "labelEn": "1st-round frontrunner (Marine Le Pen)",
@@ -31,9 +31,9 @@
       {
         "labelEn": "Closest runoff matchup (vs. David Lisnard)",
         "labelFr": "Duel le plus serré (face à David Lisnard)",
-        "value": "53% – 47%",
-        "subEn": "Ifop-Fiducial (55%–45% in OpinionWay)",
-        "subFr": "Ifop-Fiducial (55 %–45 % chez OpinionWay)",
+        "value": "50% – 50%",
+        "subEn": "Harris Interactive (53%–47% in Ifop-Fiducial)",
+        "subFr": "Harris Interactive (53 %–47 % chez Ifop-Fiducial)",
         "accent": "sky"
       },
       {
@@ -50,15 +50,15 @@
         "icon": "shield",
         "titleEn": "Erosion of the “republican front”",
         "titleFr": "Érosion du « Front républicain »",
-        "bodyEn": "Historically, mainstream left- and right-wing voters united in the second round to block the far right. Current polling indicates that cross-bloc voting has weakened significantly, particularly when Le Pen faces figures associated with Emmanuel Macron’s coalition (such as Édouard Philippe or Gabriel Attal, both of whom have lost 5 to 6 runoff points since August 2026) or the radical left.",
-        "bodyFr": "Historiquement, les électeurs de gauche et de droite se rassemblaient au second tour pour faire barrage à l’extrême droite. Les enquêtes actuelles montrent un net affaiblissement de ce report républicain, en particulier face aux figures associées à la coalition d’Emmanuel Macron (comme Édouard Philippe ou Gabriel Attal, tous deux en recul de 5 à 6 points au second tour depuis août 2026) ou à la gauche radicale."
+        "bodyEn": "Historically, mainstream left- and right-wing voters united in the second round to block the far right. Current polling indicates that cross-bloc voting has weakened significantly, particularly when Le Pen faces figures associated with Emmanuel Macron’s coalition (such as Édouard Philippe or Gabriel Attal, both of whom have lost runoff ground since August 2026) or the radical left.",
+        "bodyFr": "Historiquement, les électeurs de gauche et de droite se rassemblaient au second tour pour faire barrage à l’extrême droite. Les enquêtes actuelles montrent un net affaiblissement de ce report républicain, en particulier face aux figures associées à la coalition d’Emmanuel Macron (comme Édouard Philippe ou Gabriel Attal, tous deux en recul au second tour depuis août 2026) ou à la gauche radicale."
       },
       {
         "icon": "users",
         "titleEn": "The left-right paradox",
         "titleFr": "Le paradoxe gauche-droite",
-        "bodyEn": "While Jean-Luc Mélenchon consistently places second in multi-candidate first-round polls, he suffers from the highest rejection rate in a head-to-head runoff, with large shares of centre and traditional right voters either abstaining or backing Le Pen. Conversely, David Lisnard is better positioned to retain traditional conservative voters while attracting moderate voters reluctant to back Le Pen, though he still struggles to reach the second round unless the centre-right consolidates behind him.",
-        "bodyFr": "Si Jean-Luc Mélenchon occupe régulièrement la deuxième place dans les sondages de premier tour à candidatures multiples, il subit le taux de rejet le plus élevé en duel de second tour, une large part des électeurs du centre et de la droite traditionnelle choisissant l’abstention ou le vote Le Pen. À l’inverse, David Lisnard est mieux placé pour retenir l’électorat conservateur tout en attirant des modérés réticents face à Le Pen, même s’il peine encore à atteindre le second tour sans union préalable de la droite et du centre."
+        "bodyEn": "While Jean-Luc Mélenchon consistently places second in multi-candidate first-round polls, he suffers from the highest rejection rate in a head-to-head runoff, with large shares of centre and traditional right voters either abstaining or backing Le Pen. Conversely, David Lisnard is better positioned to retain traditional conservative voters while attracting moderate voters reluctant to back Le Pen, closing the gap to a tie in recent Harris testing.",
+        "bodyFr": "Si Jean-Luc Mélenchon occupe régulièrement la deuxième place dans les sondages de premier tour à candidatures multiples, il subit le taux de rejet le plus élevé en duel de second tour, une large part des électeurs du centre et de la droite traditionnelle choisissant l’abstention ou le vote Le Pen. À l’inverse, David Lisnard est mieux placé pour retenir l’électorat conservateur tout en attirant des modérés réticents face à Le Pen, jusqu'à accrocher l'égalité dans les derniers tests Harris."
       },
       {
         "icon": "vote",
@@ -69,7 +69,6 @@
       }
     ]
   },
-
   "institutes": [
     {
       "id": "ifop",
@@ -95,9 +94,9 @@
     {
       "id": "harris",
       "name": "Harris Interactive",
-      "datesEn": "Nov 18–19, 2026",
-      "datesFr": "18–19 nov. 2026",
-      "sample": 2088
+      "datesEn": "Dec 2–3, 2026",
+      "datesFr": "2–3 déc. 2026",
+      "sample": 2103
     }
   ],
   "scenarios": [
@@ -122,7 +121,7 @@
           "party": "LFI / Les Écologistes",
           "color": "#dc2626",
           "score": 19.5,
-          "range": "18% – 22%"
+          "range": "17% – 22%"
         },
         {
           "id": "lisnard",
@@ -130,7 +129,7 @@
           "party": "Nouvelle Énergie",
           "color": "#0284c7",
           "score": 15,
-          "range": "10% – 15%"
+          "range": "10% – 16%"
         },
         {
           "id": "glucksmann",
@@ -146,7 +145,7 @@
           "party": "Horizons",
           "color": "#2563eb",
           "score": 8,
-          "range": "7% – 10%"
+          "range": "6% – 10%"
         },
         {
           "id": "attal",
@@ -170,7 +169,7 @@
           "party": "Reconquête",
           "color": "#312e81",
           "score": 2,
-          "range": "2% – 4%"
+          "range": "2% – 5%"
         },
         {
           "id": "villepin",
@@ -186,8 +185,8 @@
       "id": "lisnard-unified",
       "titleEn": "Unified Center-Right Behind David Lisnard",
       "titleFr": "Union Centre-Droite derrière David Lisnard",
-      "descEn": "Ifop-Fiducial Dec 1 test: Lisnard runs as sole center-right nominee (no Philippe, Attal, or Retailleau) and overtakes Mélenchon for 2nd place.",
-      "descFr": "Test Ifop-Fiducial du 1er déc. : Lisnard candidat unique de la droite et du centre dépasse Mélenchon pour le 2nd tour.",
+      "descEn": "Dec test: Lisnard runs as sole center-right nominee (no Philippe, Attal, or Retailleau) and overtakes Mélenchon for 2nd place.",
+      "descFr": "Test de déc. : Lisnard candidat unique de la droite et du centre dépasse Mélenchon pour le 2nd tour.",
       "bars": [
         {
           "id": "lepen",
@@ -345,7 +344,7 @@
       "ifop": "17% – 17.5%",
       "opinionway": "16%",
       "cluster17": "20% – 21%",
-      "harris": "18% – 19%"
+      "harris": "17%"
     },
     {
       "candidate": "David Lisnard",
@@ -353,7 +352,7 @@
       "ifop": "15%",
       "opinionway": "11% – 12%",
       "cluster17": "10% – 11%",
-      "harris": "11%"
+      "harris": "16%"
     },
     {
       "candidate": "Raphaël Glucksmann",
@@ -361,7 +360,7 @@
       "ifop": "8%",
       "opinionway": "10%",
       "cluster17": "9% – 10%",
-      "harris": "11%"
+      "harris": "9%"
     },
     {
       "candidate": "Édouard Philippe",
@@ -369,7 +368,7 @@
       "ifop": "8%",
       "opinionway": "7% – 8%",
       "cluster17": "8% – 8.5%",
-      "harris": "9% – 10%"
+      "harris": "6%"
     },
     {
       "candidate": "Bruno Retailleau",
@@ -385,7 +384,7 @@
       "ifop": "3% – 3.5%",
       "opinionway": "4% – 5%",
       "cluster17": "2% – 2.5%",
-      "harris": "4%"
+      "harris": "5%"
     },
     {
       "candidate": "Éric Zemmour",
@@ -393,7 +392,7 @@
       "ifop": "2%",
       "opinionway": "3%",
       "cluster17": "2% – 2.5%",
-      "harris": "4%"
+      "harris": "5%"
     },
     {
       "candidate": "Dominique de Villepin",
@@ -401,7 +400,7 @@
       "ifop": "2%",
       "opinionway": "2% – 3%",
       "cluster17": "3%",
-      "harris": "1% – 2%"
+      "harris": "2%"
     },
     {
       "candidate": "Marine Tondelier (Withdrawn Nov 30)",
@@ -409,7 +408,7 @@
       "ifop": "2% (pre-exit)",
       "opinionway": "1% – 2%",
       "cluster17": "2%",
-      "harris": "1% – 2%"
+      "harris": "1%"
     }
   ],
   "runoffs": [
@@ -419,10 +418,10 @@
       "party": "Nouvelle Énergie (Right)",
       "lePenIfop": 53,
       "oppIfop": 47,
-      "lePenOw": 55,
-      "oppOw": 45,
-      "noteEn": "Closest challenger tested; retains conservative base while drawing reluctant center voters.",
-      "noteFr": "Adversaire le plus compétitif testé ; retient l'électorat conservateur et attire une partie du centre."
+      "lePenOw": 50,
+      "oppOw": 50,
+      "noteEn": "Closest challenger tested; reaches a tie in recent Harris testing while retaining conservative base and drawing center voters.",
+      "noteFr": "Adversaire le plus compétitif testé ; atteint l'égalité dans les derniers tests Harris tout en retenant l'électorat conservateur."
     },
     {
       "id": "philippe",
@@ -432,8 +431,8 @@
       "oppIfop": 43,
       "lePenOw": 59,
       "oppOw": 41,
-      "noteEn": "Down 5–6 runoff points since August 2026 amid center-right fragmentation.",
-      "noteFr": "En recul de 5 à 6 points depuis août 2026 sur fond de fragmentation du bloc central."
+      "noteEn": "Down in runoff points amid center-right fragmentation.",
+      "noteFr": "En recul dans les duels sur fond de fragmentation du bloc central."
     },
     {
       "id": "glucksmann",
@@ -443,8 +442,8 @@
       "oppIfop": 41,
       "lePenOw": 58,
       "oppOw": 42,
-      "noteEn": "Boosted by Dec 3 Karim Bouamrane endorsement, though center-right abstention remains high.",
-      "noteFr": "Soutenu par le ralliement de Karim Bouamrane le 3 déc., mais forte abstention de la droite."
+      "noteEn": "Boosted by Karim Bouamrane endorsement, though center-right abstention remains high.",
+      "noteFr": "Soutenu par le ralliement de Karim Bouamrane, mais forte abstention de la droite."
     },
     {
       "id": "attal",
@@ -517,7 +516,7 @@
       "x": -78,
       "y": -55,
       "color": "#dc2626",
-      "pollAvg": "19.5% (with Green pact)",
+      "pollAvg": "18.5% (with Green pact)",
       "statusEn": "Endorsed by Marine Tondelier & Les Écologistes (Nov 30, 2026)",
       "statusFr": "Soutenu par Marine Tondelier et Les Écologistes (accord du 30 nov. 2026)",
       "bioEn": "Founder of La France Insoumise running on a joint 'Popular Union for the 6th Republic' coalition platform with Les Écologistes following Marine Tondelier's November 30 withdrawal.",
@@ -543,9 +542,9 @@
       "x": 74,
       "y": 38,
       "color": "#0284c7",
-      "pollAvg": "15.0% (22% unified)",
-      "statusEn": "Surging Challenger — Top 2nd-round performer vs Le Pen",
-      "statusFr": "Dynamique en forte hausse — Meilleur adversaire face à Le Pen",
+      "pollAvg": "15.5% (22% unified)",
+      "statusEn": "Surging Challenger — Tied in recent runoff testing vs Le Pen",
+      "statusFr": "Dynamique en forte hausse — À égalité dans les tests de second tour face à Le Pen",
       "bioEn": "Mayor of Cannes and head of Nouvelle Énergie combining aggressive economic liberalism (€200B spending cuts) with firm stances on security and border control.",
       "bioFr": "Maire de Cannes et président de Nouvelle Énergie alliant libéralisme économique assumé (200 Md€ d'économies) et fermeté régalienne.",
       "pillarsEn": [
@@ -595,7 +594,7 @@
       "x": 38,
       "y": -8,
       "color": "#2563eb",
-      "pollAvg": "8.0%",
+      "pollAvg": "7.5%",
       "statusEn": "Center-Right Contender — Under pressure from Lisnard surge",
       "statusFr": "Candidat Horizons — Sous pression face à la percée de Lisnard",
       "bioEn": "Former Prime Minister (2017–2020) and Mayor of Le Havre running on fiscal discipline, gradual pension age adjustments, and institutional stability.",
@@ -621,7 +620,7 @@
       "x": 22,
       "y": -18,
       "color": "#f59e0b",
-      "pollAvg": "3.5%",
+      "pollAvg": "4.0%",
       "statusEn": "Renaissance Leader",
       "statusFr": "Chef de file Renaissance",
       "bioEn": "Former Prime Minister and Renaissance secretary-general focusing on work incentives, youth authority in schools, and pro-business continuity.",
@@ -673,7 +672,7 @@
       "x": 65,
       "y": 90,
       "color": "#312e81",
-      "pollAvg": "2.5%",
+      "pollAvg": "3.5%",
       "statusEn": "Identitarian Right",
       "statusFr": "Droite identitaire",
       "bioEn": "Reconquête president advocating zero net immigration, cultural assimilation, and free-market deregulation.",
@@ -744,6 +743,16 @@
   ],
   "news": [
     {
+      "id": "n_harris_dec3",
+      "dateEn": "Dec 3, 2026",
+      "dateFr": "3 déc. 2026",
+      "source": "Harris Interactive",
+      "titleEn": "Harris Interactive poll shows David Lisnard climbing to 16% and tying Marine Le Pen in runoff",
+      "titleFr": "Un sondage Harris Interactive place David Lisnard à 16 % et à égalité au second tour face à Marine Le Pen",
+      "summaryEn": "A new Harris Interactive survey published on December 3 details David Lisnard's continued rise to 16% in the first round, placing him neck-and-neck with Marine Le Pen at 50-50 in a simulated head-to-head second-round matchup.",
+      "summaryFr": "Une nouvelle enquête Harris Interactive publiée le 3 décembre confirme la montée de David Lisnard à 16 % au premier tour et l'établit à égalité parfaite (50-50) face à Marine Le Pen dans l'hypothèse de second tour testée."
+    },
+    {
       "id": "n0",
       "dateEn": "Nov 30 – Dec 1, 2026",
       "dateFr": "30 nov. – 1er déc. 2026",
@@ -802,8 +811,8 @@
       "verdict": "CONTEXT",
       "claimEn": "\"David Lisnard already leads Jean-Luc Mélenchon in all first-round polls.\"",
       "claimFr": "« David Lisnard devance déjà Jean-Luc Mélenchon dans tous les sondages de 1er tour. »",
-      "analysisEn": "Needs context: Lisnard overtakes Mélenchon (22% vs 20%) ONLY in Ifop's hypothetical scenario where Philippe, Attal, and Retailleau withdraw. In multi-candidate baseline polls, Mélenchon still leads Lisnard.",
-      "analysisFr": "À nuancer : Lisnard ne devance Mélenchon (22 % contre 20 %) que dans l'hypothèse Ifop où Philippe, Attal et Retailleau se retirent. Dans les scénarios à candidatures multiples, Mélenchon reste deuxième."
+      "analysisEn": "Needs context: Lisnard overtakes Mélenchon only in specific hypothetical or single-institute configurations where center-right competitors withdraw. In multi-candidate baseline polls, Mélenchon generally retains second place.",
+      "analysisFr": "À nuancer : Lisnard ne devance Mélenchon que dans des hypothèses spécifiques ou des configurations de désistement. Dans les scénarios de premier tour standard, Mélenchon conserve généralement la deuxième place."
     },
     {
       "id": "fc2",

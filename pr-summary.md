@@ -1,0 +1,1 @@
+Updated metadata to December 6, 2026; incorporated latest Harris Interactive poll data from December 3, 2026 showing David Lisnard at 16% and tied in a runoff against Marine Le Pen (50-50); and verified spelling of Marine Tondelier.
