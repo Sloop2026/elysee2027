@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-06T00:00:00Z",
+    "lastUpdated": "2026-12-06",
     "displayDateEn": "December 6, 2026",
     "displayDateFr": "6 décembre 2026",
     "electionRound1": "2027-04-18",
@@ -10,16 +10,17 @@
       "OpinionWay",
       "Cluster17",
       "Harris Interactive",
-      "Elabe"
+      "Elabe",
+      "Ipsos"
     ]
   },
   "overview": {
-    "headlineEn": "Marine Le Pen leads every tested second-round runoff, while Cannes mayor David Lisnard emerges as closest challenger",
-    "headlineFr": "Marine Le Pen en tête de tous les duels de second tour testés, David Lisnard émerge comme son principal challenger",
-    "leadParagraph1En": "Marine Le Pen currently leads every hypothetical second-round runoff matchup tested by major French polling firms, though the margin varies sharply depending on her opponent.",
-    "leadParagraph1Fr": "Marine Le Pen devance actuellement tous ses adversaires potentiels dans les hypothèses de second tour testées par les principaux instituts de sondage français, même si l’écart varie fortement selon la configuration du duel.",
-    "leadParagraph2En": "In early-December 2026 surveys, Cannes mayor David Lisnard emerges as her closest challenger, reaching a statistical tie in recent Harris Interactive polling (50%-50%), while Jean-Luc Mélenchon—her most frequent second-round opponent in first-round projections—trails by more than 35 percentage points.",
-    "leadParagraph2Fr": "Dans les enquêtes de début décembre 2026, le maire de Cannes David Lisnard s’impose comme son opposant le plus compétitif, atteignant même l’égalité parfaite dans un récent sondage Harris Interactive (50 %-50 %), tandis que Jean-Luc Mélenchon — son adversaire le plus fréquent dans les projections de premier tour — accuse un retard de plus de 35 points.",
+    "headlineEn": "Marine Le Pen leads first-round polls as David Lisnard surges into a runoff tie and center-right dynamics shift",
+    "headlineFr": "Marine Le Pen en tête du premier tour alors que David Lisnard s'impose en duel et que la droite se recompose",
+    "leadParagraph1En": "Marine Le Pen maintains her first-round lead in early-December 2026 polling, while the race for second place and runoff competitiveness undergoes rapid transformation.",
+    "leadParagraph1Fr": "Marine Le Pen conserve la tête des intentions de vote au premier tour en ce début décembre 2026, tandis que la course à la deuxième place et la dynamique des duels connaissent de profondes mutations.",
+    "leadParagraph2En": "Cannes mayor David Lisnard has climbed to 16% in recent Harris Interactive testing, achieving a 50%-50% statistical tie in head-to-head runoff matchups against Le Pen, amid high-profile center-right realignments and parliamentary debate initiatives.",
+    "leadParagraph2Fr": "Le maire de Cannes David Lisnard a progressé à 16 % dans le dernier sondage Harris Interactive, atteignant l'égalité parfaite (50-50) face à Le Pen au second tour, sur fond de recompositions à droite et d'appels parlementaires au débat.",
     "kpis": [
       {
         "labelEn": "1st-round frontrunner (Marine Le Pen)",
@@ -130,7 +131,7 @@
           "party": "Nouvelle Énergie",
           "color": "#0284c7",
           "score": 15,
-          "range": "10% – 16%"
+          "range": "10% – 18%"
         },
         {
           "id": "glucksmann",
@@ -570,10 +571,10 @@
       "y": -32,
       "color": "#e11d48",
       "pollAvg": "9.5%",
-      "statusEn": "Backed by Karim Bouamrane (Dec 3); Rival left pole to LFI–Greens",
-      "statusFr": "Soutenu par Karim Bouamrane (3 déc.) ; pôle réformiste face à l'alliance LFI–Écologistes",
-      "bioEn": "MEP and Place Publique co-founder leading the pro-European social-democratic left independently of the LFI–Écologistes alliance.",
-      "bioFr": "Député européen et cofondateur de Place Publique incarnant la gauche sociale-démocrate et européenne en dehors de l'alliance LFI–Écologistes.",
+      "statusEn": "Held first major Paris meeting (Dec 6); Rival left pole to LFI–Greens",
+      "statusFr": "Premier grand meeting à Paris (6 déc.) ; pôle réformiste face à l'alliance LFI–Écologistes",
+      "bioEn": "MEP and Place Publique co-founder leading the pro-European social-democratic left independently of the LFI–Écologistes alliance, launching his campaign rally in Paris on December 6, 2026.",
+      "bioFr": "Député européen et cofondateur de Place Publique incarnant la gauche sociale-démocrate et européenne en dehors de l'alliance LFI–Écologistes, en meeting à Paris le 6 décembre 2026.",
       "pillarsEn": [
         "European defense & common industrial debt",
         "Repeal of 2023 pension reform & progressive wealth tax",
@@ -744,6 +745,46 @@
   ],
   "news": [
     {
+      "id": "n_glucksmann_paris_dec6",
+      "dateEn": "Dec 6, 2026",
+      "dateFr": "6 déc. 2026",
+      "source": "LCP / TV5Monde",
+      "titleEn": "Raphaël Glucksmann holds first major Paris campaign meeting, warning against a 'suicidal second round'",
+      "titleFr": "Raphaël Glucksmann tient son premier grand meeting à Paris et met en garde contre un « second tour suicidaire »",
+      "summaryEn": "During his first major campaign meeting at the Paris Event Center on December 6, Raphaël Glucksmann mobilized socialist supporters and pledged to prevent a polarized runoff between Marine Le Pen and Jean-Luc Mélenchon.",
+      "summaryFr": "Lors de son premier grand rassemblement au Paris Event Center le 6 décembre, Raphaël Glucksmann a mobilisé les militants socialistes et promis d'éviter un second tour polarisé entre Marine Le Pen et Jean-Luc Mélenchon."
+    },
+    {
+      "id": "n_debate_dec6",
+      "dateEn": "Dec 6, 2026",
+      "dateFr": "6 déc. 2026",
+      "source": "Anadolu / France Info",
+      "titleEn": "Center-right candidates accept parliamentary debate proposal signed by 187 lawmakers",
+      "titleFr": "Les candidats du centre et de la droite acceptent la proposition de débat signée par 187 parlementaires",
+      "summaryEn": "Édouard Philippe, Gabriel Attal, and Bruno Retailleau responded favorably on December 6 to a tribune by 187 cross-party parliamentarians requesting a joint televised debate and presentation of financing projects.",
+      "summaryFr": "Édouard Philippe, Gabriel Attal et Bruno Retailleau ont répondu favorablement le 6 décembre à l'appel de 187 parlementaires transpartisans souhaitant un débat télévisé et la présentation de leurs projets chiffrés."
+    },
+    {
+      "id": "n_macronist_rally_dec6",
+      "dateEn": "Dec 6, 2026",
+      "dateFr": "6 déc. 2026",
+      "source": "Orange Actu / AFP",
+      "titleEn": "Macronist MPs break away to endorse David Lisnard in blow to Gabriel Attal",
+      "titleFr": "Deux députés macronistes rallient David Lisnard dans un camouflet pour Gabriel Attal",
+      "summaryEn": "Two MPs from the presidential camp, including former minister Guillaume Kasbarian, announced on December 6 that they are leaving Renaissance to support David Lisnard's presidential candidacy.",
+      "summaryFr": "Deux élus du camp présidentiel, dont l'ancien ministre Guillaume Kasbarian, ont annoncé le 6 décembre quitter Renaissance pour apporter leur soutien à la candidature de David Lisnard."
+    },
+    {
+      "id": "n_melenchon_lehavre_dec5",
+      "dateEn": "Dec 5, 2026",
+      "dateFr": "5 déc. 2026",
+      "source": "TV5Monde / AFP",
+      "titleEn": "Jean-Luc Mélenchon draws thousands to major campaign rally in Le Havre",
+      "titleFr": "Jean-Luc Mélenchon rassemble des milliers de sympathisants lors d'un grand meeting au Havre",
+      "summaryEn": "Jean-Luc Mélenchon held a high-profile campaign rally in Le Havre on December 5, bringing together thousands of supporters alongside local rapper Médine.",
+      "summaryFr": "Jean-Luc Mélenchon a tenu le 5 décembre un grand meeting au Havre, rassemblant plusieurs milliers de sympathisants en présence notamment du rappeur Médine."
+    },
+    {
       "id": "n_harris_dec3",
       "dateEn": "Dec 3, 2026",
       "dateFr": "3 déc. 2026",
@@ -805,6 +846,16 @@
     }
   ],
   "factChecks": [
+    {
+      "id": "fc_debate_dec6",
+      "dateEn": "Dec 6, 2026",
+      "dateFr": "6 déc. 2026",
+      "verdict": "CONTEXT",
+      "claimEn": "\"The 187 parliamentary signatories' debate proposal means an official center-right primary has been established.\"",
+      "claimFr": "« La proposition de débat des 187 parlementaires signifie qu'une primaire officielle de la droite et du centre est instituée. »",
+      "analysisEn": "Needs context: While candidates like Édouard Philippe, Gabriel Attal, and Bruno Retailleau accepted the televised parliamentary hearing format, it does not constitute a formal organizational primary or a unified designation mechanism.",
+      "analysisFr": "À nuancer : si des candidats comme Édouard Philippe, Gabriel Attal et Bruno Retailleau ont accepté ce format d'audition parlementaire télévisée, cela ne constitue ni une primaire organique formelle ni un mécanisme d'investiture unique."
+    },
     {
       "id": "fc0",
       "dateEn": "Dec 2, 2026",
