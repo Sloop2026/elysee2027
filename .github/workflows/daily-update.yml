@@ -1,16 +1,19 @@
-name: Daily Election Data Update
+name: Daily Observatory Data Check
 
 on:
   schedule:
+    # Runs every day at 06:00 UTC (07:00 CET / 08:00 CEST)
     - cron: '0 6 * * *'
-  workflow_dispatch:
+  workflow_dispatch: # Allows manual testing anytime from the Actions tab
 
 permissions:
   contents: write
+  pull-requests: write
 
 jobs:
-  update-data:
+  check-and-create-pr:
     runs-on: ubuntu-latest
+
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -20,19 +23,28 @@ jobs:
         with:
           node-version: '20'
 
-      - name: Fetch latest polls & campaign news
+      - name: Run daily election data check
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-        run: node scripts/update-election-data.mjs
+        run: node scripts/update-data.mjs
 
-      - name: Commit and push updated JSON
+      - name: Check if election-2027.json changed
+        id: git-check
         run: |
-          git config user.name "elysee2027-bot"
-          git config user.email "bot@elysee2027.eu"
-          git add public/data/election-2027.json
-          if git diff --cached --quiet; then
-            echo "No changes to commit."
+          if git diff --quiet public/data/election-2027.json; then
+            echo "changed=false" >> $GITHUB_OUTPUT
           else
-            git commit -m "chore: daily election data update ($(date -u +'%Y-%m-%d'))"
-            git push
+            echo "changed=true" >> $GITHUB_OUTPUT
           fi
+
+      - name: Create Pull Request for Review
+        if: steps.git-check.outputs.changed == 'true'
+        uses: peter-evans/create-pull-request@v7
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+          commit-message: "chore(data): daily observatory check (${{ github.run_id }})"
+          branch: automated/daily-data-update
+          delete-branch: true
+          title: "Daily Observatory Update — Review & Merge"
+          body-path: pr-summary.md
+          labels: automated-data
