@@ -30,34 +30,42 @@ async function main() {
   const currentData = JSON.parse(raw);
 
   const prompt = `
-You are the bilingual (English & French) editorial and polling data researcher for Élysée 2027 (elysee2027.eu), an independent observatory tracking the 2027 French presidential election (Round 1: April 18, 2027; Round 2: May 2, 2027).
+You are the senior bilingual (English & French) editorial and polling data researcher for Élysée 2027 (elysee2027.eu), an independent observatory tracking the 2027 French presidential election (Round 1: April 18, 2027; Round 2: May 2, 2027).
 
 Today's date is ${displayDateEn} (${isoDate}).
 
-TASK:
-Use Google Search to find all verified developments in the 2027 French presidential race up to ${displayDateEn} that are newer than the latest items currently in the JSON below:
-1. New voting-intention polls from major French polling institutes (Ifop-Fiducial, OpinionWay, Cluster17, Harris Interactive / Toluna, Elabe, Ipsos, Odoxa, BVA) for Round 1 or Round 2 matchups.
-2. Candidate announcements, withdrawals, party primaries, debates, or coalition endorsements.
-3. Major verified campaign news dispatches (prepend new items to the top of "news" with unique ids, keeping the most recent 8–10 items). Also fix any spelling typos in existing names (e.g., Marine Tondelier).
-4. Notable political claims requiring verification (prepend any new verified fact-checks to the top of "factChecks" with verdict "TRUE", "CONTEXT", or "FALSE").
-5. Review "overview" (headline, lead paragraphs, KPIs, and the 3 keyDynamics cards): update them if new polling or coalition shifts warrant revising the narrative.
-6. Always update:
-   - meta.lastUpdated = "${isoDate}"
-   - meta.displayDateEn = "${displayDateEn}"
-   - meta.displayDateFr = "${displayDateFr}"
+MANDATORY GOOGLE SEARCH PROTOCOL:
+Before writing any JSON, you MUST run multiple targeted Google Searches covering ALL 5 areas below for events up to ${displayDateEn}:
+1. SEARCH 1 (Latest Polls): Search "sondage présidentielle 2027" + current month/year, "Toluna Harris Interactive 2027", "Ifop Fiducial 2027", "Elabe 2027", "OpinionWay 2027", "Cluster17 2027" to capture every newly released Round 1 and Round 2 survey (including sample size, fieldwork dates, commission media, and exact percentages).
+2. SEARCH 2 (Polling Averages): Search "Sondax présidentielle 2027" and "La Sonde présidentielle 2027" for the latest rolling averages and runoff probabilities.
+3. SEARCH 3 (Right & Centre Race): Search "David Lisnard", "Édouard Philippe", "Bruno Retailleau", "Gabriel Attal", "La Tribune Dimanche débat" for primary/debate calls, endorsements, and polling shifts.
+4. SEARCH 4 (Left & Far-Right Race): Search "Raphaël Glucksmann", "Jean-Luc Mélenchon", "Marine Le Pen", "Karim Bouamrane", "Marine Tondelier" for major rallies, withdrawals, and alliances.
+5. SEARCH 5 (Fact-Checks): Search "fact check présidentielle 2027" or "vrai ou faux élection 2027" for recent viral claims requiring verification.
+
+JSON UPDATE REQUIREMENTS:
+- **news**: Include ALL significant verified developments from the last 7 days up to ${displayDateEn} (do not omit major polls, parliamentary op-eds, debates, or major rallies). Prepend new items with unique IDs and keep the 10 most recent items. Fix any name typos (e.g., "Marine Tondelier").
+- **pollTable & institutes**: Add every newly published poll (e.g., Toluna Harris Interactive, Ifop-Fiducial, online runoff polls) with accurate institute, fieldwork dates, sample size, and candidate scores.
+- **runoffs & scenarios**: Update second-round matchup percentages and first-round scenario figures if new polls shift the numbers (such as Lisnard tied with or closing on Mélenchon/Le Pen).
+- **overview**: Update headlineEn/Fr, leadEn/Fr, kpis, and the 3 keyDynamics cards whenever polling averages, runoff matchups, or coalition dynamics change.
+- **factChecks**: Prepend any newly verified political fact-checks (verdict: "TRUE", "CONTEXT", or "FALSE").
+- **meta**: Always set:
+  - meta.lastUpdated = "${isoDate}"
+  - meta.displayDateEn = "${displayDateEn}"
+  - meta.displayDateFr = "${displayDateFr}"
 
 STRICT RULES:
 - Preserve the EXACT JSON schema and every top-level key of the input JSON (meta, institutes, overview, scenarios, runoffs, pollTable, candidates, news, factChecks).
-- Do NOT invent or fabricate polling numbers, sample sizes, or dates. Only add polls and events verified via Google Search.
+- Do NOT invent or fabricate polling numbers, sample sizes, or dates. Only include polls and events verified via Google Search.
 - Output ONLY raw valid JSON (no markdown fences, no commentary outside the JSON) with two keys:
   {
-    "changelogMarkdown": "A concise bulleted summary in English of what changed today.",
+    "changelogMarkdown": "A detailed bulleted summary in English listing every poll, news item, and overview metric updated today.",
     "updatedJson": { ...the complete updated election-2027.json object... }
   }
 
 CURRENT JSON:
 ${JSON.stringify(currentData, null, 2)}
 `;
+
 
   const host = 'generativelanguage.googleapis.com';
   const model = 'gemini-3.5-flash-lite';
