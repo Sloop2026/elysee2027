@@ -9,7 +9,8 @@
       "Ifop-Fiducial",
       "OpinionWay",
       "Cluster17",
-      "Harris Interactive"
+      "Harris Interactive",
+      "Elabe"
     ]
   },
   "overview": {
@@ -17,8 +18,8 @@
     "headlineFr": "Marine Le Pen en tête de tous les duels de second tour testés, David Lisnard émerge comme son principal challenger",
     "leadParagraph1En": "Marine Le Pen currently leads every hypothetical second-round runoff matchup tested by major French polling firms, though the margin varies sharply depending on her opponent.",
     "leadParagraph1Fr": "Marine Le Pen devance actuellement tous ses adversaires potentiels dans les hypothèses de second tour testées par les principaux instituts de sondage français, même si l’écart varie fortement selon la configuration du duel.",
-    "leadParagraph2En": "In the latest early-December 2026 surveys, Cannes mayor David Lisnard emerges as her closest challenger, even reaching a statistical tie in recent Harris Interactive polling, while Jean-Luc Mélenchon—her most frequent second-round opponent in first-round projections—trails by more than 35 percentage points.",
-    "leadParagraph2Fr": "Dans les dernières enquêtes de début décembre 2026, le maire de Cannes David Lisnard s’impose comme son opposant le plus compétitif, atteignant même l’égalité parfaite dans un récent sondage Harris Interactive, tandis que Jean-Luc Mélenchon — son adversaire le plus fréquent dans les projections de premier tour — accuse un retard de plus de 35 points.",
+    "leadParagraph2En": "In early-December 2026 surveys, Cannes mayor David Lisnard emerges as her closest challenger, reaching a statistical tie in recent Harris Interactive polling (50%-50%), while Jean-Luc Mélenchon—her most frequent second-round opponent in first-round projections—trails by more than 35 percentage points.",
+    "leadParagraph2Fr": "Dans les enquêtes de début décembre 2026, le maire de Cannes David Lisnard s’impose comme son opposant le plus compétitif, atteignant même l’égalité parfaite dans un récent sondage Harris Interactive (50 %-50 %), tandis que Jean-Luc Mélenchon — son adversaire le plus fréquent dans les projections de premier tour — accuse un retard de plus de 35 points.",
     "kpis": [
       {
         "labelEn": "1st-round frontrunner (Marine Le Pen)",
@@ -420,8 +421,8 @@
       "oppIfop": 47,
       "lePenOw": 50,
       "oppOw": 50,
-      "noteEn": "Closest challenger tested; reaches a tie in recent Harris testing while retaining conservative base and drawing center voters.",
-      "noteFr": "Adversaire le plus compétitif testé ; atteint l'égalité dans les derniers tests Harris tout en retenant l'électorat conservateur."
+      "noteEn": "Closest challenger tested; reaches a tie in recent Harris testing (50-50) while retaining conservative base and drawing center voters.",
+      "noteFr": "Adversaire le plus compétitif testé ; atteint l'égalité dans les derniers tests Harris (50-50) tout en retenant l'électorat conservateur."
     },
     {
       "id": "philippe",
@@ -753,14 +754,14 @@
       "summaryFr": "Une nouvelle enquête Harris Interactive publiée le 3 décembre confirme la montée de David Lisnard à 16 % au premier tour et l'établit à égalité parfaite (50-50) face à Marine Le Pen dans l'hypothèse de second tour testée."
     },
     {
-      "id": "n0",
-      "dateEn": "Nov 30 – Dec 1, 2026",
-      "dateFr": "30 nov. – 1er déc. 2026",
-      "source": "France 2 / LCP / AFP",
-      "titleEn": "Marine Tondelier withdraws presidential bid and signs coalition pact to back Jean-Luc Mélenchon",
-      "titleFr": "Marine Tondelier retire sa candidature et conclut un accord avec LFI pour soutenir Jean-Luc Mélenchon",
-      "summaryEn": "Speaking on France 2 on November 30, Les Écologistes leader Marine Tondelier dropped out of the presidential race to campaign for Jean-Luc Mélenchon under a joint programmatic and legislative agreement reserving 95 constituencies for the Greens. Green party members will vote to ratify the deal on December 10–13.",
-      "summaryFr": "Sur France 2 le 30 novembre, la secrétaire nationale des Écologistes Marine Tondelier a annoncé le retrait de sa candidature au profit de Jean-Luc Mélenchon, assorti d'un accord de coalition législative réservant 95 circonscriptions aux Écologistes. Les militants voteront du 10 au 13 décembre pour ratifier cet accord."
+      "id": "n_elabe_dec3",
+      "dateEn": "Dec 3, 2026",
+      "dateFr": "3 déc. 2026",
+      "source": "Elabe",
+      "titleEn": "Elabe survey highlights voters' growing concern over campaign brutality and political violence",
+      "titleFr": "Un sondage Elabe met en lumière l'inquiétude croissante des électeurs face à la brutalité de la campagne",
+      "summaryEn": "An Elabe survey published on December 3 reveals that 70% of French voters view the 2027 presidential campaign climate as more brutal than previous cycles, though 64% still consider voting the most effective tool for change.",
+      "summaryFr": "Une étude Elabe publiée le 3 décembre révèle que 70 % des électeurs jugent le climat de la campagne plus brutal que lors des scrutins précédents, bien que 64 % estiment toujours que le vote reste l'outil le plus efficace."
     },
     {
       "id": "n1",
@@ -781,6 +782,16 @@
       "titleFr": "Percée de David Lisnard à 15 % (et 22 % en candidat unique de la droite et du centre)",
       "summaryEn": "An Ifop-Fiducial poll released December 1 shows Cannes Mayor David Lisnard overtaking Édouard Philippe and reaching the runoff if the center-right unites behind him.",
       "summaryFr": "Le sondage Ifop-Fiducial publié le 1er décembre place le maire de Cannes devant Édouard Philippe et le qualifie au second tour en cas de candidature unique."
+    },
+    {
+      "id": "n0",
+      "dateEn": "Nov 30 – Dec 1, 2026",
+      "dateFr": "30 nov. – 1er déc. 2026",
+      "source": "France 2 / LCP / AFP",
+      "titleEn": "Marine Tondelier withdraws presidential bid and signs coalition pact to back Jean-Luc Mélenchon",
+      "titleFr": "Marine Tondelier retire sa candidature et conclut un accord avec LFI pour soutenir Jean-Luc Mélenchon",
+      "summaryEn": "Speaking on France 2 on November 30, Les Écologistes leader Marine Tondelier dropped out of the presidential race to campaign for Jean-Luc Mélenchon under a joint programmatic and legislative agreement reserving 95 constituencies for the Greens. Green party members will vote to ratify the deal on December 10–13.",
+      "summaryFr": "Sur France 2 le 30 novembre, la secrétaire nationale des Écologistes Marine Tondelier a annoncé le retrait de sa candidature au profit de Jean-Luc Mélenchon, assorti d'un accord de coalition législative réservant 95 circonscriptions aux Écologistes. Les militants voteront du 10 au 13 décembre pour ratifier cet accord."
     },
     {
       "id": "n3",
