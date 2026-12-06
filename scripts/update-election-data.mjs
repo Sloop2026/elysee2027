@@ -68,7 +68,7 @@ ${JSON.stringify(currentData, null, 2)}
 
 
   const host = 'generativelanguage.googleapis.com';
-  const model = 'gemini-3.5';
+  const model = 'gemini-3.5-flash-lite';
   const apiUrl = `https://${host}/v1beta/models/${model}:generateContent?key=${API_KEY}`;
 
   const response = await fetch(apiUrl, {
@@ -78,8 +78,12 @@ ${JSON.stringify(currentData, null, 2)}
       contents: [{ role: 'user', parts: [{ text: prompt }] }],
       tools: [{ google_search: {} }],
       generationConfig: {
-        temperature: 0.1,
-      },
+  temperature: 0.1,
+  thinkingConfig: {
+    thinkingLevel: 'HIGH',
+  },
+},
+
     }),
   });
 
