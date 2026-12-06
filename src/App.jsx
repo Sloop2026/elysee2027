@@ -361,35 +361,15 @@ export default function App() {
     { id: 'news', icon: Newspaper, labelEn: 'News & fact-check', labelFr: 'Actus & Fact-Check' },
   ];
 
-  const keyDynamics = [
-    {
-      icon: ShieldCheck,
-      titleEn: 'Erosion of the “republican front”',
-      titleFr: 'Érosion du « Front républicain »',
-      bodyEn:
-        'Historically, mainstream left- and right-wing voters united in the second round to block the far right. Current polling indicates that cross-bloc voting has weakened significantly, particularly when Le Pen faces figures associated with Emmanuel Macron’s coalition (such as Édouard Philippe or Gabriel Attal, both of whom have lost 5 to 6 runoff points since August 2026) or the radical left.',
-      bodyFr:
-        'Historiquement, les électeurs de gauche et de droite se rassemblaient au second tour pour faire barrage à l’extrême droite. Les enquêtes actuelles montrent un net affaiblissement de ce report républicain, en particulier face aux figures associées à la coalition d’Emmanuel Macron (comme Édouard Philippe ou Gabriel Attal, tous deux en recul de 5 à 6 points au second tour depuis août 2026) ou à la gauche radicale.',
-    },
-    {
-      icon: Users,
-      titleEn: 'The left-right paradox',
-      titleFr: 'Le paradoxe gauche-droite',
-      bodyEn:
-        'While Jean-Luc Mélenchon consistently places second in multi-candidate first-round polls, he suffers from the highest rejection rate in a head-to-head runoff, with large shares of centre and traditional right voters either abstaining or backing Le Pen. Conversely, David Lisnard is better positioned to retain traditional conservative voters while attracting moderate voters reluctant to back Le Pen, though he still struggles to reach the second round unless the centre-right consolidates behind him.',
-      bodyFr:
-        'Si Jean-Luc Mélenchon occupe régulièrement la deuxième place dans les sondages de premier tour à candidatures multiples, il subit le taux de rejet le plus élevé en duel de second tour, une large part des électeurs du centre et de la droite traditionnelle choisissant l’abstention ou le vote Le Pen. À l’inverse, David Lisnard est mieux placé pour retenir l’électorat conservateur tout en attirant des modérés réticents face à Le Pen, même s’il peine encore à atteindre le second tour sans union préalable de la droite et du centre.',
-    },
-    {
-      icon: Vote,
-      titleEn: 'High abstention & blank ballots',
-      titleFr: 'Forte abstention et votes blancs',
-      bodyEn:
-        'Pollsters note that in almost every tested runoff, high levels of abstention, blank votes, or undecided respondents mean that neither candidate commands an outright majority of all registered French voters.',
-      bodyFr:
-        'Les instituts soulignent que dans la quasi-totalité des duels testés, l’ampleur de l’abstention, des votes blancs ou des indécis signifie qu’aucun des deux finalistes ne réunit la majorité absolue des électeurs inscrits.',
-    },
-  ];
+  const dynamicIcons = {
+    shield: ShieldCheck,
+    users: Users,
+    vote: Vote,
+  };
+  const overviewData = data.overview || {};
+  const keyDynamics = overviewData.keyDynamics || [];
+  const overviewKpis = overviewData.kpis || [];
+
 
   const institutionalPillars = [
     {
@@ -563,6 +543,7 @@ export default function App() {
 
       {/* Main Content */}
       <main className="flex-1 max-w-7xl w-full mx-auto px-4 py-6 space-y-6">
+              
         {/* TAB 0: OPENING OVERVIEW PAGE */}
         {activeTab === 'overview' && (
           <div className="space-y-6">
@@ -581,53 +562,38 @@ export default function App() {
               </div>
 
               <h2 className="text-2xl sm:text-3xl font-extrabold tracking-tight leading-snug max-w-4xl">
-                {isEn
-                  ? 'Marine Le Pen leads every tested second-round runoff, while Cannes mayor David Lisnard emerges as closest challenger'
-                  : 'Marine Le Pen en tête de tous les duels de second tour testés, David Lisnard émerge comme son principal challenger'}
+                {isEn ? overviewData.headlineEn : overviewData.headlineFr}
               </h2>
 
               <div className="mt-4 space-y-3 text-sm sm:text-base text-slate-200 leading-relaxed max-w-4xl">
-                <p>
-                  {isEn
-                    ? 'Marine Le Pen currently leads every hypothetical second-round runoff matchup tested by major French polling firms, though the margin varies sharply depending on her opponent.'
-                    : 'Marine Le Pen devance actuellement tous ses adversaires potentiels dans les hypothèses de second tour testées par les principaux instituts de sondage français, même si l’écart varie fortement selon la configuration du duel.'}
-                </p>
-                <p>
-                  {isEn
-                    ? 'In the latest late-November 2026 surveys, Cannes mayor David Lisnard emerges as her closest challenger, while Jean-Luc Mélenchon—her most frequent second-round opponent in first-round projections—trails by more than 35 percentage points.'
-                    : 'Dans les dernières enquêtes de fin novembre 2026, le maire de Cannes David Lisnard s’impose comme son opposant le plus compétitif, tandis que Jean-Luc Mélenchon — son adversaire le plus fréquent dans les projections de premier tour — accuse un retard de plus de 35 points.'}
-                </p>
+                <p>{isEn ? overviewData.leadParagraph1En : overviewData.leadParagraph1Fr}</p>
+                <p>{isEn ? overviewData.leadParagraph2En : overviewData.leadParagraph2Fr}</p>
               </div>
 
               {/* Snapshot KPI Strip */}
               <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 mt-6 pt-6 border-t border-slate-800">
-                <div className="bg-slate-950/60 border border-slate-800 rounded-xl p-4">
-                  <div className="text-xs text-slate-400">
-                    {isEn ? '1st-round frontrunner (Marine Le Pen)' : 'Favorite du 1er tour (Marine Le Pen)'}
-                  </div>
-                  <div className="text-2xl font-mono font-extrabold text-white mt-1">28.5% – 35%</div>
-                  <div className="text-xs text-blue-300 mt-0.5">
-                    {isEn ? 'Leads all multi-candidate & coalition polls' : 'En tête dans toutes les configurations'}
-                  </div>
-                </div>
-                <div className="bg-slate-950/60 border border-slate-800 rounded-xl p-4">
-                  <div className="text-xs text-slate-400">
-                    {isEn ? 'Closest runoff matchup (vs. David Lisnard)' : 'Duel le plus serré (face à David Lisnard)'}
-                  </div>
-                  <div className="text-2xl font-mono font-extrabold text-sky-400 mt-1">53% – 47%</div>
-                  <div className="text-xs text-slate-300 mt-0.5">
-                    {isEn ? 'Ifop-Fiducial (55%–45% in OpinionWay)' : 'Ifop-Fiducial (55 %–45 % chez OpinionWay)'}
-                  </div>
-                </div>
-                <div className="bg-slate-950/60 border border-slate-800 rounded-xl p-4">
-                  <div className="text-xs text-slate-400">
-                    {isEn ? 'Widest runoff margin (vs. J.-L. Mélenchon)' : 'Écart le plus large (face à J.-L. Mélenchon)'}
-                  </div>
-                  <div className="text-2xl font-mono font-extrabold text-amber-400 mt-1">68% – 32%</div>
-                  <div className="text-xs text-slate-300 mt-0.5">
-                    {isEn ? '+36 to +38 pt Le Pen advantage' : '+36 à +38 pts d’avance pour Le Pen'}
-                  </div>
-                </div>
+                {overviewKpis.map((kpi, idx) => {
+                  const valueColor =
+                    kpi.accent === 'sky'
+                      ? 'text-sky-400'
+                      : kpi.accent === 'amber'
+                      ? 'text-amber-400'
+                      : 'text-white';
+                  const subColor = idx === 0 ? 'text-blue-300' : 'text-slate-300';
+                  return (
+                    <div key={idx} className="bg-slate-950/60 border border-slate-800 rounded-xl p-4">
+                      <div className="text-xs text-slate-400">
+                        {isEn ? kpi.labelEn : kpi.labelFr}
+                      </div>
+                      <div className={`text-2xl font-mono font-extrabold ${valueColor} mt-1`}>
+                        {kpi.value}
+                      </div>
+                      <div className={`text-xs ${subColor} mt-0.5`}>
+                        {isEn ? kpi.subEn : kpi.subFr}
+                      </div>
+                    </div>
+                  );
+                })}
               </div>
             </section>
 
@@ -655,7 +621,7 @@ export default function App() {
 
               <div className="grid grid-cols-1 lg:grid-cols-3 gap-5">
                 {keyDynamics.map((item, idx) => {
-                  const Icon = item.icon;
+                  const Icon = dynamicIcons[item.icon] || ShieldCheck;
                   return (
                     <article
                       key={idx}
@@ -677,6 +643,7 @@ export default function App() {
                 })}
               </div>
             </section>
+
 
             {/* Quick Navigation Cards to Other Pages */}
             <section className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
