@@ -38,7 +38,7 @@ MANDATORY GOOGLE SEARCH PROTOCOL:
 Before writing any JSON, you MUST run multiple targeted Google Searches covering ALL 5 areas below for events up to ${displayDateEn}:
 1. SEARCH 1 (Latest Polls): Search "sondage présidentielle 2027" + current month/year, "Toluna Harris Interactive 2027", "Ifop Fiducial 2027", "Elabe 2027", "OpinionWay 2027", "Cluster17 2027" to capture every newly released Round 1 and Round 2 survey (including sample size, fieldwork dates, commission media, and exact percentages).
 2. SEARCH 2 (Polling Averages): Search "Sondax présidentielle 2027" and "La Sonde présidentielle 2027" for the latest rolling averages and runoff probabilities.
-SEARCH 3 (Right & Centre Race): Run dedicated French searches for "tribune parlementaires débat présidentielle 2027", "David Lisnard", "Édouard Philippe", "Bruno Retailleau", and "Gabriel Attal" to capture joint op-eds, primary negotiations, debate acceptances, and endorsements.
+3. SEARCH 3 (Right & Centre Race): Run dedicated French searches for "tribune parlementaires débat présidentielle 2027", "David Lisnard", "Édouard Philippe", "Bruno Retailleau", and "Gabriel Attal" to capture joint op-eds, primary negotiations, debate acceptances, and endorsements.
 4. SEARCH 4 (Left & Far-Right Race): Search "Raphaël Glucksmann", "Jean-Luc Mélenchon", "Marine Le Pen", "Karim Bouamrane", "Marine Tondelier" for major rallies, withdrawals, and alliances.
 5. SEARCH 5 (Fact-Checks): Search "fact check présidentielle 2027" or "vrai ou faux élection 2027" for recent viral claims requiring verification.
 
