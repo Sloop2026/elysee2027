@@ -778,11 +778,12 @@ export default function App() {
                   ? 'Second-round runoff matchups vs. Marine Le Pen'
                   : 'Simulations de Second Tour face à Marine Le Pen'}
               </h2>
-              <p className="text-xs text-slate-500 mb-4">
-                {isEn
-                  ? 'Select an opponent to compare Ifop-Fiducial (Nov 27–30) and OpinionWay (Nov 25–26) head-to-head projections.'
-                  : 'Sélectionnez un adversaire pour comparer les duels Ifop-Fiducial (27–30 nov.) et OpinionWay (25–26 nov.).'}
-              </p>
+                         <p className="text-xs text-slate-500 mb-4">
+             {isEn
+               ? 'Select an opponent to compare recent head-to-head second-round projections.'
+               : 'Sélectionnez un adversaire pour comparer les projections récentes de second tour.'}
+           </p>
+
 
               <div className="flex flex-wrap gap-2 mb-5">
                 {data.runoffs.map((r) => (
