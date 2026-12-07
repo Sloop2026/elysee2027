@@ -771,19 +771,18 @@ export default function App() {
               </div>
             </section>
 
-            {/* Second Round Simulator */}
+                        {/* Second Round Simulator */}
             <section className="bg-white rounded-xl border border-slate-200 p-5 shadow-sm">
               <h2 className="text-lg font-bold mb-1">
                 {isEn
                   ? 'Second-round runoff matchups vs. Marine Le Pen'
                   : 'Simulations de Second Tour face à Marine Le Pen'}
               </h2>
-                         <p className="text-xs text-slate-500 mb-4">
-             {isEn
-               ? 'Select an opponent to compare recent head-to-head second-round projections.'
-               : 'Sélectionnez un adversaire pour comparer les projections récentes de second tour.'}
-           </p>
-
+              <p className="text-xs text-slate-500 mb-4">
+                {isEn
+                  ? 'Select an opponent to compare recent head-to-head second-round projections.'
+                  : 'Sélectionnez un adversaire pour comparer les projections récentes de second tour.'}
+              </p>
 
               <div className="flex flex-wrap gap-2 mb-5">
                 {data.runoffs.map((r) => (
@@ -804,7 +803,7 @@ export default function App() {
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                 <div className="p-4 rounded-lg bg-slate-50 border border-slate-200">
                   <div className="text-xs font-semibold text-slate-500 uppercase mb-2">
-                    Ifop-Fiducial (27–30 Nov 2026)
+                    {runoff.poll1Label || 'Ifop-Fiducial (27–30 Nov 2026)'}
                   </div>
                   <div className="flex justify-between text-sm font-bold mb-1.5">
                     <span className="text-blue-900">Marine Le Pen: {runoff.lePenIfop}%</span>
@@ -826,7 +825,7 @@ export default function App() {
 
                 <div className="p-4 rounded-lg bg-slate-50 border border-slate-200">
                   <div className="text-xs font-semibold text-slate-500 uppercase mb-2">
-                    OpinionWay (25–26 Nov 2026)
+                    {runoff.poll2Label || 'Toluna Harris Interactive (2–3 Dec 2026)'}
                   </div>
                   {runoff.lePenOw ? (
                     <>
@@ -850,8 +849,8 @@ export default function App() {
                   ) : (
                     <div className="text-xs text-slate-400 italic py-2">
                       {isEn
-                        ? 'Matchup not tested in this OpinionWay wave.'
-                        : 'Duel non testé dans cette vague OpinionWay.'}
+                        ? 'Matchup not tested in this Toluna Harris Interactive wave.'
+                        : 'Duel non testé dans cette vague Toluna Harris Interactive.'}
                     </div>
                   )}
                 </div>
