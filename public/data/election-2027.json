@@ -745,6 +745,16 @@
   ],
   "news": [
     {
+      "id": "n_grand_oral_dec7",
+      "dateEn": "Dec 7, 2026",
+      "dateFr": "7 déc. 2026",
+      "source": "LCP / Public Sénat / APP",
+      "titleEn": "Presidential candidates face media in 'Grand Oral' organized by the Presidential Press Association",
+      "titleFr": "Les candidats se prêtent au 'Grand oral' de la presse présidentielle sur la liberté d'informer",
+      "summaryEn": "The leading presidential candidates participated in a high-profile morning hearing organized by the Association de la presse présidentielle (APP) and broadcast on LCP and Public Sénat on December 7, 2026.",
+      "summaryFr": "Les principaux candidats à l'élection présidentielle ont participé le 7 décembre 2026 à une matinée d'auditions organisée par l'Association de la presse présidentielle (APP) et diffusée sur LCP et Public Sénat."
+    },
+    {
       "id": "n_harris_vague11_dec7",
       "dateEn": "Dec 7, 2026",
       "dateFr": "7 déc. 2026",
@@ -833,16 +843,6 @@
       "titleFr": "Marine Tondelier retire sa candidature et conclut un accord avec LFI pour soutenir Jean-Luc Mélenchon",
       "summaryEn": "Speaking on France 2 on November 30, Les Écologistes leader Marine Tondelier dropped out of the presidential race to campaign for Jean-Luc Mélenchon under a joint programmatic and legislative agreement reserving 95 constituencies for the Greens. Green party members will vote to ratify the deal on December 10–13.",
       "summaryFr": "Sur France 2 le 30 novembre, la secrétaire nationale des Écologistes Marine Tondelier a annoncé le retrait de sa candidature au profit de Jean-Luc Mélenchon, assorti d'un accord de coalition législative réservant 95 circonscriptions aux Écologistes. Les militants voteront du 10 au 13 décembre pour ratifier cet accord."
-    },
-    {
-      "id": "n3",
-      "dateEn": "Nov 20, 2026",
-      "dateFr": "20 nov. 2026",
-      "source": "France Info",
-      "titleEn": "Dominique de Villepin officially enters the 2027 presidential race",
-      "titleFr": "Dominique de Villepin officialise sa candidature à l'élection présidentielle",
-      "summaryEn": "Former Prime Minister Dominique de Villepin launched an independent Gaullist campaign centered on foreign policy autonomy and national cohesion.",
-      "summaryFr": "L'ancien Premier ministre a lancé sa candidature indépendante sous la bannière gaulliste, centrée sur la diplomatie et la concorde nationale."
     }
   ],
   "factChecks": [
