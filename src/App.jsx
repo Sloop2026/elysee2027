@@ -883,9 +883,9 @@ export default function App() {
                 <tbody className="divide-y divide-slate-100">
                   {data.pollTable.map((row) => (
                     <tr key={row.candidate} className="hover:bg-slate-50">
-                      <td className="py-2.5 pr-4 font-semibold text-slate-900">{row.candidate}</td>
+                      <td className="py-2.5 pr-4 text-slate-900">{row.candidate}</td>
                       <td className="py-2.5 px-3 text-slate-500">{row.party}</td>
-                      <td className="py-2.5 px-3 font-mono font-semibold">{row.ifop}</td>
+                      <td className="py-2.5 px-3 font-mono">{row.ifop}</td>
                       <td className="py-2.5 px-3 font-mono">{row.opinionway}</td>
                       <td className="py-2.5 px-3 font-mono">{row.cluster17}</td>
                       <td className="py-2.5 pl-3 font-mono">{row.harris}</td>
