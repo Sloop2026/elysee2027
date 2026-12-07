@@ -1104,7 +1104,8 @@ export default function App() {
                         : 'bg-slate-50 text-slate-600 border-slate-200 hover:bg-slate-100'
                     }`}
                   >
-                    <span>{c.name.split(' ').pop()}</span>
+                    <span>{c.name.split(' ').slice(1).join(' ')}
+</span>
                     {c.withdrawn && (
                       <span className="text-[10px] opacity-75">
                         {isEn ? '(Out)' : '(Retrait)'}
