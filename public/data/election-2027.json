@@ -1,8 +1,8 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-06",
-    "displayDateEn": "December 6, 2026",
-    "displayDateFr": "6 décembre 2026",
+    "lastUpdated": "2026-12-07",
+    "displayDateEn": "December 7, 2026",
+    "displayDateFr": "7 décembre 2026",
     "electionRound1": "2027-04-18",
     "electionRound2": "2027-05-02",
     "sources": [
@@ -15,35 +15,35 @@
     ]
   },
   "overview": {
-    "headlineEn": "Marine Le Pen leads first-round polls as David Lisnard surges into a runoff tie and center-right dynamics shift",
-    "headlineFr": "Marine Le Pen en tête du premier tour alors que David Lisnard s'impose en duel et que la droite se recompose",
-    "leadParagraph1En": "Marine Le Pen maintains her first-round lead in early-December 2026 polling, while the race for second place and runoff competitiveness undergoes rapid transformation.",
-    "leadParagraph1Fr": "Marine Le Pen conserve la tête des intentions de vote au premier tour en ce début décembre 2026, tandis que la course à la deuxième place et la dynamique des duels connaissent de profondes mutations.",
-    "leadParagraph2En": "Cannes mayor David Lisnard has climbed to 16% in recent Toluna Harris Interactive testing (fieldwork Dec 2–3, published Dec 6, 2026, sample 2,103), achieving a 50%-50% statistical tie in head-to-head runoff matchups against Le Pen, amid high-profile center-right realignments and parliamentary debate initiatives.",
-    "leadParagraph2Fr": "Le maire de Cannes David Lisnard a progressé à 16 % dans le dernier sondage Toluna Harris Interactive (terrain du 2–3 déc., publié le 6 déc. 2026, échantillon de 2 103 personnes), atteignant l'égalité parfaite (50-50) face à Le Pen au second tour, sur fond de recompositions à droite et d'appels parlementaires au débat.",
+    "headlineEn": "David Lisnard surges to 16%–18% to tie Jean-Luc Mélenchon for second place as center-right candidates accept January debate",
+    "headlineFr": "David Lisnard grimpe à 16 %–18 % et talonne Jean-Luc Mélenchon tandis que la droite accepte le débat de janvier",
+    "leadParagraph1En": "Marine Le Pen maintains her first-round lead in the December 7, 2026 Toluna Harris Interactive Vague 11 poll at 31%–33%, while the race for second place and runoff competitiveness undergoes major realignments.",
+    "leadParagraph1Fr": "Marine Le Pen conserve la tête du premier tour dans l'enquête Toluna Harris Interactive Vague 11 du 7 décembre 2026 à 31 %–33 %, tandis que la course à la deuxième place connaît de profondes mutations.",
+    "leadParagraph2En": "Cannes mayor David Lisnard has climbed to 16%–18% in Toluna Harris Interactive Vague 11 testing (fieldwork Dec 2–3, published Dec 7, 2026, sample 2,103), tying Jean-Luc Mélenchon (17%–18%) and maintaining a 50%-50% statistical tie in head-to-head runoff matchups against Le Pen, as center-right contenders agree to a January 12 parliamentary debate.",
+    "leadParagraph2Fr": "Le maire de Cannes David Lisnard a progressé à 16 %–18 % dans le sondage Toluna Harris Interactive Vague 11 (terrain du 2–3 déc., publié le 7 déc. 2026, échantillon de 2 103 personnes), à égalité avec Jean-Luc Mélenchon (17 %–18 %) et maintenant un duel à 50-50 face à Le Pen, alors que les prétendants de droite acceptent un débat parlementaire le 12 janvier.",
     "kpis": [
       {
         "labelEn": "1st-round frontrunner (Marine Le Pen)",
         "labelFr": "Favorite du 1er tour (Marine Le Pen)",
-        "value": "28.5% – 35%",
-        "subEn": "Leads all multi-candidate & coalition polls",
-        "subFr": "En tête dans toutes les configurations",
+        "value": "31% – 33%",
+        "subEn": "Toluna Harris Interactive Vague 11 (Dec 7, 2026)",
+        "subFr": "Toluna Harris Interactive Vague 11 (7 déc. 2026)",
         "accent": "white"
       },
       {
         "labelEn": "Closest runoff matchup (vs. David Lisnard)",
         "labelFr": "Duel le plus serré (face à David Lisnard)",
         "value": "50% – 50%",
-        "subEn": "Toluna Harris Interactive (fieldwork Dec 2–3, published Dec 6, 2026, sample 2,103)",
-        "subFr": "Toluna Harris Interactive (terrain 2–3 déc., publié le 6 déc. 2026, échantillon 2 103)",
+        "subEn": "Toluna Harris Interactive, fieldwork Dec 2–3, published Dec 7, 2026, sample 2,103",
+        "subFr": "Toluna Harris Interactive, terrain 2–3 déc., publié le 7 déc. 2026, échantillon 2 103",
         "accent": "sky"
       },
       {
-        "labelEn": "Widest runoff margin (vs. J.-L. Mélenchon)",
-        "labelFr": "Écart le plus large (face à J.-L. Mélenchon)",
-        "value": "68% – 32%",
-        "subEn": "+36 to +38 pt Le Pen advantage",
-        "subFr": "+36 à +38 pts d’avance pour Le Pen",
+        "labelEn": "2nd-place contest (Lisnard vs. Mélenchon)",
+        "labelFr": "Bataille pour la 2e place (Lisnard vs. Mélenchon)",
+        "value": "16%–18% vs 17%–18%",
+        "subEn": "Neck-and-neck in Toluna Harris Vague 11",
+        "subFr": "Au coude-à-coude dans l'enquête Harris Vague 11",
         "accent": "amber"
       }
     ],
@@ -59,8 +59,8 @@
         "icon": "users",
         "titleEn": "The left-right paradox",
         "titleFr": "Le paradoxe gauche-droite",
-        "bodyEn": "While Jean-Luc Mélenchon consistently places second in multi-candidate first-round polls, he suffers from the highest rejection rate in a head-to-head runoff, with large shares of centre and traditional right voters either abstaining or backing Le Pen. Conversely, David Lisnard is better positioned to retain traditional conservative voters while attracting moderate voters reluctant to back Le Pen, closing the gap to a tie in recent Harris testing.",
-        "bodyFr": "Si Jean-Luc Mélenchon occupe régulièrement la deuxième place dans les sondages de premier tour à candidatures multiples, il subit le taux de rejet le plus élevé en duel de second tour, une large part des électeurs du centre et de la droite traditionnelle choisissant l’abstention ou le vote Le Pen. À l’inverse, David Lisnard est mieux placé pour retenir l’électorat conservateur tout en attirant des modérés réticents face à Le Pen, jusqu'à accrocher l'égalité dans les derniers tests Harris."
+        "bodyEn": "While Jean-Luc Mélenchon and David Lisnard now run neck-and-neck for second place around 17%, Mélenchon suffers from the highest rejection rate in a head-to-head runoff. Conversely, David Lisnard is better positioned to retain traditional conservative voters while attracting moderate voters reluctant to back Le Pen, holding to a 50-50 tie in recent Harris testing.",
+        "bodyFr": "Alors que Jean-Luc Mélenchon et David Lisnard sont désormais au coude-à-coude pour la deuxième place autour de 17 %, Mélenchon subit le taux de rejet le plus élevé en duel de second tour. À l’inverse, David Lisnard est mieux placé pour retenir l’électorat conservateur tout en attirant des modérés réticents face à Le Pen, maintenant l'égalité 50-50 dans les tests Harris."
       },
       {
         "icon": "vote",
@@ -96,8 +96,8 @@
     {
       "id": "harris",
       "name": "Toluna Harris Interactive",
-      "datesEn": "Dec 2–3, 2026 (Published Dec 6, 2026)",
-      "datesFr": "2–3 déc. 2026 (Publié le 6 déc. 2026)",
+      "datesEn": "Dec 2–3, 2026 (Published Dec 7, 2026)",
+      "datesFr": "2–3 déc. 2026 (Publié le 7 déc. 2026)",
       "sample": 2103
     }
   ],
@@ -106,72 +106,72 @@
       "id": "fragmented",
       "titleEn": "Current Race (LFI–Écologistes Pact, Split Right)",
       "titleFr": "Configuration Actuelle (Accord LFI–Écologistes, Droite Divisée)",
-      "descEn": "Reflects Marine Tondelier's Nov 30 withdrawal to back Jean-Luc Mélenchon (pending Dec 10–13 Green member vote) and Ifop-Fiducial baseline polling (fieldwork Nov 27–30, published Dec 1, 2026, sample 1,694), while the center-right remains split.",
-      "descFr": "Intègre le retrait de Marine Tondelier le 30 nov. au profit de Jean-Luc Mélenchon (soumis au vote des militants du 10 au 13 déc.) et le sondage Ifop-Fiducial (terrain 27–30 nov., publié le 1er déc. 2026, échantillon 1 694), face à une droite divisée.",
+      "descEn": "Reflects Marine Tondelier's Nov 30 withdrawal to back Jean-Luc Mélenchon (pending Dec 10–13 Green member vote) and Toluna Harris Interactive Vague 11 polling (fieldwork Dec 2–3, published Dec 7, 2026, sample 2,103).",
+      "descFr": "Intègre le retrait de Marine Tondelier le 30 nov. au profit de Jean-Luc Mélenchon (soumis au vote des militants du 10 au 13 déc.) et le sondage Toluna Harris Interactive Vague 11 (terrain 2–3 déc., publié le 7 déc. 2026, échantillon 2 103).",
       "bars": [
         {
           "id": "lepen",
           "name": "Marine Le Pen",
           "party": "RN",
           "color": "#1e3a8a",
-          "score": 34.5,
-          "range": "28.5% – 35%"
+          "score": 32,
+          "range": "31% – 33%"
         },
         {
           "id": "melenchon",
           "name": "Jean-Luc Mélenchon",
           "party": "LFI / Les Écologistes",
           "color": "#dc2626",
-          "score": 19.5,
-          "range": "17% – 22%"
+          "score": 17.5,
+          "range": "17% – 18%"
         },
         {
           "id": "lisnard",
           "name": "David Lisnard",
           "party": "Nouvelle Énergie",
           "color": "#0284c7",
-          "score": 15,
-          "range": "10% – 18%"
+          "score": 17,
+          "range": "16% – 18%"
         },
         {
           "id": "glucksmann",
           "name": "Raphaël Glucksmann",
           "party": "Place Publique",
           "color": "#e11d48",
-          "score": 8.5,
-          "range": "8% – 11%"
+          "score": 10,
+          "range": "9% – 11%"
         },
         {
           "id": "philippe",
           "name": "Édouard Philippe",
           "party": "Horizons",
           "color": "#2563eb",
-          "score": 8,
-          "range": "6% – 10%"
+          "score": 7,
+          "range": "6% – 8%"
         },
         {
           "id": "attal",
           "name": "Gabriel Attal",
           "party": "Renaissance",
           "color": "#f59e0b",
-          "score": 3.5,
-          "range": "2% – 5%"
+          "score": 5.5,
+          "range": "5% – 6%"
         },
         {
           "id": "retailleau",
           "name": "Bruno Retailleau",
           "party": "LR",
           "color": "#1d4ed8",
-          "score": 3,
-          "range": "3% – 5.5%"
+          "score": 4.5,
+          "range": "4% – 5%"
         },
         {
           "id": "zemmour",
           "name": "Éric Zemmour",
           "party": "Reconquête",
           "color": "#312e81",
-          "score": 2,
-          "range": "2% – 5%"
+          "score": 4,
+          "range": "3% – 5%"
         },
         {
           "id": "villepin",
@@ -338,7 +338,7 @@
       "ifop": "34% – 35% (Ifop-Fiducial, fieldwork Nov 27–30, pub. Dec 1, 2026, sample 1,694)",
       "opinionway": "33% (OpinionWay, fieldwork Nov 25–26, pub. Nov 27, 2026, sample 912)",
       "cluster17": "28.5% – 29% (Cluster17, fieldwork Nov 24–26, pub. Nov 27, 2026, sample 1,534)",
-      "harris": "31% (Toluna Harris Interactive, fieldwork Dec 2–3, pub. Dec 6, 2026, sample 2,103)"
+      "harris": "31% – 33% (Toluna Harris Interactive, fieldwork Dec 2–3, pub. Dec 7, 2026, sample 2,103)"
     },
     {
       "candidate": "Jean-Luc Mélenchon",
@@ -346,7 +346,7 @@
       "ifop": "17% – 17.5% (Ifop-Fiducial, fieldwork Nov 27–30, pub. Dec 1, 2026, sample 1,694)",
       "opinionway": "16% (OpinionWay, fieldwork Nov 25–26, pub. Nov 27, 2026, sample 912)",
       "cluster17": "20% – 21% (Cluster17, fieldwork Nov 24–26, pub. Nov 27, 2026, sample 1,534)",
-      "harris": "17% (Toluna Harris Interactive, fieldwork Dec 2–3, pub. Dec 6, 2026, sample 2,103)"
+      "harris": "17% – 18% (Toluna Harris Interactive, fieldwork Dec 2–3, pub. Dec 7, 2026, sample 2,103)"
     },
     {
       "candidate": "David Lisnard",
@@ -354,7 +354,7 @@
       "ifop": "15% (Ifop-Fiducial, fieldwork Nov 27–30, pub. Dec 1, 2026, sample 1,694)",
       "opinionway": "11% – 12% (OpinionWay, fieldwork Nov 25–26, pub. Nov 27, 2026, sample 912)",
       "cluster17": "10% – 11% (Cluster17, fieldwork Nov 24–26, pub. Nov 27, 2026, sample 1,534)",
-      "harris": "16% (Toluna Harris Interactive, fieldwork Dec 2–3, pub. Dec 6, 2026, sample 2,103)"
+      "harris": "16% – 18% (Toluna Harris Interactive, fieldwork Dec 2–3, pub. Dec 7, 2026, sample 2,103)"
     },
     {
       "candidate": "Raphaël Glucksmann",
@@ -362,7 +362,7 @@
       "ifop": "8% (Ifop-Fiducial, fieldwork Nov 27–30, pub. Dec 1, 2026, sample 1,694)",
       "opinionway": "10% (OpinionWay, fieldwork Nov 25–26, pub. Nov 27, 2026, sample 912)",
       "cluster17": "9% – 10% (Cluster17, fieldwork Nov 24–26, pub. Nov 27, 2026, sample 1,534)",
-      "harris": "9% (Toluna Harris Interactive, fieldwork Dec 2–3, pub. Dec 6, 2026, sample 2,103)"
+      "harris": "9% – 11% (Toluna Harris Interactive, fieldwork Dec 2–3, pub. Dec 7, 2026, sample 2,103)"
     },
     {
       "candidate": "Édouard Philippe",
@@ -370,7 +370,7 @@
       "ifop": "8% (Ifop-Fiducial, fieldwork Nov 27–30, pub. Dec 1, 2026, sample 1,694)",
       "opinionway": "7% – 8% (OpinionWay, fieldwork Nov 25–26, pub. Nov 27, 2026, sample 912)",
       "cluster17": "8% – 8.5% (Cluster17, fieldwork Nov 24–26, pub. Nov 27, 2026, sample 1,534)",
-      "harris": "6% (Toluna Harris Interactive, fieldwork Dec 2–3, pub. Dec 6, 2026, sample 2,103)"
+      "harris": "6% – 8% (Toluna Harris Interactive, fieldwork Dec 2–3, pub. Dec 7, 2026, sample 2,103)"
     },
     {
       "candidate": "Bruno Retailleau",
@@ -378,7 +378,7 @@
       "ifop": "3% (Ifop-Fiducial, fieldwork Nov 27–30, pub. Dec 1, 2026, sample 1,694)",
       "opinionway": "4% (OpinionWay, fieldwork Nov 25–26, pub. Nov 27, 2026, sample 912)",
       "cluster17": "5% – 5.5% (Cluster17, fieldwork Nov 24–26, pub. Nov 27, 2026, sample 1,534)",
-      "harris": "4% (Toluna Harris Interactive, fieldwork Dec 2–3, pub. Dec 6, 2026, sample 2,103)"
+      "harris": "4% – 5% (Toluna Harris Interactive, fieldwork Dec 2–3, pub. Dec 7, 2026, sample 2,103)"
     },
     {
       "candidate": "Gabriel Attal",
@@ -386,7 +386,7 @@
       "ifop": "3% – 3.5% (Ifop-Fiducial, fieldwork Nov 27–30, pub. Dec 1, 2026, sample 1,694)",
       "opinionway": "4% – 5% (OpinionWay, fieldwork Nov 25–26, pub. Nov 27, 2026, sample 912)",
       "cluster17": "2% – 2.5% (Cluster17, fieldwork Nov 24–26, pub. Nov 27, 2026, sample 1,534)",
-      "harris": "5% (Toluna Harris Interactive, fieldwork Dec 2–3, pub. Dec 6, 2026, sample 2,103)"
+      "harris": "5% – 6% (Toluna Harris Interactive, fieldwork Dec 2–3, pub. Dec 7, 2026, sample 2,103)"
     },
     {
       "candidate": "Éric Zemmour",
@@ -394,7 +394,7 @@
       "ifop": "2% (Ifop-Fiducial, fieldwork Nov 27–30, pub. Dec 1, 2026, sample 1,694)",
       "opinionway": "3% (OpinionWay, fieldwork Nov 25–26, pub. Nov 27, 2026, sample 912)",
       "cluster17": "2% – 2.5% (Cluster17, fieldwork Nov 24–26, pub. Nov 27, 2026, sample 1,534)",
-      "harris": "5% (Toluna Harris Interactive, fieldwork Dec 2–3, pub. Dec 6, 2026, sample 2,103)"
+      "harris": "3% – 5% (Toluna Harris Interactive, fieldwork Dec 2–3, pub. Dec 7, 2026, sample 2,103)"
     },
     {
       "candidate": "Dominique de Villepin",
@@ -402,7 +402,7 @@
       "ifop": "2% (Ifop-Fiducial, fieldwork Nov 27–30, pub. Dec 1, 2026, sample 1,694)",
       "opinionway": "2% – 3% (OpinionWay, fieldwork Nov 25–26, pub. Nov 27, 2026, sample 912)",
       "cluster17": "3% (Cluster17, fieldwork Nov 24–26, pub. Nov 27, 2026, sample 1,534)",
-      "harris": "2% (Toluna Harris Interactive, fieldwork Dec 2–3, pub. Dec 6, 2026, sample 2,103)"
+      "harris": "2% (Toluna Harris Interactive, fieldwork Dec 2–3, pub. Dec 7, 2026, sample 2,103)"
     },
     {
       "candidate": "Marine Tondelier (Withdrawn Nov 30)",
@@ -410,7 +410,7 @@
       "ifop": "2% (pre-exit) (Ifop-Fiducial, fieldwork Nov 27–30, pub. Dec 1, 2026, sample 1,694)",
       "opinionway": "1% – 2% (OpinionWay, fieldwork Nov 25–26, pub. Nov 27, 2026, sample 912)",
       "cluster17": "2% (Cluster17, fieldwork Nov 24–26, pub. Nov 27, 2026, sample 1,534)",
-      "harris": "1% (Toluna Harris Interactive, fieldwork Dec 2–3, pub. Dec 6, 2026, sample 2,103)"
+      "harris": "1% (Toluna Harris Interactive, fieldwork Dec 2–3, pub. Dec 7, 2026, sample 2,103)"
     }
   ],
   "runoffs": [
@@ -422,8 +422,8 @@
       "oppIfop": 47,
       "lePenOw": 50,
       "oppOw": 50,
-      "noteEn": "Closest challenger tested; reaches a tie in Toluna Harris Interactive testing (fieldwork Dec 2–3, published Dec 6, 2026, sample 2,103) at 50-50 while retaining conservative base and drawing center voters.",
-      "noteFr": "Adversaire le plus compétitif testé ; atteint l'égalité dans les tests Toluna Harris Interactive (terrain 2–3 déc., publié le 6 déc. 2026, échantillon 2 103) à 50-50 tout en retenant l'électorat conservateur."
+      "noteEn": "Closest challenger tested; reaches a tie in Toluna Harris Interactive testing (fieldwork Dec 2–3, published Dec 7, 2026, sample 2,103) at 50-50 while retaining conservative base and drawing center voters.",
+      "noteFr": "Adversaire le plus compétitif testé ; atteint l'égalité dans les tests Toluna Harris Interactive (terrain 2–3 déc., publié le 7 déc. 2026, échantillon 2 103) à 50-50 tout en retenant l'électorat conservateur."
     },
     {
       "id": "philippe",
@@ -492,7 +492,7 @@
       "x": 28,
       "y": 82,
       "color": "#1e3a8a",
-      "pollAvg": "33.5%",
+      "pollAvg": "32.0%",
       "statusEn": "Frontrunner — Leads all 1st & 2nd round polls",
       "statusFr": "Favorite — En tête de tous les sondages de 1er et 2nd tours",
       "bioEn": "Three-time presidential contender and RN parliamentary leader campaigning on national priority, purchasing power, and strict immigration referendums.",
@@ -518,7 +518,7 @@
       "x": -78,
       "y": -55,
       "color": "#dc2626",
-      "pollAvg": "18.5% (with Green pact)",
+      "pollAvg": "17.5% (with Green pact)",
       "statusEn": "Endorsed by Marine Tondelier & Les Écologistes (Nov 30, 2026)",
       "statusFr": "Soutenu par Marine Tondelier et Les Écologistes (accord du 30 nov. 2026)",
       "bioEn": "Founder of La France Insoumise running on a joint 'Popular Union for the 6th Republic' coalition platform with Les Écologistes following Marine Tondelier's November 30 withdrawal.",
@@ -544,9 +544,9 @@
       "x": 74,
       "y": 38,
       "color": "#0284c7",
-      "pollAvg": "15.5% (22% unified)",
-      "statusEn": "Surging Challenger — Tied in recent runoff testing vs Le Pen",
-      "statusFr": "Dynamique en forte hausse — À égalité dans les tests de second tour face à Le Pen",
+      "pollAvg": "17.0% (22% unified)",
+      "statusEn": "Surging Challenger — Reaches 16%–18% and ties Le Pen in runoff",
+      "statusFr": "Dynamique en forte hausse — Atteint 16 %–18 % et égale Le Pen au second tour",
       "bioEn": "Mayor of Cannes and head of Nouvelle Énergie combining aggressive economic liberalism (€200B spending cuts) with firm stances on security and border control.",
       "bioFr": "Maire de Cannes et président de Nouvelle Énergie alliant libéralisme économique assumé (200 Md€ d'économies) et fermeté régalienne.",
       "pillarsEn": [
@@ -570,7 +570,7 @@
       "x": -35,
       "y": -32,
       "color": "#e11d48",
-      "pollAvg": "9.5%",
+      "pollAvg": "10.0%",
       "statusEn": "Held major Paris meeting at La Villette (Dec 6, 2026)",
       "statusFr": "A tenu son premier grand meeting à Paris à La Villette (6 déc. 2026)",
       "bioEn": "MEP and Place Publique co-founder leading the pro-European social-democratic left independently of the LFI–Écologistes alliance, holding his major campaign rally in Paris on December 6, 2026.",
@@ -596,7 +596,7 @@
       "x": 38,
       "y": -8,
       "color": "#2563eb",
-      "pollAvg": "7.5%",
+      "pollAvg": "7.0%",
       "statusEn": "Center-Right Contender — Accepted Jan 12 parliamentary debate",
       "statusFr": "Candidat Horizons — A accepté le débat parlementaire du 12 janv.",
       "bioEn": "Former Prime Minister (2017–2020) and Mayor of Le Havre running on fiscal discipline, gradual pension age adjustments, and institutional stability.",
@@ -622,7 +622,7 @@
       "x": 22,
       "y": -18,
       "color": "#f59e0b",
-      "pollAvg": "4.0%",
+      "pollAvg": "5.5%",
       "statusEn": "Renaissance Leader — Accepted Jan 12 parliamentary debate",
       "statusFr": "Chef de file Renaissance — A accepté le débat parlementaire du 12 janv.",
       "bioEn": "Former Prime Minister and Renaissance secretary-general focusing on work incentives, youth authority in schools, and pro-business continuity.",
@@ -648,7 +648,7 @@
       "x": 58,
       "y": 55,
       "color": "#1d4ed8",
-      "pollAvg": "3.5%",
+      "pollAvg": "4.5%",
       "statusEn": "LR Standard-Bearer — Accepted Jan 12 parliamentary debate",
       "statusFr": "Représentant Les Républicains — A accepté le débat parlementaire du 12 janv.",
       "bioEn": "Conservative figure emphasizing law-and-order enforcement, border sovereignty, and traditional family values.",
@@ -674,7 +674,7 @@
       "x": 65,
       "y": 90,
       "color": "#312e81",
-      "pollAvg": "3.5%",
+      "pollAvg": "4.0%",
       "statusEn": "Identitarian Right",
       "statusFr": "Droite identitaire",
       "bioEn": "Reconquête president advocating zero net immigration, cultural assimilation, and free-market deregulation.",
@@ -745,14 +745,14 @@
   ],
   "news": [
     {
-      "id": "n_glucksmann_paris_dec6",
-      "dateEn": "Dec 6, 2026",
-      "dateFr": "6 déc. 2026",
-      "source": "LCP / TV5Monde",
-      "titleEn": "Raphaël Glucksmann holds first major Paris campaign meeting, warning against a 'suicidal second round'",
-      "titleFr": "Raphaël Glucksmann tient son premier grand meeting à Paris et met en garde contre un « second tour suicidaire »",
-      "summaryEn": "During his first major campaign meeting at the Paris Event Center on December 6, Raphaël Glucksmann mobilized socialist supporters and pledged to prevent a polarized runoff between Marine Le Pen and Jean-Luc Mélenchon.",
-      "summaryFr": "Lors de son premier grand rassemblement au Paris Event Center le 6 décembre, Raphaël Glucksmann a mobilisé les militants socialistes et promis d'éviter un second tour polarisé entre Marine Le Pen et Jean-Luc Mélenchon."
+      "id": "n_harris_vague11_dec7",
+      "dateEn": "Dec 7, 2026",
+      "dateFr": "7 déc. 2026",
+      "source": "Toluna Harris Interactive",
+      "titleEn": "Toluna Harris Vague 11 poll confirms David Lisnard at 16%–18%, tying Jean-Luc Mélenchon for second place",
+      "titleFr": "Le sondage Toluna Harris Vague 11 confirme David Lisnard à 16 %–18 %, au coude-à-coude avec Jean-Luc Mélenchon",
+      "summaryEn": "Published on December 7, 2026, the Toluna Harris Interactive survey (fieldwork Dec 2–3, sample 2,103) places David Lisnard at 16%–18%, putting him neck-and-neck with Jean-Luc Mélenchon (17%–18%) behind Marine Le Pen (31%–33%).",
+      "summaryFr": "Publié le 7 décembre 2026, le sondage Toluna Harris Interactive (terrain 2–3 déc., échantillon 2 103) place David Lisnard à 16 %–18 %, au coude-à-coude avec Jean-Luc Mélenchon (17 %–18 %) derrière Marine Le Pen (31 %–33 %)."
     },
     {
       "id": "n_debate_dec6",
@@ -763,6 +763,16 @@
       "titleFr": "Les candidats du centre et de la droite acceptent la proposition de débat signée par 187 parlementaires",
       "summaryEn": "Édouard Philippe, Gabriel Attal, and Bruno Retailleau responded favorably on December 6 to a tribune by 187 cross-party parliamentarians requesting a joint televised debate and presentation of financing projects.",
       "summaryFr": "Édouard Philippe, Gabriel Attal et Bruno Retailleau ont répondu favorablement le 6 décembre à l'appel de 187 parlementaires transpartisans souhaitant un débat télévisé et la présentation de leurs projets chiffrés."
+    },
+    {
+      "id": "n_glucksmann_paris_dec6",
+      "dateEn": "Dec 6, 2026",
+      "dateFr": "6 déc. 2026",
+      "source": "LCP / TV5Monde",
+      "titleEn": "Raphaël Glucksmann holds first major Paris campaign meeting, warning against a 'suicidal second round'",
+      "titleFr": "Raphaël Glucksmann tient son premier grand meeting à Paris et met en garde contre un « second tour suicidaire »",
+      "summaryEn": "During his first major campaign meeting at the Paris Event Center on December 6, Raphaël Glucksmann mobilized socialist supporters and pledged to prevent a polarized runoff between Marine Le Pen and Jean-Luc Mélenchon.",
+      "summaryFr": "Lors de son premier grand rassemblement au Paris Event Center le 6 décembre, Raphaël Glucksmann a mobilisé les militants socialistes et promis d'éviter un second tour polarisé entre Marine Le Pen et Jean-Luc Mélenchon."
     },
     {
       "id": "n_macronist_rally_dec6",
@@ -783,16 +793,6 @@
       "titleFr": "Jean-Luc Mélenchon rassemble des milliers de sympathisants lors d'un grand meeting au Havre",
       "summaryEn": "Jean-Luc Mélenchon held a high-profile campaign rally in Le Havre on December 5, bringing together thousands of supporters alongside local rapper Médine.",
       "summaryFr": "Jean-Luc Mélenchon a tenu le 5 décembre un grand meeting au Havre, rassemblant plusieurs milliers de sympathisants en présence notamment du rappeur Médine."
-    },
-    {
-      "id": "n_harris_dec3",
-      "dateEn": "Dec 3, 2026",
-      "dateFr": "3 déc. 2026",
-      "source": "Toluna Harris Interactive",
-      "titleEn": "Toluna Harris Interactive poll shows David Lisnard climbing to 16% and tying Marine Le Pen in runoff",
-      "titleFr": "Un sondage Toluna Harris Interactive place David Lisnard à 16 % et à égalité au second tour face à Marine Le Pen",
-      "summaryEn": "A new Toluna Harris Interactive survey published on December 3 details David Lisnard's continued rise to 16% in the first round, placing him neck-and-neck with Marine Le Pen at 50-50 in a simulated head-to-head second-round matchup.",
-      "summaryFr": "Une nouvelle enquête Toluna Harris Interactive publiée le 3 décembre confirme la montée de David Lisnard à 16 % au premier tour et l'établit à égalité parfaite (50-50) face à Marine Le Pen dans l'hypothèse de second tour testée."
     },
     {
       "id": "n_elabe_dec3",
@@ -847,14 +847,14 @@
   ],
   "factChecks": [
     {
-      "id": "fc_debate_dec6",
-      "dateEn": "Dec 6, 2026",
-      "dateFr": "6 déc. 2026",
+      "id": "fc_debate_dec7",
+      "dateEn": "Dec 7, 2026",
+      "dateFr": "7 déc. 2026",
       "verdict": "CONTEXT",
-      "claimEn": "\"The 187 parliamentary signatories' debate proposal means an official center-right primary has been established.\"",
-      "claimFr": "« La proposition de débat des 187 parlementaires signifie qu'une primaire officielle de la droite et du centre est instituée. »",
-      "analysisEn": "Needs context: While candidates like Édouard Philippe, Gabriel Attal, and Bruno Retailleau accepted the televised parliamentary hearing format (scheduled for January 12), it does not constitute a formal organizational primary or a unified designation mechanism.",
-      "analysisFr": "À nuancer : si des candidats comme Édouard Philippe, Gabriel Attal et Bruno Retailleau ont accepté ce format d'audition parlementaire télévisée (prévu le 12 janvier), cela ne constitue ni une primaire organique formelle ni un mécanisme d'investiture unique."
+      "claimEn": "\"The acceptance of the January 12 parliamentary debate by Philippe, Attal, and Retailleau means a joint center-right candidate is now guaranteed.\"",
+      "claimFr": "« L'acceptation du débat parlementaire du 12 janvier par Philippe, Attal et Retailleau garantit l'émergence immédiate d'un candidat unique de la droite et du centre. »",
+      "analysisEn": "Needs context: While accepting the televised parliamentary hearing format is a major procedural step, deep disagreements remain over whether and how to organize a formal primary or withdrawal mechanism.",
+      "analysisFr": "À nuancer : si l'acceptation de ce format d'audition parlementaire télévisée constitue une avancée procédurale importante, de profondes divergences persistent sur l'organisation d'une primaire formelle ou d'un mécanisme de désistement."
     },
     {
       "id": "fc0",
