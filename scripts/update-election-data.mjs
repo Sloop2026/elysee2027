@@ -54,6 +54,9 @@ JSON UPDATE REQUIREMENTS:
   - meta.displayDateFr = "${displayDateFr}"
 
 STRICT RULES:
+- NO MARKDOWN BOLDING IN DATA VALUES: Never wrap institute names, candidate names, or labels in markdown asterisks (e.g., write "Ifop-Fiducial", never "**Ifop-Fiducial**").
+- FULL OBJECT REPLACEMENT FOR SCENARIOS & RUNOFFS: Whenever a new poll updates the headline Round 1 scenarios or Round 2 runoff matchups, overwrite EVERY field in the affected "scenarios" and "runoffs" entries (including "institute", "source", "date", "displayDateEn", "displayDateFr", and "sampleSize") so no stale pollster name (such as OpinionWay) remains attached to new percentages.
+
 - CROSS-SECTION CONSISTENCY (CRITICAL): Whenever you update polling numbers in "overview", "scenarios", "runoffs", or "pollTable", you MUST synchronize the institute name, fieldwork dates, publication date, and sample size across ALL of those sections so they never cite an older poll (e.g. do not leave OpinionWay Nov 25-26 labels on Toluna Harris Interactive Dec 2-3 / Dec 6 figures). Never leave any poll citation undated—always include both fieldwork dates and publication date (e.g. "Toluna Harris Interactive, fieldwork Dec 2–3, published Dec 6, 2026").
 - Preserve the EXACT JSON schema and every top-level key of the input JSON (meta, institutes, overview, scenarios, runoffs, pollTable, candidates, news, factChecks).
 - Do NOT invent or fabricate polling numbers, sample sizes, or dates. Only include polls and events verified via Google Search.
