@@ -54,6 +54,8 @@ JSON UPDATE REQUIREMENTS:
   - meta.displayDateFr = "${displayDateFr}"
 
 STRICT RULES:
+- RUNOFF HEADERS: For every entry in "runoffs", keep "poll1Label" (e.g., "IFOP-FIDUCIAL (27–30 NOV 2026)") and "poll2Label" (e.g., "TOLUNA HARRIS INTERACTIVE (2–3 DEC 2026)") strictly matched to the institute and fieldwork dates of the two polls shown in that matchup.
+
 - NO MARKDOWN BOLDING IN DATA VALUES: Never wrap institute names, candidate names, or labels in markdown asterisks (e.g., write "Ifop-Fiducial", never "**Ifop-Fiducial**").
 - FULL OBJECT REPLACEMENT FOR SCENARIOS & RUNOFFS: Whenever a new poll updates the headline Round 1 scenarios or Round 2 runoff matchups, overwrite EVERY field in the affected "scenarios" and "runoffs" entries (including "institute", "source", "date", "displayDateEn", "displayDateFr", and "sampleSize") so no stale pollster name (such as OpinionWay) remains attached to new percentages.
 
