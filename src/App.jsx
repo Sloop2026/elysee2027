@@ -249,7 +249,7 @@ export default function App() {
               <div className="flex items-center gap-2">
                 <h1 className="text-2xl sm:text-3xl font-extrabold tracking-tight">ÉLYSÉE 2027</h1>
               </div>
-              <p className="text-xs text-slate-400">
+              <p className="text-xl text-slate-400">
                 {isEn
                   ? 'French presidential election observatory — polls, compass & policy tracker'
                   : 'Observatoire de l’Élection Présidentielle — Sondages, Boussole & Programmes'}
