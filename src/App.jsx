@@ -24,7 +24,6 @@ export default function App() {
   const [factFilter, setFactFilter] = useState('ALL');
   const [legalModalTab, setLegalModalTab] = useState(null);
 
-
   // Feedback modal state
   const [feedbackOpen, setFeedbackOpen] = useState(false);
   const [fbRating, setFbRating] = useState('Prefer not to say');
@@ -35,16 +34,14 @@ export default function App() {
   const [fbStatus, setFbStatus] = useState('idle'); // 'idle' | 'sending' | 'sent' | 'error'
 
   useEffect(() => {
-    if (!authenticated) return;
     fetch('/data/election-2027.json')
       .then((res) => res.json())
       .then((json) => setData(json))
       .catch((err) => console.error('Failed to load election data:', err));
-  }, [authenticated]);
+  }, []);
 
   const isEn = lang === 'en';
 
-  
   const openFeedbackModal = () => {
     setFbStatus('idle');
     setFeedbackOpen(true);
@@ -106,172 +103,6 @@ export default function App() {
     setFbMessage('');
   };
 
-  if (!authenticated && loggedOut) {
-    return (
-      <div className="min-h-screen bg-slate-950 text-white flex items-center justify-center p-4 font-sans">
-        <div className="w-full max-w-md bg-slate-900 border border-slate-800 rounded-2xl p-6 sm:p-8 shadow-xl space-y-6">
-          <div className="flex items-center justify-between">
-            <div className="flex items-center gap-3">
-              <div className="flex h-8 w-3 rounded overflow-hidden">
-                <span className="w-1 bg-blue-600" />
-                <span className="w-1 bg-white" />
-                <span className="w-1 bg-red-600" />
-              </div>
-              <div>
-                <h1 className="text-lg font-extrabold tracking-tight">ÉLYSÉE 2027</h1>
-                <p className="text-xs text-slate-400">elysee2027.eu</p>
-              </div>
-            </div>
-
-            <div className="flex items-center bg-slate-950 border border-slate-800 rounded-lg p-0.5 text-xs font-semibold">
-              <button
-                type="button"
-                onClick={() => setLang('en')}
-                className={`px-2.5 py-1 rounded-md transition ${
-                  isEn ? 'bg-blue-600 text-white' : 'text-slate-400 hover:text-white'
-                }`}
-              >
-                EN
-              </button>
-              <button
-                type="button"
-                onClick={() => setLang('fr')}
-                className={`px-2.5 py-1 rounded-md transition ${
-                  !isEn ? 'bg-blue-600 text-white' : 'text-slate-400 hover:text-white'
-                }`}
-              >
-                FR
-              </button>
-            </div>
-          </div>
-
-          <div className="space-y-3 py-2">
-            <div className="inline-flex items-center gap-1.5 text-xs font-semibold text-emerald-300 bg-emerald-950/70 border border-emerald-800/60 px-2.5 py-1 rounded-full">
-              <CheckCircle2 className="w-3.5 h-3.5" />
-              {isEn ? 'Signed out' : 'Déconnecté'}
-            </div>
-            <h2 className="text-xl font-bold leading-snug">
-              {isEn
-                ? 'Thank you for your visit. We hope you found it useful. You are now logged out.'
-                : 'Merci de votre visite. Nous espérons que vous l’avez trouvée utile. Vous êtes maintenant déconnecté.'}
-            </h2>
-          </div>
-
-          <button
-            type="button"
-            onClick={() => setLoggedOut(false)}
-            className="w-full py-2.5 px-4 rounded-lg bg-blue-600 hover:bg-blue-500 text-white text-sm font-semibold transition cursor-pointer"
-          >
-            {isEn ? 'Sign in again' : 'Se reconnecter'}
-          </button>
-        </div>
-      </div>
-    );
-  }
-
-  if (!authenticated) {
-    return (
-      <div className="min-h-screen bg-slate-950 text-white flex items-center justify-center p-4 font-sans">
-        <div className="w-full max-w-md bg-slate-900 border border-slate-800 rounded-2xl p-6 sm:p-8 shadow-xl space-y-6">
-          <div className="flex items-center justify-between">
-            <div className="flex items-center gap-3">
-              <div className="flex h-8 w-3 rounded overflow-hidden">
-                <span className="w-1 bg-blue-600" />
-                <span className="w-1 bg-white" />
-                <span className="w-1 bg-red-600" />
-              </div>
-              <div>
-                <h1 className="text-lg font-extrabold tracking-tight">ÉLYSÉE 2027</h1>
-                <p className="text-xs text-slate-400">elysee2027.eu</p>
-              </div>
-            </div>
-
-            <div className="flex items-center bg-slate-950 border border-slate-800 rounded-lg p-0.5 text-xs font-semibold">
-              <button
-                type="button"
-                onClick={() => setLang('en')}
-                className={`px-2.5 py-1 rounded-md transition ${
-                  isEn ? 'bg-blue-600 text-white' : 'text-slate-400 hover:text-white'
-                }`}
-              >
-                EN
-              </button>
-              <button
-                type="button"
-                onClick={() => setLang('fr')}
-                className={`px-2.5 py-1 rounded-md transition ${
-                  !isEn ? 'bg-blue-600 text-white' : 'text-slate-400 hover:text-white'
-                }`}
-              >
-                FR
-              </button>
-            </div>
-          </div>
-
-          <div className="space-y-1.5">
-            <div className="inline-flex items-center gap-1.5 text-xs font-semibold text-blue-300 bg-blue-950/80 border border-blue-800/60 px-2.5 py-1 rounded-full">
-              <Lock className="w-3.5 h-3.5" />
-              {isEn ? 'Restricted access' : 'Accès réservé'}
-            </div>
-            <h2 className="text-xl font-bold">
-              {isEn ? 'Sign in to the observatory' : 'Connexion à l’Observatoire'}
-            </h2>
-            <p className="text-xs text-slate-400">
-              {isEn
-                ? 'Enter your username and password to view 2027 polling, scenarios, and analysis.'
-                : 'Saisissez votre identifiant et votre mot de passe pour accéder aux données 2027.'}
-            </p>
-          </div>
-
-          <form onSubmit={handleLogin} className="space-y-4">
-            <div className="space-y-1">
-              <label className="block text-xs font-semibold text-slate-300">
-                {isEn ? 'Username' : 'Identifiant'}
-              </label>
-              <input
-                type="text"
-                autoComplete="username"
-                value={usernameInput}
-                onChange={(e) => setUsernameInput(e.target.value)}
-                className="w-full px-3.5 py-2 rounded-lg bg-slate-950 border border-slate-700 text-sm text-white focus:outline-none focus:border-blue-500"
-                required
-              />
-            </div>
-
-            <div className="space-y-1">
-              <label className="block text-xs font-semibold text-slate-300">
-                {isEn ? 'Password' : 'Mot de passe'}
-              </label>
-              <input
-                type="password"
-                autoComplete="current-password"
-                value={passwordInput}
-                onChange={(e) => setPasswordInput(e.target.value)}
-                className="w-full px-3.5 py-2 rounded-lg bg-slate-950 border border-slate-700 text-sm text-white focus:outline-none focus:border-blue-500"
-                required
-              />
-            </div>
-
-            {authError && (
-              <div className="text-xs text-red-300 bg-red-950/60 border border-red-800/70 rounded-lg px-3 py-2">
-                {isEn
-                  ? 'Incorrect username or password. Please try again.'
-                  : 'Identifiant ou mot de passe incorrect. Veuillez réessayer.'}
-              </div>
-            )}
-
-            <button
-              type="submit"
-              className="w-full py-2.5 px-4 rounded-lg bg-blue-600 hover:bg-blue-500 text-white text-sm font-semibold transition cursor-pointer"
-            >
-              {isEn ? 'Unlock observatory' : 'Accéder à l’observatoire'}
-            </button>
-          </form>
-        </div>
-      </div>
-    );
-  }
-
   if (!data) {
     return (
       <div className="min-h-screen flex items-center justify-center bg-slate-950 text-white">
@@ -324,7 +155,6 @@ export default function App() {
   const overviewData = data.overview || {};
   const keyDynamics = overviewData.keyDynamics || [];
   const overviewKpis = overviewData.kpis || [];
-
 
   const institutionalPillars = [
     {
@@ -417,8 +247,7 @@ export default function App() {
             </div>
             <div>
               <div className="flex items-center gap-2">
-                <h1 className="text-xl sm:text-2xl or text-2xl sm:text-3xl">ÉLYSÉE 2027</h1>
-                
+                <h1 className="text-2xl sm:text-3xl font-extrabold tracking-tight">ÉLYSÉE 2027</h1>
               </div>
               <p className="text-xs text-slate-400">
                 {isEn
@@ -437,9 +266,8 @@ export default function App() {
               <span className="text-slate-600">|</span>
               <span className="font-semibold text-amber-400">
                 {isEn
-  ? `${daysLeft} days to first round`
-  : `${daysLeft} jours avant le premier tour`}
-
+                  ? `${daysLeft} days to first round`
+                  : `${daysLeft} jours avant le premier tour`}
               </span>
             </div>
 
@@ -462,15 +290,6 @@ export default function App() {
                 FR
               </button>
             </div>
-
-            <button
-              onClick={handleLogout}
-              title={isEn ? 'Log out' : 'Déconnexion'}
-              className="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg bg-slate-900 hover:bg-slate-800 text-slate-300 hover:text-white border border-slate-700 text-xs font-medium transition cursor-pointer"
-            >
-              <LogOut className="w-3.5 h-3.5" />
-              <span>{isEn ? 'Log out' : 'Déconnexion'}</span>
-            </button>
           </div>
         </div>
 
@@ -499,7 +318,7 @@ export default function App() {
 
       {/* Main Content */}
       <main className="flex-1 max-w-7xl w-full mx-auto px-4 py-6 space-y-6">
-              
+
         {/* TAB 0: OPENING OVERVIEW PAGE */}
         {activeTab === 'overview' && (
           <div className="space-y-6">
@@ -599,7 +418,6 @@ export default function App() {
                 })}
               </div>
             </section>
-
 
             {/* Quick Navigation Cards to Other Pages */}
             <section className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
@@ -727,7 +545,7 @@ export default function App() {
               </div>
             </section>
 
-                        {/* Second Round Simulator */}
+            {/* Second Round Simulator */}
             <section className="bg-white rounded-xl border border-slate-200 p-5 shadow-sm">
               <h2 className="text-lg font-bold mb-1">
                 {isEn
@@ -1060,8 +878,7 @@ export default function App() {
                         : 'bg-slate-50 text-slate-600 border-slate-200 hover:bg-slate-100'
                     }`}
                   >
-                    <span>{c.name.split(' ').slice(1).join(' ')}
-</span>
+                    <span>{c.name.split(' ').slice(1).join(' ')}</span>
                     {c.withdrawn && (
                       <span className="text-[10px] opacity-75">
                         {isEn ? '(Out)' : '(Retrait)'}
@@ -1761,8 +1578,7 @@ export default function App() {
 
                   <div className="space-y-1.5">
                     <h4 className="font-bold text-slate-900">
-                      {isEn ? '3. Pre-election blackout period (Période de réserve)'
-                      : '3. Période de réserve électorale (Code électoral)'}
+                      {isEn ? '3. Pre-election blackout period (Période de réserve)' : '3. Période de réserve électorale (Code électoral)'}
                     </h4>
                     <p>
                       {isEn
