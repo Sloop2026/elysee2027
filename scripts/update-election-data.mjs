@@ -44,7 +44,10 @@ Before writing any JSON, you MUST run multiple targeted Google Searches covering
 
 JSON UPDATE REQUIREMENTS:
 - **news**: Include ALL significant verified developments from the last 7 days up to ${displayDateEn} (do not omit major polls, parliamentary op-eds, debates, or major rallies). Prepend new items with unique IDs and keep the 10 most recent items. Fix any name typos (e.g., "Marine Tondelier").
-- **pollTable & institutes**: Add every newly published poll (e.g., Toluna Harris Interactive, Ifop-Fiducial, online runoff polls) with accurate institute, fieldwork dates, sample size, and candidate scores.
+- **pollTable & institutes (STRICT 4-COLUMN SYNCHRONIZATION)**:
+  - The polling matrix tracks the latest wave from each of the four fixed institute IDs in "institutes": "ifop" (Ifop-Fiducial), "opinionway" (OpinionWay), "cluster17" (Cluster17), and "harris" (Toluna Harris Interactive).
+  - Whenever any of those four institutes publishes a newer first-round presidential survey than the dates currently listed in "institutes", you MUST overwrite that institute's existing entry in "institutes" with the new fieldwork dates in both English ("datesEn", e.g., "2–3 Dec 2026") and French ("datesFr", e.g., "2–3 déc. 2026") and the new sample size ("sample", e.g., "2,103").
+  - Simultaneously overwrite every candidate's corresponding column ("ifop", "opinionway", "cluster17", or "harris") in "pollTable" using the baseline/reference first-round scenario from that new wave (keep exact percentages or ranges as published, or "—" if not tested). Do NOT add extra columns to "pollTable" and do NOT leave stale fieldwork dates in "institutes".
 - **runoffs & scenarios**: Update second-round matchup percentages and first-round scenario figures if new polls shift the numbers (such as Lisnard tied with or closing on Mélenchon/Le Pen).
 - **overview**: Update headlineEn/Fr, leadEn/Fr, kpis, and the 3 keyDynamics cards whenever polling averages, runoff matchups, or coalition dynamics change.
 - **factChecks**: Prepend any newly verified political fact-checks (verdict: "TRUE", "CONTEXT", or "FALSE").
@@ -55,12 +58,10 @@ JSON UPDATE REQUIREMENTS:
 
 STRICT RULES:
 - RUNOFF HEADERS: For every entry in "runoffs", keep "poll1Label" (e.g., "IFOP-FIDUCIAL (27–30 NOV 2026)") and "poll2Label" (e.g., "TOLUNA HARRIS INTERACTIVE (2–3 DEC 2026)") strictly matched to the institute and fieldwork dates of the two polls shown in that matchup.
-
 - NO MARKDOWN BOLDING IN DATA VALUES: Never wrap institute names, candidate names, or labels in markdown asterisks (e.g., write "Ifop-Fiducial", never "**Ifop-Fiducial**").
 - FULL OBJECT REPLACEMENT FOR SCENARIOS & RUNOFFS: Whenever a new poll updates the headline Round 1 scenarios or Round 2 runoff matchups, overwrite EVERY field in the affected "scenarios" and "runoffs" entries (including "institute", "source", "date", "displayDateEn", "displayDateFr", and "sampleSize") so no stale pollster name (such as OpinionWay) remains attached to new percentages.
-
-- CROSS-SECTION CONSISTENCY (CRITICAL): Whenever you update polling numbers in "overview", "scenarios", "runoffs", or "pollTable", you MUST synchronize the institute name, fieldwork dates, publication date, and sample size across ALL of those sections so they never cite an older poll (e.g. do not leave OpinionWay Nov 25-26 labels on Toluna Harris Interactive Dec 2-3 / Dec 6 figures). Never leave any poll citation undated—always include both fieldwork dates and publication date (e.g. "Toluna Harris Interactive, fieldwork Dec 2–3, published Dec 6, 2026").
-- Preserve the EXACT JSON schema and every top-level key of the input JSON (meta, institutes, overview, scenarios, runoffs, pollTable, candidates, news, factChecks).
+- CROSS-SECTION CONSISTENCY (CRITICAL): Whenever you update polling numbers in "overview", "scenarios", "runoffs", or "pollTable", you MUST synchronize the institute name, fieldwork dates, publication date, and sample size across ALL of those sections (including "institutes") so they never cite an older poll (e.g. do not leave Nov 18–19 or Nov 25–26 dates attached to Dec 2–3 / Dec 6 figures). Never leave any poll citation undated—always include both fieldwork dates and publication date (e.g. "Toluna Harris Interactive, fieldwork Dec 2–3, published Dec 6, 2026").
+- Preserve the EXACT JSON schema and every top-level key of the input JSON (meta, institutes, overview, scenarios, runoffs, pollTable, candidates, news, factChecks). Do not rename camelCase keys (`datesEn`, `datesFr`) to snake_case.
 - Do NOT invent or fabricate polling numbers, sample sizes, or dates. Only include polls and events verified via Google Search.
 - Output ONLY raw valid JSON (no markdown fences, no commentary outside the JSON) with two keys:
   {
@@ -73,7 +74,6 @@ CURRENT JSON:
 ${JSON.stringify(currentData, null, 2)}
 `;
 
-
   const host = 'generativelanguage.googleapis.com';
   const model = 'gemini-3.5-flash-lite';
   const apiUrl = `https://${host}/v1beta/models/${model}:generateContent?key=${API_KEY}`;
@@ -85,12 +85,11 @@ ${JSON.stringify(currentData, null, 2)}
       contents: [{ role: 'user', parts: [{ text: prompt }] }],
       tools: [{ google_search: {} }],
       generationConfig: {
-  temperature: 0.1,
-  thinkingConfig: {
-    thinkingLevel: 'HIGH',
-  },
-},
-
+        temperature: 0.1,
+        thinkingConfig: {
+          thinkingLevel: 'HIGH',
+        },
+      },
     }),
   });
 
