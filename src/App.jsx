@@ -240,11 +240,10 @@ export default function App() {
             onClick={() => setActiveTab('overview')}
             className="flex items-center gap-3 cursor-pointer"
           >
-            <div className="flex h-10 w-14 rounded overflow-hidden shadow-xs border border-slate-200/60">
-  <span className="w-1/3 bg-blue-600" />
-  <span className="w-1/3 bg-white" />
-  <span className="w-1/3 bg-red-600" />
-</div>
+            <span className="text-4xl sm:text-5xl leading-none select-none" role="img" aria-label="France">
+  🇫🇷
+</span>
+
 
             <div>
               <div className="flex items-center gap-2">
