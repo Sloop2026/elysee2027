@@ -648,7 +648,7 @@ export default function App() {
             <section className="bg-white rounded-xl border border-slate-200 p-5 shadow-sm overflow-x-auto space-y-4">
               <h2 className="text-lg font-bold">
                 {isEn
-                  ? 'Latest multi-candidate polling matrix (baseline)'
+                  ? 'Latest polling for individual first-round declared candidates'
                   : 'Tableau Comparatif des Derniers Sondages (Scénario de Référence)'}
               </h2>
               <table className="w-full text-left border-collapse text-xs sm:text-sm">
