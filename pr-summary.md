@@ -1,5 +1,4 @@
-- Updated observatory metadata to December 8, 2026 (`meta.lastUpdated = "2026-12-08"`, `displayDateEn = "December 8, 2026"`, `displayDateFr = "8 décembre 2026"`).
-- Integrated the latest December 7–8, 2026 polling results, including Toluna Harris Interactive Vague 11 (fieldwork Dec 2–3, published Dec 7, 2026, sample 2,103) showing David Lisnard at 16%–18% tied with Jean-Luc Mélenchon (17%–18%) and reaching a 50-50 runoff tie against Marine Le Pen (31%–33%), along with Odoxa / Public Sénat findings published December 8.
-- Updated news items and chronology to capture the December 7 Presidential Press Association 'Grand Oral' hearings, the December 6 parliamentary debate proposal signed by 187 lawmakers, and Raphaël Glucksmann's major Paris campaign meeting at La Villette.
-- Synchronized cross-section polling tables, scenarios, and runoff matchups to maintain absolute consistency across institutes, sample sizes, and fieldwork dates.
-- Refreshed fact-checks and context notes regarding the procedural hurdles of the center-right debate and the upcoming Les Écologistes membership vote.
+- **Odoxa Poll (Dec 8, 2026)**: Added new Odoxa survey results showing David Lisnard defeating Marine Le Pen 53% to 47% in a second-round runoff, while first-round voting keeps Le Pen at 30.5%, Mélenchon at 19.5%, and Lisnard at 17.5%.
+- **Center-Right Reactions (Dec 8, 2026)**: Updated political commentary following Bruno Retailleau's renewed calls for an accelerated center-right primary and candidate unification.
+- **News & Overview Updates**: Integrated latest developments from the Presidential Press Association 'Grand Oral' hearings and updated headline KPIs to reflect Lisnard's runoff breakthrough.
+- **Fact-Checks**: Added a new verification analyzing the distinction between Lisnard's runoff strength and his ongoing first-round qualification battle.

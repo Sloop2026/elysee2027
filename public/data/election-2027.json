@@ -16,35 +16,35 @@
     ]
   },
   "overview": {
-    "headlineEn": "David Lisnard holds 16%–18% tie with Jean-Luc Mélenchon for second place as campaigns digest post-‘Grand Oral’ realignments",
-    "headlineFr": "David Lisnard maintient son égalité à 16 %–18 % avec Jean-Luc Mélenchon tandis que les états-majors digèrent les bilans du 'Grand oral'",
-    "leadParagraph1En": "Following the Presidential Press Association 'Grand Oral' hearings, Marine Le Pen maintains her first-round lead in the December 7, 2026 Toluna Harris Interactive Vague 11 poll at 31%–33%, while the race for second place and runoff competitiveness remains deadlocked.",
-    "leadParagraph1Fr": "Au lendemain des auditions du 'Grand oral' de l'Association de la presse présidentielle, Marine Le Pen conserve la tête du premier tour dans l'enquête Toluna Harris Interactive Vague 11 à 31 %–33 %, tandis que la course à la deuxième place reste figée dans un duel serré.",
-    "leadParagraph2En": "Cannes mayor David Lisnard sustains his surge at 16%–18% in Toluna Harris Interactive testing (fieldwork Dec 2–3, published Dec 7, 2026, sample 2,103), tying Jean-Luc Mélenchon (17%–18%) and holding a 50%-50% statistical tie against Le Pen, as center-right contenders prepare for the January 12 parliamentary debate.",
-    "leadParagraph2Fr": "Le maire de Cannes David Lisnard consolide sa progression à 16 %–18 % dans les tests Toluna Harris Interactive (terrain les 2–3 déc., publié le 7 déc. 2026, échantillon 2 103), à égalité avec Jean-Luc Mélenchon (17 %–18 %) et maintenant un duel à 50-50 face à Le Pen, alors que les prétendants de droite préparent le débat parlementaire du 12 janvier.",
+    "headlineEn": "David Lisnard leads Marine Le Pen 53% to 47% in Odoxa runoff poll as center-right weighs unity ahead of January debate",
+    "headlineFr": "David Lisnard l'emporte 53 % à 47 % face à Marine Le Pen au second tour selon Odoxa, sur fond de quête d'union à droite",
+    "leadParagraph1En": "Following the Presidential Press Association 'Grand Oral' hearings, Odoxa's December 8, 2026 survey shows David Lisnard defeating Marine Le Pen 53% to 47% in a second-round runoff, while Marine Le Pen maintains her first-round lead at 30%–33%.",
+    "leadParagraph1Fr": "Au lendemain des auditions du 'Grand oral' de la presse présidentielle, l'enquête Odoxa publiée le 8 décembre 2026 crédite David Lisnard d'une victoire au second tour face à Marine Le Pen à 53 % contre 47 %, tandis que Marine Le Pen conserve la tête au premier tour (30 %–33 %).",
+    "leadParagraph2En": "Cannes mayor David Lisnard consolidates his momentum at 16%–18% in first-round testing, remaining in a tight battle with Jean-Luc Mélenchon (17%–19%) for second place, as center-right figures like Bruno Retailleau call for an accelerated unification process.",
+    "leadParagraph2Fr": "Le maire de Cannes David Lisnard consolide sa dynamique à 16 %–18 % au premier tour, engagé dans un duel serré avec Jean-Luc Mélenchon (17 %–19 %) pour la deuxième place, alors que des figures de droite comme Bruno Retailleau appellent à une accélération de l'union.",
     "kpis": [
       {
         "labelEn": "1st-round frontrunner (Marine Le Pen)",
         "labelFr": "Favorite du 1er tour (Marine Le Pen)",
-        "value": "31% – 33%",
-        "subEn": "Toluna Harris Interactive Vague 11 (Dec 7, 2026)",
-        "subFr": "Toluna Harris Interactive Vague 11 (7 déc. 2026)",
+        "value": "30% – 33%",
+        "subEn": "Odoxa & Harris Interactive polling (Dec 7–8, 2026)",
+        "subFr": "Sondages Odoxa et Harris Interactive (7–8 déc. 2026)",
         "accent": "white"
       },
       {
-        "labelEn": "Closest runoff matchup (vs. David Lisnard)",
-        "labelFr": "Duel le plus serré (face à David Lisnard)",
-        "value": "50% – 50%",
-        "subEn": "Toluna Harris Interactive, fieldwork Dec 2–3, published Dec 7, 2026, sample 2,103",
-        "subFr": "Toluna Harris Interactive, terrain 2–3 déc., publié le 7 déc. 2026, échantillon 2 103",
+        "labelEn": "Runoff matchup (Odoxa Dec 8)",
+        "labelFr": "Duel de second tour (Odoxa 8 déc.)",
+        "value": "Lisnard 53% – Le Pen 47%",
+        "subEn": "Odoxa survey published Dec 8, 2026",
+        "subFr": "Enquête Odoxa publiée le 8 décembre 2026",
         "accent": "sky"
       },
       {
         "labelEn": "2nd-place contest (Lisnard vs. Mélenchon)",
         "labelFr": "Bataille pour la 2e place (Lisnard vs. Mélenchon)",
-        "value": "16%–18% vs 17%–18%",
-        "subEn": "Neck-and-neck in Toluna Harris Vague 11",
-        "subFr": "Au coude-à-coude dans l'enquête Harris Vague 11",
+        "value": "16%–18% vs 17%–19%",
+        "subEn": "Neck-and-neck qualification race",
+        "subFr": "Course serrée pour la qualification",
         "accent": "amber"
       }
     ],
@@ -60,8 +60,8 @@
         "icon": "users",
         "titleEn": "The left-right paradox",
         "titleFr": "Le paradoxe gauche-droite",
-        "bodyEn": "While Jean-Luc Mélenchon and David Lisnard now run neck-and-neck for second place around 17%, Mélenchon suffers from the highest rejection rate in a head-to-head runoff. Conversely, David Lisnard is better positioned to retain traditional conservative voters while attracting moderate voters reluctant to back Le Pen, holding to a 50-50 tie in recent Harris testing.",
-        "bodyFr": "Alors que Jean-Luc Mélenchon et David Lisnard sont désormais au coude-à-coude pour la deuxième place autour de 17 %, Mélenchon subit le taux de rejet le plus élevé en duel de second tour. À l’inverse, David Lisnard est mieux placé pour retenir l’électorat conservateur tout en attirant des modérés réticents face à Le Pen, maintenant l'égalité 50-50 dans les tests Harris."
+        "bodyEn": "While Jean-Luc Mélenchon and David Lisnard now run neck-and-neck for second place around 17%–18%, Mélenchon suffers from the highest rejection rate in a head-to-head runoff. Conversely, David Lisnard is better positioned to retain traditional conservative voters while attracting moderate voters, emerging as the first challenger in months to lead Le Pen in Odoxa runoff testing.",
+        "bodyFr": "Alors que Jean-Luc Mélenchon et David Lisnard sont désormais au coude-à-coude pour la deuxième place autour de 17 %–18 %, Mélenchon subit le taux de rejet le plus élevé en duel de second tour. À l’inverse, David Lisnard est mieux placé pour retenir l’électorat conservateur tout en attirant des modérés, devenant le premier opposant en plusieurs mois à devancer Le Pen dans un test de second tour Odoxa."
       },
       {
         "icon": "vote",
@@ -419,12 +419,12 @@
       "id": "lisnard",
       "opponent": "David Lisnard",
       "party": "Nouvelle Énergie (Right)",
-      "lePenIfop": 53,
-      "oppIfop": 47,
+      "lePenIfop": 47,
+      "oppIfop": 53,
       "lePenOw": 50,
       "oppOw": 50,
-      "noteEn": "Closest challenger tested; reaches a tie in Toluna Harris Interactive testing (fieldwork Dec 2–3, published Dec 7, 2026, sample 2,103) at 50-50 while retaining conservative base and drawing center voters.",
-      "noteFr": "Adversaire le plus compétitif testé ; atteint l'égalité dans les tests Toluna Harris Interactive (terrain 2–3 déc., publié le 7 déc. 2026, échantillon 2 103) à 50-50 tout en retenant l'électorat conservateur."
+      "noteEn": "Takes a 53% to 47% lead over Marine Le Pen in Odoxa runoff testing (published Dec 8, 2026), and reaches a 50-50 tie in Toluna Harris testing while retaining conservative and moderate backing.",
+      "noteFr": "L'emporte 53 % contre 47 % face à Marine Le Pen dans le test de second tour Odoxa (publié le 8 déc. 2026) et atteint l'égalité 50-50 dans les tests Harris tout en mobilisant l'électorat modéré."
     },
     {
       "id": "philippe",
@@ -546,8 +546,8 @@
       "y": 38,
       "color": "#0284c7",
       "pollAvg": "17.0% (22% unified)",
-      "statusEn": "Surging Challenger — Reaches 16%–18% and ties Le Pen in runoff",
-      "statusFr": "Dynamique en forte hausse — Atteint 16 %–18 % et égale Le Pen au second tour",
+      "statusEn": "Surging Challenger — Beats Le Pen in Odoxa runoff poll",
+      "statusFr": "Dynamique en forte hausse — Bat Le Pen au second tour dans le sondage Odoxa",
       "bioEn": "Mayor of Cannes and head of Nouvelle Énergie combining aggressive economic liberalism (€200B spending cuts) with firm stances on security and border control.",
       "bioFr": "Maire de Cannes et président de Nouvelle Énergie alliant libéralisme économique assumé (200 Md€ d'économies) et fermeté régalienne.",
       "pillarsEn": [
@@ -650,8 +650,8 @@
       "y": 55,
       "color": "#1d4ed8",
       "pollAvg": "4.5%",
-      "statusEn": "LR Standard-Bearer — Accepted Jan 12 parliamentary debate",
-      "statusFr": "Représentant Les Républicains — A accepté le débat parlementaire du 12 janv.",
+      "statusEn": "LR Standard-Bearer — Called for center-right unity (Dec 8)",
+      "statusFr": "Représentant Les Républicains — Appelle à l'union de la droite (8 déc.)",
       "bioEn": "Conservative figure emphasizing law-and-order enforcement, border sovereignty, and traditional family values.",
       "bioFr": "Figure conservatrice mettant en avant l'autorité de l'État, la fermeté migratoire et la défense de la ruralité.",
       "pillarsEn": [
@@ -746,6 +746,26 @@
   ],
   "news": [
     {
+      "id": "n_dec8_odoxa",
+      "dateEn": "Dec 8, 2026",
+      "dateFr": "8 déc. 2026",
+      "source": "Odoxa / Public Sénat / Le Nouvel Obs",
+      "titleEn": "Odoxa poll shows David Lisnard defeating Marine Le Pen 53% to 47% in second-round runoff",
+      "titleFr": "Un sondage Odoxa donne David Lisnard vainqueur face à Marine Le Pen au second tour à 53 % contre 47 %",
+      "summaryEn": "Published on December 8, 2026, an Odoxa survey for Public Sénat and the regional press marks a major milestone by giving David Lisnard a 53% to 47% victory over Marine Le Pen in a second-round runoff, though his first-round qualification remains tightly contested.",
+      "summaryFr": "Publié le 8 décembre 2026, un sondage Odoxa pour Public Sénat et la presse régionale crée l'événement en donnant David Lisnard vainqueur au second tour face à Marine Le Pen (53 % contre 47 %), bien que sa qualification au premier tour reste disputée."
+    },
+    {
+      "id": "n_dec8_retailleau",
+      "dateEn": "Dec 8, 2026",
+      "dateFr": "8 déc. 2026",
+      "source": "TF1 / Le Figaro",
+      "titleEn": "Bruno Retailleau calls for accelerated center-right primary and candidate unification",
+      "titleFr": "Bruno Retailleau appelle à une accélération de l'union de la droite et du centre",
+      "summaryEn": "Following the release of fresh polling highlighting David Lisnard's momentum, LR candidate Bruno Retailleau urged center-right contenders on December 8 to fast-track unification talks ahead of the spring campaign.",
+      "summaryFr": "À la lumière des derniers sondages mettant en valeur la dynamique de David Lisnard, le candidat LR Bruno Retailleau a exhorté le 8 décembre les prétendants de droite à accélérer les discussions en vue d'une candidature unique."
+    },
+    {
       "id": "n_dec8_update",
       "dateEn": "Dec 8, 2026",
       "dateFr": "8 déc. 2026",
@@ -824,29 +844,19 @@
       "titleFr": "Un sondage Elabe met en lumière l'inquiétude croissante des électeurs face à la brutalité de la campagne",
       "summaryEn": "An Elabe survey published on December 3 reveals that 70% of French voters view the 2027 presidential campaign climate as more brutal than previous cycles, though 64% still consider voting the most effective tool for change.",
       "summaryFr": "Une étude Elabe publiée le 3 décembre révèle que 70 % des électeurs jugent le climat de la campagne plus brutal que lors des scrutins précédents, bien que 64 % estiment toujours que le vote reste l'outil le plus efficace."
-    },
-    {
-      "id": "n1",
-      "dateEn": "Dec 3, 2026",
-      "dateFr": "3 déc. 2026",
-      "source": "AFP / Le Monde",
-      "titleEn": "Karim Bouamrane withdraws from presidential race and endorses Raphaël Glucksmann",
-      "titleFr": "Karim Bouamrane retire sa candidature et rallie Raphaël Glucksmann",
-      "summaryEn": "Saint-Ouen mayor Karim Bouamrane stepped aside on December 3 to back Place Publique MEP Raphaël Glucksmann, consolidating the non-LFI social-democratic camp.",
-      "summaryFr": "Le maire de Saint-Ouen Karim Bouamrane a annoncé le 3 décembre le retrait de sa candidature au profit de Raphaël Glucksmann afin d'éviter l'émiettement de la gauche réformiste."
-    },
-    {
-      "id": "n2",
-      "dateEn": "Dec 1, 2026",
-      "dateFr": "1er déc. 2026",
-      "source": "Ifop-Fiducial / LCI / Le Figaro",
-      "titleEn": "David Lisnard surges to 15% in baseline and 22% as sole center-right candidate",
-      "titleFr": "Percée de David Lisnard à 15 % (et 22 % en candidat unique de la droite et du centre)",
-      "summaryEn": "An Ifop-Fiducial poll released December 1 shows Cannes Mayor David Lisnard overtaking Édouard Philippe and reaching the runoff if the center-right unites behind him.",
-      "summaryFr": "Le sondage Ifop-Fiducial publié le 1er décembre place le maire de Cannes devant Édouard Philippe et le qualifie au second tour en cas de candidature unique."
     }
   ],
   "factChecks": [
+    {
+      "id": "fc_dec8_odoxa",
+      "dateEn": "Dec 8, 2026",
+      "dateFr": "8 déc. 2026",
+      "verdict": "CONTEXT",
+      "claimEn": "\"David Lisnard leading Marine Le Pen in the Odoxa second-round poll guarantees his qualification for the runoff.\"",
+      "claimFr": "« L'avance de David Lisnard face à Marine Le Pen au second tour dans le sondage Odoxa garantit sa qualification au second tour. »",
+      "analysisEn": "Needs context: While winning a hypothetical runoff against Le Pen is a major breakthrough, Lisnard remains in a statistical dead-heat with Jean-Luc Mélenchon for second place in first-round voting, making his qualification highly uncertain without center-right consolidation.",
+      "analysisFr": "À nuancer : si battre Marine Le Pen en duel constitue une avancée majeure, David Lisnard reste au coude-à-coude avec Jean-Luc Mélenchon au premier tour, rendant sa qualification incertaine sans union préalable de la droite et du centre."
+    },
     {
       "id": "fc_debate_dec7",
       "dateEn": "Dec 7, 2026",
@@ -886,16 +896,6 @@
       "claimFr": "« Aucun candidat n'atteint 50 % des inscrits dans les intentions de vote de second tour. »",
       "analysisEn": "True: Even though Marine Le Pen leads every tested runoff in expressed votes (53% to 69%), high abstention and blank-ballot intentions mean neither finalist commands an outright majority of all registered electors.",
       "analysisFr": "Vrai : bien que Marine Le Pen l'emporte en suffrages exprimés (53 % à 69 %), le niveau élevé d'abstention et de votes blancs laisse chaque finaliste sous les 50 % des inscrits."
-    },
-    {
-      "id": "fc3",
-      "dateEn": "Nov 25, 2026",
-      "dateFr": "25 nov. 2026",
-      "verdict": "FALSE",
-      "claimEn": "\"The 500 mayor endorsements (parrainages) deadline has already passed.\"",
-      "claimFr": "« La date limite des 500 parrainages d'élus est déjà dépassée. »",
-      "analysisEn": "False: Under French electoral law, the Constitutional Council opens the official parrainages collection window only after the presidential election decree is published in early 2027, closing in March 2027.",
-      "analysisFr": "Faux : conformément au Code électoral, le Conseil constitutionnel n'ouvre la période officielle de recueil des 500 parrainages qu'après publication du décret de convocation début 2027, jusqu'en mars 2027."
     }
   ]
 }
