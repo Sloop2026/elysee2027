@@ -46,5 +46,6 @@ jobs:
           branch: automated/daily-data-update
           delete-branch: true
           title: "Daily Observatory Update — Review & Merge"
+          reviewers: Sloop2026
           body-path: pr-summary.md
           labels: automated-data
