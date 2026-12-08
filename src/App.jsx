@@ -481,7 +481,10 @@ export default function App() {
               </span>
               <span className="text-slate-600">|</span>
               <span className="font-semibold text-amber-400">
-                {isEn ? `T-${daysLeft}d` : `J-${daysLeft}`}
+                {isEn
+  ? `${daysLeft} days to first round`
+  : `${daysLeft} jours avant le premier tour`}
+
               </span>
             </div>
 
