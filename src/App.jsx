@@ -565,16 +565,20 @@ export default function App() {
               <div className="flex flex-wrap gap-2 mb-5">
                 {data.runoffs.map((r) => (
                   <button
-                    key={r.id}
-                    onClick={() => setSelectedRunoff(r.id)}
-                    className={`px-3 py-1.5 rounded-lg text-xs font-semibold border transition ${
-                      selectedRunoff === r.id
-                        ? 'bg-slate-900 text-white border-slate-900'
-                        : 'bg-white text-slate-700 border-slate-200 hover:bg-slate-50'
-                    }`}
-                  >
-                    vs. {r.opponent}
-                  </button>
+  key={r.id}
+  onClick={() => {
+    setSelectedRunoff(r.id);
+    window.umami?.track('runoff-select', { opponent: r.opponent, lang });
+  }}
+  className={`px-3 py-1.5 rounded-lg text-xs font-semibold border transition ${
+    selectedRunoff === r.id
+      ? 'bg-slate-900 text-white border-slate-900'
+      : 'bg-white text-slate-700 border-slate-200 hover:bg-slate-50'
+  }`}
+>
+  vs. {r.opponent}
+</button>
+
                 ))}
               </div>
 
