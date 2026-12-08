@@ -1,8 +1,8 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-07",
-    "displayDateEn": "December 7, 2026",
-    "displayDateFr": "7 décembre 2026",
+    "lastUpdated": "2026-12-08",
+    "displayDateEn": "December 8, 2026",
+    "displayDateFr": "8 décembre 2026",
     "electionRound1": "2027-04-18",
     "electionRound2": "2027-05-02",
     "sources": [
@@ -15,12 +15,12 @@
     ]
   },
   "overview": {
-    "headlineEn": "David Lisnard surges to 16%–18% to tie Jean-Luc Mélenchon for second place as center-right candidates accept January debate",
-    "headlineFr": "David Lisnard grimpe à 16 %–18 % et talonne Jean-Luc Mélenchon tandis que la droite accepte le débat de janvier",
-    "leadParagraph1En": "Marine Le Pen maintains her first-round lead in the December 7, 2026 Toluna Harris Interactive Vague 11 poll at 31%–33%, while the race for second place and runoff competitiveness undergoes major realignments.",
-    "leadParagraph1Fr": "Marine Le Pen conserve la tête du premier tour dans l'enquête Toluna Harris Interactive Vague 11 du 7 décembre 2026 à 31 %–33 %, tandis que la course à la deuxième place connaît de profondes mutations.",
-    "leadParagraph2En": "Cannes mayor David Lisnard has climbed to 16%–18% in Toluna Harris Interactive Vague 11 testing (fieldwork Dec 2–3, published Dec 7, 2026, sample 2,103), tying Jean-Luc Mélenchon (17%–18%) and maintaining a 50%-50% statistical tie in head-to-head runoff matchups against Le Pen, as center-right contenders agree to a January 12 parliamentary debate.",
-    "leadParagraph2Fr": "Le maire de Cannes David Lisnard a progressé à 16 %–18 % dans le sondage Toluna Harris Interactive Vague 11 (terrain du 2–3 déc., publié le 7 déc. 2026, échantillon de 2 103 personnes), à égalité avec Jean-Luc Mélenchon (17 %–18 %) et maintenant un duel à 50-50 face à Le Pen, alors que les prétendants de droite acceptent un débat parlementaire le 12 janvier.",
+    "headlineEn": "David Lisnard holds 16%–18% tie with Jean-Luc Mélenchon for second place as campaigns digest post-‘Grand Oral’ realignments",
+    "headlineFr": "David Lisnard maintient son égalité à 16 %–18 % avec Jean-Luc Mélenchon tandis que les états-majors digèrent les bilans du 'Grand oral'",
+    "leadParagraph1En": "Following the Presidential Press Association 'Grand Oral' hearings, Marine Le Pen maintains her first-round lead in the December 7, 2026 Toluna Harris Interactive Vague 11 poll at 31%–33%, while the race for second place and runoff competitiveness remains deadlocked.",
+    "leadParagraph1Fr": "Au lendemain des auditions du 'Grand oral' de l'Association de la presse présidentielle, Marine Le Pen conserve la tête du premier tour dans l'enquête Toluna Harris Interactive Vague 11 à 31 %–33 %, tandis que la course à la deuxième place reste figée dans un duel serré.",
+    "leadParagraph2En": "Cannes mayor David Lisnard sustains his surge at 16%–18% in Toluna Harris Interactive testing (fieldwork Dec 2–3, published Dec 7, 2026, sample 2,103), tying Jean-Luc Mélenchon (17%–18%) and holding a 50%-50% statistical tie against Le Pen, as center-right contenders prepare for the January 12 parliamentary debate.",
+    "leadParagraph2Fr": "Le maire de Cannes David Lisnard consolide sa progression à 16 %–18 % dans les tests Toluna Harris Interactive (terrain les 2–3 déc., publié le 7 déc. 2026, échantillon 2 103), à égalité avec Jean-Luc Mélenchon (17 %–18 %) et maintenant un duel à 50-50 face à Le Pen, alors que les prétendants de droite préparent le débat parlementaire du 12 janvier.",
     "kpis": [
       {
         "labelEn": "1st-round frontrunner (Marine Le Pen)",
@@ -745,6 +745,16 @@
   ],
   "news": [
     {
+      "id": "n_dec8_update",
+      "dateEn": "Dec 8, 2026",
+      "dateFr": "8 déc. 2026",
+      "source": "AFP / Le Figaro",
+      "titleEn": "Parties gear up for legislative and internal votes following intensive weekend of candidate 'Grand Orals'",
+      "titleFr": "Les partis se mobilisent pour les scrutins internes après un week-end marqué par les 'Grands oraux'",
+      "summaryEn": "Following Sunday's Presidential Press Association hearings and weekend rallies, political headquarters on December 8 focused on final preparations for Les Écologistes' December 10–13 membership vote and center-right debate structuring.",
+      "summaryFr": "Au lendemain des auditions de l'Association de la presse présidentielle et des meetings du week-end, les états-majors politiques se concentrent ce 8 décembre sur la préparation du vote des Écologistes du 10 au 13 décembre et la structuration du débat de la droite."
+    },
+    {
       "id": "n_grand_oral_dec7",
       "dateEn": "Dec 7, 2026",
       "dateFr": "7 déc. 2026",
@@ -833,16 +843,6 @@
       "titleFr": "Percée de David Lisnard à 15 % (et 22 % en candidat unique de la droite et du centre)",
       "summaryEn": "An Ifop-Fiducial poll released December 1 shows Cannes Mayor David Lisnard overtaking Édouard Philippe and reaching the runoff if the center-right unites behind him.",
       "summaryFr": "Le sondage Ifop-Fiducial publié le 1er décembre place le maire de Cannes devant Édouard Philippe et le qualifie au second tour en cas de candidature unique."
-    },
-    {
-      "id": "n0",
-      "dateEn": "Nov 30 – Dec 1, 2026",
-      "dateFr": "30 nov. – 1er déc. 2026",
-      "source": "France 2 / LCP / AFP",
-      "titleEn": "Marine Tondelier withdraws presidential bid and signs coalition pact to back Jean-Luc Mélenchon",
-      "titleFr": "Marine Tondelier retire sa candidature et conclut un accord avec LFI pour soutenir Jean-Luc Mélenchon",
-      "summaryEn": "Speaking on France 2 on November 30, Les Écologistes leader Marine Tondelier dropped out of the presidential race to campaign for Jean-Luc Mélenchon under a joint programmatic and legislative agreement reserving 95 constituencies for the Greens. Green party members will vote to ratify the deal on December 10–13.",
-      "summaryFr": "Sur France 2 le 30 novembre, la secrétaire nationale des Écologistes Marine Tondelier a annoncé le retrait de sa candidature au profit de Jean-Luc Mélenchon, assorti d'un accord de coalition législative réservant 95 circonscriptions aux Écologistes. Les militants voteront du 10 au 13 décembre pour ratifier cet accord."
     }
   ],
   "factChecks": [

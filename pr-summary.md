@@ -1,4 +1,5 @@
-- **New Editorial Coverage**: Added the December 7, 2026 'Grand Oral' candidate hearings on media freedom and independence organized by the Association de la presse présidentielle (APP) and broadcast on LCP and Public Sénat.
-- **Polling Synchronization**: Ensured complete cross-section consistency for the Toluna Harris Interactive Vague 11 survey (fieldwork December 2–3, published December 7, 2026, sample 2,103) across overview KPIs, scenarios, runoff matchups, and the polling table.
-- **News Stream Update**: Refreshed the news feed to feature the 10 most recent verified developments up to December 7, 2026.
-- **Metadata Alignment**: Set system date indicators to December 7, 2026 (7 décembre 2026).
+- **Meta Update**: Updated observation date to December 8, 2026 (`meta.lastUpdated`: "2026-12-08", `displayDateEn`: "December 8, 2026", `displayDateFr`: "8 décembre 2026").
+- **News Integration**: Added December 8, 2026 update covering post-Grand Oral strategic realignments and preparations for Les Écologistes' December 10–13 membership vote; maintained the 10 most recent verified news items.
+- **Overview & KPIs**: Refreshed headline and lead paragraphs to reflect post-hearing political dynamics while preserving verified Toluna Harris Vague 11 figures (Le Pen at 31%–33%, Mélenchon at 17%–18%, Lisnard at 16%–18%).
+- **Scenarios & Runoffs**: Maintained full cross-section consistency across baseline scenarios, poll tables, and runoff matchups (with Lisnard holding a 50-50 runoff tie against Le Pen).
+- **Fact-Checks & Tables**: Verified institute metadata and contextual assessments for ongoing political alliances and parliamentary debate preparations.
