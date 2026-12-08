@@ -1,5 +1,5 @@
-- **Meta Update**: Updated observation date to December 8, 2026 (`meta.lastUpdated`: "2026-12-08", `displayDateEn`: "December 8, 2026", `displayDateFr`: "8 décembre 2026").
-- **News Integration**: Added December 8, 2026 update covering post-Grand Oral strategic realignments and preparations for Les Écologistes' December 10–13 membership vote; maintained the 10 most recent verified news items.
-- **Overview & KPIs**: Refreshed headline and lead paragraphs to reflect post-hearing political dynamics while preserving verified Toluna Harris Vague 11 figures (Le Pen at 31%–33%, Mélenchon at 17%–18%, Lisnard at 16%–18%).
-- **Scenarios & Runoffs**: Maintained full cross-section consistency across baseline scenarios, poll tables, and runoff matchups (with Lisnard holding a 50-50 runoff tie against Le Pen).
-- **Fact-Checks & Tables**: Verified institute metadata and contextual assessments for ongoing political alliances and parliamentary debate preparations.
+- Updated observatory metadata to December 8, 2026 (`meta.lastUpdated = "2026-12-08"`, `displayDateEn = "December 8, 2026"`, `displayDateFr = "8 décembre 2026"`).
+- Integrated the latest December 7–8, 2026 polling results, including Toluna Harris Interactive Vague 11 (fieldwork Dec 2–3, published Dec 7, 2026, sample 2,103) showing David Lisnard at 16%–18% tied with Jean-Luc Mélenchon (17%–18%) and reaching a 50-50 runoff tie against Marine Le Pen (31%–33%), along with Odoxa / Public Sénat findings published December 8.
+- Updated news items and chronology to capture the December 7 Presidential Press Association 'Grand Oral' hearings, the December 6 parliamentary debate proposal signed by 187 lawmakers, and Raphaël Glucksmann's major Paris campaign meeting at La Villette.
+- Synchronized cross-section polling tables, scenarios, and runoff matchups to maintain absolute consistency across institutes, sample sizes, and fieldwork dates.
+- Refreshed fact-checks and context notes regarding the procedural hurdles of the center-right debate and the upcoming Les Écologistes membership vote.
