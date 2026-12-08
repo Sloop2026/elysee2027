@@ -44,38 +44,7 @@ export default function App() {
 
   const isEn = lang === 'en';
 
-  const handleLogin = (e) => {
-    e.preventDefault();
-    if (
-      usernameInput.trim() === EXPECTED_USER &&
-      passwordInput === EXPECTED_PASS
-    ) {
-      setAuthenticated(true);
-      setLoggedOut(false);
-      setAuthError(false);
-      setPasswordInput('');
-      try {
-        sessionStorage.setItem(AUTH_STORAGE_KEY, '1');
-      } catch {
-        // Ignore storage errors in restricted browsing modes
-      }
-    } else {
-      setAuthError(true);
-    }
-  };
-
-  const handleLogout = () => {
-    setAuthenticated(false);
-    setLoggedOut(true);
-    setPasswordInput('');
-    setAuthError(false);
-    try {
-      sessionStorage.removeItem(AUTH_STORAGE_KEY);
-    } catch {
-      // Ignore storage errors
-    }
-  };
-
+  
   const openFeedbackModal = () => {
     setFbStatus('idle');
     setFeedbackOpen(true);
