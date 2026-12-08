@@ -300,17 +300,21 @@ export default function App() {
             const active = activeTab === tab.id;
             return (
               <button
-                key={tab.id}
-                onClick={() => setActiveTab(tab.id)}
-                className={`flex items-center gap-2 px-4 py-2.5 text-xs sm:text-sm font-medium border-b-2 whitespace-nowrap transition ${
-                  active
-                    ? 'border-blue-500 text-white bg-slate-900/60'
-                    : 'border-transparent text-slate-400 hover:text-slate-200'
-                }`}
-              >
-                <Icon className="w-4 h-4" />
-                {isEn ? tab.labelEn : tab.labelFr}
-              </button>
+              key={tab.id}
+              onClick={() => {
+                setActiveTab(tab.id);
+                window.umami?.track('tab-view', { tab: tab.id, lang });
+              }}
+              className={`flex items-center gap-2 px-4 py-2.5 text-xs sm:text-sm font-medium border-b-2 whitespace-nowrap transition ${
+                active
+                  ? 'border-blue-500 text-white bg-slate-900/60'
+                  : 'border-transparent text-slate-400 hover:text-slate-200'
+              }`}
+            >
+              <Icon className="w-4 h-4" />
+              {isEn ? tab.labelEn : tab.labelFr}
+            </button>
+
             );
           })}
         </nav>
