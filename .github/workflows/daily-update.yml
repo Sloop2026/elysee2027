@@ -2,8 +2,8 @@ name: Daily Observatory Data Check
 
 on:
   schedule:
-    # Runs every day at 06:00 UTC (07:00 CET / 08:00 CEST)
-    - cron: '0 6 * * *'
+    # Runs every day at 06:17 UTC (07:17 CET / 08:17 CEST)
+    - cron: '17 0 6 * * *'
   workflow_dispatch: # Allows manual testing anytime from the Actions tab
 
 permissions:
