@@ -653,15 +653,30 @@ export default function App() {
               </h2>
               <table className="w-full text-left border-collapse text-xs sm:text-sm">
                 <thead>
-                  <tr className="border-b border-slate-200 text-slate-500">
-                    <th className="py-2.5 pr-4">{isEn ? 'Candidate' : 'Candidat'}</th>
-                    <th className="py-2.5 px-3">{isEn ? 'Party' : 'Parti'}</th>
-                    <th className="py-2.5 px-3">Ifop-Fiducial<br /><span className="text-[11px] font-normal">27–30 Nov</span></th>
-                    <th className="py-2.5 px-3">OpinionWay<br /><span className="text-[11px] font-normal">25–26 Nov</span></th>
-                    <th className="py-2.5 px-3">Cluster17<br /><span className="text-[11px] font-normal">24–26 Nov</span></th>
-                    <th className="py-2.5 pl-3">Harris Int.<br /><span className="text-[11px] font-normal">18–19 Nov</span></th>
-                  </tr>
-                </thead>
+  <tr className="border-b border-slate-200 text-slate-500">
+    <th className="py-2.5 pr-4">{isEn ? 'Candidate' : 'Candidat'}</th>
+    <th className="py-2.5 px-3">{isEn ? 'Party' : 'Parti'}</th>
+    {[
+      { id: 'ifop', fallbackName: 'Ifop-Fiducial', fallbackDate: '27–30 Nov' },
+      { id: 'opinionway', fallbackName: 'OpinionWay', fallbackDate: '25–26 Nov' },
+      { id: 'cluster17', fallbackName: 'Cluster17', fallbackDate: '24–26 Nov' },
+      { id: 'harris', fallbackName: 'Harris Int.', fallbackDate: '2–3 Dec' },
+    ].map((col) => {
+      const inst = data.institutes?.find((i) => i.id === col.id);
+      const dateText = inst
+        ? (isEn ? inst.datesEn : inst.datesFr)
+        : col.fallbackDate;
+      return (
+        <th key={col.id} className="py-2.5 px-3">
+          {col.fallbackName}
+          <br />
+          <span className="text-[11px] font-normal">{dateText}</span>
+        </th>
+      );
+    })}
+  </tr>
+</thead>
+
                 <tbody className="divide-y divide-slate-100">
                   {data.pollTable.map((row) => (
                     <tr key={row.candidate} className="hover:bg-slate-50">
