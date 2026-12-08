@@ -240,11 +240,12 @@ export default function App() {
             onClick={() => setActiveTab('overview')}
             className="flex items-center gap-3 cursor-pointer"
           >
-            <div className="flex h-8 w-3 rounded overflow-hidden">
-              <span className="w-1 bg-blue-600" />
-              <span className="w-1 bg-white" />
-              <span className="w-1 bg-red-600" />
-            </div>
+            <div className="flex h-10 w-14 rounded overflow-hidden shadow-xs border border-slate-200/60">
+  <span className="w-1/3 bg-blue-600" />
+  <span className="w-1/3 bg-white" />
+  <span className="w-1/3 bg-red-600" />
+</div>
+
             <div>
               <div className="flex items-center gap-2">
                 <h1 className="text-2xl sm:text-3xl font-extrabold tracking-tight">ÉLYSÉE 2027</h1>
