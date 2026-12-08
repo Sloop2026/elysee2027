@@ -1,32 +1,17 @@
 import React, { useState, useEffect } from 'react';
+
 import {
   BarChart3, Compass, Scale, Calendar, Newspaper, CheckCircle2,
   AlertTriangle, XCircle, Clock, ArrowRight, ShieldCheck, Home,
   TrendingUp, Users, Vote, Landmark, FileSignature, Tv, FileText,
-  X, Info, Lock, LogOut, MessageSquare
+  X, Info, MessageSquare
 } from 'lucide-react';
-
-const EXPECTED_USER = import.meta.env.VITE_SITE_USER || 'elysee';
-const EXPECTED_PASS = import.meta.env.VITE_SITE_PASS || '2027';
-const AUTH_STORAGE_KEY = 'elysee2027_auth_ok';
 
 // Contact email and Formspree endpoint
 const CONTACT_EMAIL = 'contact@elysee2027.eu';
 const FEEDBACK_ENDPOINT = ''; // e.g. 'https://formspree.io/f/yourFormId'
 
 export default function App() {
-  const [authenticated, setAuthenticated] = useState(() => {
-    try {
-      return sessionStorage.getItem(AUTH_STORAGE_KEY) === '1';
-    } catch {
-      return false;
-    }
-  });
-  const [loggedOut, setLoggedOut] = useState(false);
-  const [usernameInput, setUsernameInput] = useState('');
-  const [passwordInput, setPasswordInput] = useState('');
-  const [authError, setAuthError] = useState(false);
-
   const [data, setData] = useState(null);
   const [lang, setLang] = useState('en');
   const [activeTab, setActiveTab] = useState('overview');
@@ -38,6 +23,7 @@ export default function App() {
   const [compareIds, setCompareIds] = useState(['lepen', 'lisnard', 'melenchon']);
   const [factFilter, setFactFilter] = useState('ALL');
   const [legalModalTab, setLegalModalTab] = useState(null);
+
 
   // Feedback modal state
   const [feedbackOpen, setFeedbackOpen] = useState(false);
