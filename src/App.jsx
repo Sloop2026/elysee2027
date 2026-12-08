@@ -463,9 +463,7 @@ export default function App() {
             <div>
               <div className="flex items-center gap-2">
                 <h1 className="text-lg font-extrabold tracking-tight">ÉLYSÉE 2027</h1>
-                <span className="text-[11px] uppercase tracking-wider bg-blue-900/70 text-blue-200 px-2 py-0.5 rounded border border-blue-700/60">
-                  elysee2027.eu
-                </span>
+                
               </div>
               <p className="text-xs text-slate-400">
                 {isEn
