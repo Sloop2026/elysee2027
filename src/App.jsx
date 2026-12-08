@@ -462,7 +462,7 @@ export default function App() {
             </div>
             <div>
               <div className="flex items-center gap-2">
-                <h1 className="text-lg font-extrabold tracking-tight">ÉLYSÉE 2027</h1>
+                <h1 className="text-xl sm:text-2xl or text-2xl sm:text-3xl">ÉLYSÉE 2027</h1>
                 
               </div>
               <p className="text-xs text-slate-400">
