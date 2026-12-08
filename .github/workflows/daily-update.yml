@@ -37,9 +37,9 @@ jobs:
             echo "changed=true" >> $GITHUB_OUTPUT
           fi
 
-      -- name: Create Pull Request for Review
-  uses: peter-evans/create-pull-request@v7
-  with:
-    title: "Daily 2027 Election Data Update"
-    branch: automated-daily-data-update
-    reviewers: Sloop2026
+      - name: Create Pull Request for Review
+        uses: peter-evans/create-pull-request@v7
+        with:
+          title: "Daily 2027 Election Data Update"
+          branch: automated-daily-data-update
+          reviewers: Sloop2026
