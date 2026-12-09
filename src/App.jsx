@@ -256,8 +256,8 @@ export default function App() {
               </div>
               <p className="text-xl text-slate-400">
                 {isEn
-                  ? 'French presidential election observatory — polls, compass & policy tracker'
-                  : 'Observatoire de l’Élection Présidentielle — Sondages, Boussole & Programmes'}
+                  ? 'French presidential election observatory'
+                  : 'Observatoire de l’Élection Présidentielle'}
               </p>
             </div>
           </div>
