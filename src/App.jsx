@@ -298,31 +298,31 @@ export default function App() {
           </div>
         </div>
 
-        {/* Navigation Tabs */}
-        <nav className="max-w-7xl mx-auto px-4 flex overflow-x-auto gap-1 border-t border-slate-900">
+               {/* Navigation Tabs */}
+        <nav className="max-w-7xl mx-auto px-4 flex md:justify-center overflow-x-auto gap-0.5 sm:gap-1 border-t border-slate-900">
           {tabs.map((tab) => {
             const Icon = tab.icon;
             const active = activeTab === tab.id;
             return (
               <button
-              key={tab.id}
-              onClick={() => {
-                setActiveTab(tab.id);
-                window.umami?.track('tab-view', { tab: tab.id, lang });
-              }}
-              className={`flex items-center gap-2 px-4 py-2.5 text-xs sm:text-sm font-medium border-b-2 whitespace-nowrap transition ${
-                active
-                  ? 'border-blue-500 text-white bg-slate-900/60'
-                  : 'border-transparent text-slate-400 hover:text-slate-200'
-              }`}
-            >
-              <Icon className="w-4 h-4" />
-              {isEn ? tab.labelEn : tab.labelFr}
-            </button>
-
+                key={tab.id}
+                onClick={() => {
+                  setActiveTab(tab.id);
+                  window.umami?.track('tab-view', { tab: tab.id, lang });
+                }}
+                className={`flex items-center gap-1.5 px-2.5 lg:px-3 py-2.5 text-xs sm:text-[13px] font-medium border-b-2 whitespace-nowrap transition ${
+                  active
+                    ? 'border-blue-500 text-white bg-slate-900/60'
+                    : 'border-transparent text-slate-400 hover:text-slate-200'
+                }`}
+              >
+                <Icon className="w-3.5 h-3.5 shrink-0" />
+                {isEn ? tab.labelEn : tab.labelFr}
+              </button>
             );
           })}
         </nav>
+
       </header>
 
       {/* Main Content */}
