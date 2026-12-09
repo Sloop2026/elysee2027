@@ -585,7 +585,7 @@ export default function App() {
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                 <div className="p-4 rounded-lg bg-slate-50 border border-slate-200">
                   <div className="text-xs font-semibold text-slate-500 uppercase mb-2">
-                    {runoff.poll1Label || 'Ifop-Fiducial (27–30 Nov 2026)'}
+                    {runoff.poll1Label}
                   </div>
                   <div className="flex justify-between text-sm font-bold mb-1.5">
                     <span className="text-blue-900">Marine Le Pen: {runoff.lePenIfop}%</span>
@@ -607,7 +607,7 @@ export default function App() {
 
                 <div className="p-4 rounded-lg bg-slate-50 border border-slate-200">
                   <div className="text-xs font-semibold text-slate-500 uppercase mb-2">
-                    {runoff.poll2Label || 'Toluna Harris Interactive (2–3 Dec 2026)'}
+                    {runoff.poll2Label}
                   </div>
                   {runoff.lePenOw ? (
                     <>
