@@ -518,10 +518,6 @@ export default function App() {
             {/* Multi-Scenario Simulator */}
             <section className="bg-white rounded-xl border border-slate-200 p-5 shadow-sm">
               <div className="flex flex-wrap items-center justify-between gap-2 mb-4">
-
-            {/* Multi-Scenario Simulator */}
-            <section className="bg-white rounded-xl border border-slate-200 p-5 shadow-sm">
-              <div className="flex flex-wrap items-center justify-between gap-2 mb-4">
                 <div>
                   <h2 className="text-lg font-bold">
                     {isEn
