@@ -18,10 +18,10 @@
   "overview": {
     "headlineEn": "David Lisnard leads Marine Le Pen 53% to 47% in Odoxa runoff poll as center-right weighs unity ahead of January debate",
     "headlineFr": "David Lisnard l'emporte 53 % à 47 % face à Marine Le Pen au second tour selon Odoxa, sur fond de quête d'union à droite",
-    "leadParagraph1En": "Following the Presidential Press Association 'Grand Oral' hearings, Odoxa's December 8, 2026 survey shows David Lisnard defeating Marine Le Pen 53% to 47% in a second-round runoff, while Marine Le Pen maintains her first-round lead at 30%–33%.",
-    "leadParagraph1Fr": "Au lendemain des auditions du 'Grand oral' de la presse présidentielle, l'enquête Odoxa publiée le 8 décembre 2026 crédite David Lisnard d'une victoire au second tour face à Marine Le Pen à 53 % contre 47 %, tandis que Marine Le Pen conserve la tête au premier tour (30 %–33 %).",
-    "leadParagraph2En": "Cannes mayor David Lisnard consolidates his momentum at 16%–18% in first-round testing, remaining in a tight battle with Jean-Luc Mélenchon (17%–19%) for second place, as center-right figures like Bruno Retailleau call for an accelerated unification process.",
-    "leadParagraph2Fr": "Le maire de Cannes David Lisnard consolide sa dynamique à 16 %–18 % au premier tour, engagé dans un duel serré avec Jean-Luc Mélenchon (17 %–19 %) pour la deuxième place, alors que des figures de droite comme Bruno Retailleau appellent à une accélération de l'union.",
+    "leadParagraph1En": "Following the Odoxa survey published on December 8, 2026, David Lisnard defeats Marine Le Pen 53% to 47% in a second-round runoff, marking the first time the far-right frontrunner is beaten in a runoff test since March 2026 while maintaining her first-round lead at 30%–33%.",
+    "leadParagraph1Fr": "Selon l'enquête Odoxa publiée le 8 décembre 2026, David Lisnard l'emporte 53 % à 47 % face à Marine Le Pen au second tour, marquant la première défaite de la favorite d'extrême droite dans un test de second tour depuis mars 2026, tandis qu'elle conserve la tête au premier tour (30 %–33 %).",
+    "leadParagraph2En": "As civil society groups mobilize and center-right figures like Bruno Retailleau urge unification, Cannes mayor David Lisnard consolidates his momentum at 16%–18% in first-round testing, remaining in a tight qualification battle with Jean-Luc Mélenchon (17%–19%).",
+    "leadParagraph2Fr": "Alors que la société civile se mobilise et que des figures de droite comme Bruno Retailleau appellent à l'union, le maire de Cannes David Lisnard consolide sa dynamique à 16 %–18 % au premier tour, engagé dans un duel serré avec Jean-Luc Mélenchon (17 %–19 %) pour la deuxième place.",
     "kpis": [
       {
         "labelEn": "1st-round frontrunner (Marine Le Pen)",
@@ -438,8 +438,8 @@
       "oppIfop": 53,
       "lePenOw": 50,
       "oppOw": 50,
-      "noteEn": "Takes a 53% to 47% lead over Marine Le Pen in Odoxa runoff testing (fieldwork Dec 2–3, published Dec 8, 2026), and reaches a 50-50 tie in Toluna Harris testing (fieldwork Dec 2–3, published Dec 7, 2026) while retaining conservative and moderate backing.",
-      "noteFr": "L'emporte 53 % contre 47 % face à Marine Le Pen dans le test de second tour Odoxa (terrain 2–3 déc., publié le 8 déc. 2026) et atteint l'égalité 50-50 dans les tests Harris (terrain 2–3 déc., publié le 7 déc. 2026) tout en mobilisant l'électorat modéré."
+      "noteEn": "Takes a 53% to 47% lead over Marine Le Pen in Odoxa runoff testing (fieldwork Dec 2–3, published Dec 8, 2026, sample 1,302), and reaches a 50-50 tie in Toluna Harris testing (fieldwork Dec 2–3, published Dec 7, 2026, sample 2,103) while retaining conservative and moderate backing.",
+      "noteFr": "L'emporte 53 % contre 47 % face à Marine Le Pen dans le test de second tour Odoxa (terrain 2–3 déc., publié le 8 déc. 2026, échantillon 1 302) et atteint l'égalité 50-50 dans les tests Harris (terrain 2–3 déc., publié le 7 déc. 2026, échantillon 2 103) tout en mobilisant l'électorat modéré."
     },
     {
       "id": "philippe",
