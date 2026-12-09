@@ -1,5 +1,6 @@
-- **Polls & Runoff Data**: Integrated Odoxa's December 8, 2026 survey (fieldwork Dec 2–3, sample 1,302) showing David Lisnard defeating Marine Le Pen 53% to 47% in a runoff test—the first time the RN frontrunner is beaten in a runoff since March 2026. Retained Toluna Harris Interactive Vague 11 (fieldwork Dec 2–3, published Dec 7, sample 2,103) confirming Lisnard at 16%–18% neck-and-neck with Jean-Luc Mélenchon (17%–18%).
-- **Center-Right Unification & Debates**: Updated news and candidate statuses to reflect center-right candidates (Édouard Philippe, Gabriel Attal, Bruno Retailleau) accepting the January 12, 2027 joint parliamentary debate proposed by 187 lawmakers, alongside Retailleau's December 8 call for accelerated unification.
-- **Left-Wing Campaign Developments**: Added Raphaël Glucksmann's major campaign meeting at La Villette in Paris on December 6, 2026, where he mobilized 12,000 supporters and warned against a polarized runoff, alongside Jean-Luc Mélenchon's Le Havre rally on December 5.
-- **Institutional & Civil Society News**: Added December 8 reporting on Prime Minister Sébastien Lecornu triggering Article 49.3 on the Social Security budget, and December 9 mobilization by 20 civil society organizations under VoxPublic against far-right proposals.
-- **Fact-Checks & Meta**: Updated metadata to December 9, 2026, and added new contextual fact-checks regarding the implications of the Odoxa runoff poll and the January 12 parliamentary debate format.
+- Added December 9, 2026 news item regarding VoxPublic and 20 civil society associations launching a common front against the far-right.
+- Updated news and poll metrics with the official Odoxa survey (fieldwork Dec 2–3, published Dec 8, 2026, sample 1,302) showing David Lisnard defeating Marine Le Pen 53% to 47% in runoff testing.
+- Integrated Bruno Retailleau's December 8 call for accelerated center-right candidate unification.
+- Added Prime Minister Sébastien Lecornu's December 8 Article 49.3 trigger on the Social Security financing bill.
+- Incorporated Toluna Harris Interactive Vague 11 survey (fieldwork Dec 2–3, published Dec 7, 2026, sample 2,103) confirming David Lisnard at 16%–18% in a tight qualification race with Jean-Luc Mélenchon.
+- Updated overview KPIs, headlines, and key dynamics to reflect the latest Odoxa and Harris polling developments.
