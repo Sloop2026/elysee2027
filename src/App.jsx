@@ -147,7 +147,8 @@ export default function App() {
     { id: 'comparator', icon: Scale, labelEn: 'Policy comparator', labelFr: 'Comparateur' },
     { id: 'roadmap', icon: Calendar, labelEn: 'Road to the Élysée', labelFr: 'Route vers l’Élysée' },
     { id: 'news', icon: Newspaper, labelEn: 'News & fact-check', labelFr: 'Actus & Fact-Check' },
-    { id: 'evolution', labelEn: 'Polling Trends (2027 vs 2022)', labelFr: 'Évolution (2027 vs 2022)' },
+    { id: 'evolution', icon: TrendingUp, labelEn: 'Polling Trends (2027 vs 2022)', labelFr: 'Évolution (2027 vs 2022)' },
+ },
 
   ];
 
@@ -352,6 +353,7 @@ export default function App() {
                 <p>{isEn ? overviewData.leadParagraph1En : overviewData.leadParagraph1Fr}</p>
                 <p>{isEn ? overviewData.leadParagraph2En : overviewData.leadParagraph2Fr}</p>
               </div>
+              
 
               {/* Snapshot KPI Strip */}
               <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 mt-6 pt-6 border-t border-slate-800">
@@ -486,12 +488,6 @@ export default function App() {
             </section>
           </div>
         )}
-
-                {/* TAB: 2027 VS 2022 POLLING EVOLUTION */}
-        {activeTab === 'evolution' && (
-  <PollingEvolutionTab lang={isEn ? 'en' : 'fr'} data={data} />
-)}
-
 
                {/* TAB: 2027 VS 2022 POLLING EVOLUTION */}
         {activeTab === 'evolution' && (
