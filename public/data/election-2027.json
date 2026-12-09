@@ -1,8 +1,8 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-08",
-    "displayDateEn": "December 8, 2026",
-    "displayDateFr": "8 décembre 2026",
+    "lastUpdated": "2026-12-09",
+    "displayDateEn": "December 9, 2026",
+    "displayDateFr": "9 décembre 2026",
     "electionRound1": "2027-04-18",
     "electionRound2": "2027-05-02",
     "sources": [
@@ -746,6 +746,16 @@
   ],
   "news": [
     {
+      "id": "n_dec9_voxpublic",
+      "dateEn": "Dec 9, 2026",
+      "dateFr": "9 déc. 2026",
+      "source": "Public Sénat / VoxPublic",
+      "titleEn": "Civil society associations form common front against far-right as 2027 presidential campaign intensifies",
+      "titleFr": "20 associations de la société civile font front commun contre l'extrême droite à l'approche de la présidentielle",
+      "summaryEn": "On December 9, 2026, 20 civil society organizations gathered at the initiative of VoxPublic to launch a structured mobilization and common front against far-right proposals, expressing concern over state funding cuts targeting associations.",
+      "summaryFr": "Le 9 décembre 2026, 20 organisations de la société civile se sont réunies à l'initiative de VoxPublic pour lancer un front commun et structurer leur mobilisation face aux propositions du Rassemblement national."
+    },
+    {
       "id": "n_dec8_odoxa",
       "dateEn": "Dec 8, 2026",
       "dateFr": "8 déc. 2026",
@@ -766,14 +776,14 @@
       "summaryFr": "À la lumière des derniers sondages mettant en valeur la dynamique de David Lisnard, le candidat LR Bruno Retailleau a exhorté le 8 décembre les prétendants de droite à accélérer les discussions en vue d'une candidature unique."
     },
     {
-      "id": "n_dec8_update",
+      "id": "n_dec8_budget_493",
       "dateEn": "Dec 8, 2026",
       "dateFr": "8 déc. 2026",
-      "source": "AFP / Le Figaro",
-      "titleEn": "Parties gear up for legislative and internal votes following intensive weekend of candidate 'Grand Orals'",
-      "titleFr": "Les partis se mobilisent pour les scrutins internes après un week-end marqué par les 'Grands oraux'",
-      "summaryEn": "Following Sunday's Presidential Press Association hearings and weekend rallies, political headquarters on December 8 focused on final preparations for Les Écologistes' December 10–13 membership vote and center-right debate structuring.",
-      "summaryFr": "Au lendemain des auditions de l'Association de la presse présidentielle et des meetings du week-end, les états-majors politiques se concentrent ce 8 décembre sur la préparation du vote des Écologistes du 10 au 13 décembre et la structuration du débat de la droite."
+      "source": "LCP / Assemblée nationale",
+      "titleEn": "Prime Minister Sébastien Lecornu triggers 49.3 on Social Security budget as left prepares censure motions",
+      "titleFr": "Le Premier ministre Sébastien Lecornu déclenche un 49.3 sur le budget de la Sécurité sociale face aux motions de censure",
+      "summaryEn": "Sébastien Lecornu triggered Article 49.3 on December 8 to pass the Social Security financing bill, setting the stage for upcoming left-wing censure motions.",
+      "summaryFr": "Sébastien Lecornu a engagé la responsabilité de son gouvernement le 8 décembre via le 49.3 sur le budget de la Sécurité sociale, s'exposant à des motions de censure."
     },
     {
       "id": "n_grand_oral_dec7",
@@ -820,7 +830,7 @@
       "dateEn": "Dec 6, 2026",
       "dateFr": "6 déc. 2026",
       "source": "Orange Actu / AFP",
-      "titleEn": "Macronist MPs break away to endorse David Lisnard in blow to Gabriel Attal",
+      "titleEn": "Macronist MPs break away to support David Lisnard in blow to Gabriel Attal",
       "titleFr": "Deux députés macronistes rallient David Lisnard dans un camouflet pour Gabriel Attal",
       "summaryEn": "Two MPs from the presidential camp, including former minister Guillaume Kasbarian, announced on December 6 that they are leaving Renaissance to support David Lisnard's presidential candidacy.",
       "summaryFr": "Deux élus du camp présidentiel, dont l'ancien ministre Guillaume Kasbarian, ont annoncé le 6 décembre quitter Renaissance pour apporter leur soutien à la candidature de David Lisnard."
@@ -834,16 +844,6 @@
       "titleFr": "Jean-Luc Mélenchon rassemble des milliers de sympathisants lors d'un grand meeting au Havre",
       "summaryEn": "Jean-Luc Mélenchon held a high-profile campaign rally in Le Havre on December 5, bringing together thousands of supporters alongside local rapper Médine.",
       "summaryFr": "Jean-Luc Mélenchon a tenu le 5 décembre un grand meeting au Havre, rassemblant plusieurs milliers de sympathisants en présence notamment du rappeur Médine."
-    },
-    {
-      "id": "n_elabe_dec3",
-      "dateEn": "Dec 3, 2026",
-      "dateFr": "3 déc. 2026",
-      "source": "Elabe",
-      "titleEn": "Elabe survey highlights voters' growing concern over campaign brutality and political violence",
-      "titleFr": "Un sondage Elabe met en lumière l'inquiétude croissante des électeurs face à la brutalité de la campagne",
-      "summaryEn": "An Elabe survey published on December 3 reveals that 70% of French voters view the 2027 presidential campaign climate as more brutal than previous cycles, though 64% still consider voting the most effective tool for change.",
-      "summaryFr": "Une étude Elabe publiée le 3 décembre révèle que 70 % des électeurs jugent le climat de la campagne plus brutal que lors des scrutins précédents, bien que 64 % estiment toujours que le vote reste l'outil le plus efficace."
     }
   ],
   "factChecks": [
