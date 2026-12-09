@@ -1216,8 +1216,8 @@ export default function App() {
             </div>
             <p>
               {isEn
-                ? 'Independent bilingual electoral observatory. No tracking cookies or personal data collected.'
-                : 'Observatoire électoral bilingue indépendant. Aucun cookie traceur ni donnée personnelle collectée.'}
+                ? 'Independent and impartial bilingual electoral observatory. No tracking cookies or personal data collected.'
+                : 'Observatoire électoral bilingue indépendant et impartial. Aucun cookie traceur ni donnée personnelle collectée.'}
             </p>
           </div>
 
