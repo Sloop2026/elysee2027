@@ -493,28 +493,36 @@ export default function App() {
 )}
 
 
-        {/* TAB 1: POLLS & SCENARIOS */}
-        {activeTab === 'polls' && (
-          <div className="flex justify-end pt-2">
-  <button
-    type="button"
-    onClick={() => {
-      setActiveTab('evolution');
-      window.scrollTo({ top: 0, behavior: 'smooth' });
-    }}
-    className="inline-flex items-center gap-2 text-xs sm:text-sm font-semibold text-[#002395] hover:text-blue-900 bg-blue-50 hover:bg-blue-100 px-4 py-2 rounded-xl border border-blue-200 transition cursor-pointer"
-  >
-    <span>
-      {isEn
-        ? 'Compare with 2021–2022 trajectory dynamics (Zemmour, Pécresse vs Lisnard) →'
-        : 'Comparer avec la dynamique de 2021–2022 (Zemmour, Pécresse vs Lisnard) →'}
-    </span>
-  </button>
-        </div>
+               {/* TAB: 2027 VS 2022 POLLING EVOLUTION */}
+        {activeTab === 'evolution' && (
+          <PollingEvolutionTab lang={isEn ? 'en' : 'fr'} data={data} />
+        )}
 
         {/* TAB 1: POLLS & SCENARIOS */}
         {activeTab === 'polls' && (
           <div className="space-y-6">
+            {/* Cross-link banner to 2027 vs 2022 comparison */}
+            <div className="flex justify-end">
+              <button
+                type="button"
+                onClick={() => {
+                  setActiveTab('evolution');
+                  window.scrollTo({ top: 0, behavior: 'smooth' });
+                }}
+                className="inline-flex items-center gap-2 text-xs sm:text-sm font-semibold text-[#002395] hover:text-blue-900 bg-blue-50 hover:bg-blue-100 px-4 py-2 rounded-xl border border-blue-200 transition cursor-pointer"
+              >
+                <span>
+                  {isEn
+                    ? 'Compare with 2021–2022 trajectory dynamics (Zemmour, Pécresse vs Lisnard) →'
+                    : 'Comparer avec la dynamique de 2021–2022 (Zemmour, Pécresse vs Lisnard) →'}
+                </span>
+              </button>
+            </div>
+
+            {/* Multi-Scenario Simulator */}
+            <section className="bg-white rounded-xl border border-slate-200 p-5 shadow-sm">
+              <div className="flex flex-wrap items-center justify-between gap-2 mb-4">
+
             {/* Multi-Scenario Simulator */}
             <section className="bg-white rounded-xl border border-slate-200 p-5 shadow-sm">
               <div className="flex flex-wrap items-center justify-between gap-2 mb-4">
