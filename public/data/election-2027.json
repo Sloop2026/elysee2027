@@ -421,7 +421,7 @@
       "harris": "1% (Toluna Harris Interactive, fieldwork Dec 2–3, pub. Dec 7, 2026, sample 2,103)"
     }
   ],
-    "runoffs": [
+  "runoffs": [
     {
       "id": "lisnard",
       "opponent": "David Lisnard",
@@ -537,7 +537,6 @@
       "noteFr": "Soutenu par Marine Tondelier depuis le 30 nov., mais souffre du taux de rejet le plus élevé chez les électeurs du centre et de la droite."
     }
   ],
-
   "candidates": [
     {
       "id": "lepen",
