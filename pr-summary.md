@@ -1,4 +1,4 @@
-- **Odoxa Poll (Dec 8, 2026)**: Added new Odoxa survey results showing David Lisnard defeating Marine Le Pen 53% to 47% in a second-round runoff, while first-round voting keeps Le Pen at 30.5%, Mélenchon at 19.5%, and Lisnard at 17.5%.
-- **Center-Right Reactions (Dec 8, 2026)**: Updated political commentary following Bruno Retailleau's renewed calls for an accelerated center-right primary and candidate unification.
-- **News & Overview Updates**: Integrated latest developments from the Presidential Press Association 'Grand Oral' hearings and updated headline KPIs to reflect Lisnard's runoff breakthrough.
-- **Fact-Checks**: Added a new verification analyzing the distinction between Lisnard's runoff strength and his ongoing first-round qualification battle.
+- **News Updates (Dec 8–9, 2026)**: Added reports covering VoxPublic and civil society associations forming a common front against the far right (Dec 9), Bruno Retailleau's call for center-right unification (Dec 8), Prime Minister Sébastien Lecornu's 49.3 trigger on the Social Security budget (Dec 8), and the Odoxa runoff survey showing David Lisnard defeating Marine Le Pen (Dec 8).
+- **Polling & Runoffs**: Maintained full synchronization with the Odoxa runoff poll (Lisnard 53% vs. Le Pen 47%, published Dec 8, 2026) and Toluna Harris Interactive Vague 11 (fieldwork Dec 2–3, published Dec 7, 2026).
+- **Fact-Checks**: Added contextual verification for claims surrounding David Lisnard's runoff lead versus first-round qualification hurdles.
+- **Metadata**: Updated system timestamp to December 9, 2026 (2026-12-09).
