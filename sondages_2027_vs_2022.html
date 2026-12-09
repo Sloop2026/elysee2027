@@ -1,0 +1,932 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Élysée 2027 • Évolution des sondages : 2027 vs 2022</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+    <!-- Google Fonts: Inter & Playfair Display for editorial gravitas -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                        serif: ['Playfair Display', 'Georgia', 'serif'],
+                    },
+                    colors: {
+                        frenchNavy: '#002395',
+                        frenchRed: '#ED2939',
+                        editorialSlate: '#1E293B',
+                        editorialBg: '#F8FAFC',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Custom scrollbar and subtle transitions */
+        body {
+            background-color: #F8FAFC;
+            color: #0F172A;
+            overflow-x: hidden;
+        }
+        .tricolore-bar {
+            height: 4px;
+            background: linear-gradient(90deg, #002395 0%, #002395 33.33%, #FFFFFF 33.33%, #FFFFFF 66.66%, #ED2939 66.66%, #ED2939 100%);
+        }
+        .chart-container {
+            position: relative;
+            width: 100%;
+            height: 360px;
+        }
+        @media (min-width: 1024px) {
+            .chart-container {
+                height: 410px;
+            }
+        }
+        .pill-btn {
+            transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .pill-btn:active {
+            transform: scale(0.97);
+        }
+        .pulse-badge {
+            animation: softPulse 2.5s infinite;
+        }
+        @keyframes softPulse {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.65; }
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-frenchNavy selection:text-white">
+
+    <!-- Top Tricolore Institutional Bar -->
+    <div class="tricolore-bar w-full sticky top-0 z-50"></div>
+
+    <!-- Header & Navigation -->
+    <header class="bg-white border-b border-slate-200 sticky top-1 z-40 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between py-3.5 gap-3">
+                <!-- Branding -->
+                <div class="flex items-center space-x-3">
+                    <div class="w-9 h-9 rounded-lg bg-frenchNavy flex items-center justify-center text-white font-serif font-bold text-lg shadow-sm">
+                        É27
+                    </div>
+                    <div>
+                        <div class="flex items-center space-x-2">
+                            <span class="font-bold tracking-tight text-slate-900 text-base sm:text-lg">ÉLYSÉE 2027</span>
+                            <span class="text-slate-300">•</span>
+                            <span class="text-xs font-semibold uppercase tracking-wider text-frenchNavy bg-blue-50 px-2 py-0.5 rounded-full border border-blue-100">
+                                Observatoire des sondages
+                            </span>
+                        </div>
+                        <p class="text-xs text-slate-500 hidden sm:block">Analyse comparative des dynamiques électorales • Décembre 2026</p>
+                    </div>
+                </div>
+
+                <!-- Navigation / View Controls -->
+                <div class="flex items-center justify-between sm:justify-end space-x-2 sm:space-x-3">
+                    <a href="#comparaison-decembre" class="text-xs sm:text-sm font-medium text-slate-600 hover:text-frenchNavy px-2.5 py-1.5 rounded-lg hover:bg-slate-100 transition">
+                        Déc. 2021 vs 2026
+                    </a>
+                    <a href="#jalons" class="text-xs sm:text-sm font-medium text-slate-600 hover:text-frenchNavy px-2.5 py-1.5 rounded-lg hover:bg-slate-100 transition">
+                        Chronologie
+                    </a>
+                    <button id="langToggleBtn" class="inline-flex items-center space-x-1.5 text-xs font-semibold bg-slate-100 hover:bg-slate-200 text-slate-800 px-3 py-1.5 rounded-lg border border-slate-300 transition cursor-pointer" title="Basculer la langue / Switch language">
+                        <span id="langLabel">FR / EN</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Editorial Hero Section -->
+    <section class="bg-white border-b border-slate-200 pt-8 pb-10 sm:pt-12 sm:pb-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-4xl">
+                <div class="inline-flex items-center space-x-2 text-xs font-semibold uppercase tracking-wider text-frenchRed mb-3">
+                    <span class="w-2 h-2 rounded-full bg-frenchRed pulse-badge"></span>
+                    <span data-i18n="kicker">Dossier Spécial • Volatilité Électorale</span>
+                </div>
+                <h1 class="font-serif text-2xl sm:text-4xl lg:text-5xl font-bold text-slate-900 leading-tight mb-4" data-i18n="heroTitle">
+                    Évolution des sondages : 2027 vs 2022 — La dynamique des « fusées » électorales
+                </h1>
+                <p class="text-base sm:text-lg text-slate-600 leading-relaxed mb-6" data-i18n="heroSubtitle">
+                    Alors que les enquêtes d'opinion publiées entre juin et décembre 2026 (Ipsos, Odoxa, Elabe, Ifop, Toluna-Harris Interactive) enregistrent une progression rapide de David Lisnard parallèlement au recul d'Édouard Philippe, la comparaison avec le cycle 2021–2022 rappelle combien les percées soudaines peuvent être spectaculaires — et réversibles — à quatre mois du premier tour.
+                </p>
+
+                <!-- Key Control Bar: Meteorite Trajectory Highlighter -->
+                <div class="bg-slate-50 border border-slate-200/90 rounded-2xl p-4 sm:p-5 flex flex-col md:flex-row md:items-center md:justify-between gap-4 shadow-sm">
+                    <div class="flex items-start sm:items-center space-x-3">
+                        <div class="p-2.5 bg-amber-100 text-amber-800 rounded-xl shrink-0">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path>
+                            </svg>
+                        </div>
+                        <div>
+                            <h2 class="text-sm font-bold text-slate-900" data-i18n="modeTitle">Mode d'analyse : Trajectoires « Météores »</h2>
+                            <p class="text-xs text-slate-600" data-i18n="modeDesc">
+                                Mettez en relief les ascensions fulgurantes et reflux rapides (D. Lisnard en 2026 ; É. Zemmour &amp; V. Pécresse en 2021–2022) face aux socles plus stables.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="flex flex-wrap items-center gap-2 shrink-0">
+                        <button id="toggleMeteorBtn" class="pill-btn inline-flex items-center space-x-2 px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-frenchNavy text-white hover:bg-blue-900 shadow-sm cursor-pointer">
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"></path>
+                            </svg>
+                            <span id="toggleMeteorText" data-i18n="btnHighlight">Isoler les « fusées » électorales</span>
+                        </button>
+                        <button id="resetChartsBtn" class="pill-btn px-3.5 py-2.5 rounded-xl text-xs sm:text-sm font-medium bg-white text-slate-700 border border-slate-300 hover:bg-slate-100 cursor-pointer" data-i18n="btnReset">
+                            Tout afficher
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Dual-Chart Comparison Workspace -->
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-10 space-y-10">
+
+        <!-- Dual Charts Grid -->
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 sm:gap-8">
+            
+            <!-- CHART A: 2027 ELECTION CYCLE -->
+            <article class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden flex flex-col">
+                <div class="p-5 sm:p-6 border-b border-slate-100">
+                    <div class="flex items-center justify-between gap-2 mb-2">
+                        <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-semibold bg-blue-50 text-frenchNavy border border-blue-100">
+                            Cycle 2027 • En cours (J–4 mois)
+                        </span>
+                        <span class="text-xs text-slate-400 font-medium">Moyennes mensuelles (%)</span>
+                    </div>
+                    <h3 class="font-serif text-xl sm:text-2xl font-bold text-slate-900" data-i18n="chartATitle">
+                        Présidentielle 2027 — Dynamique récente (Juin – Décembre 2026)
+                    </h3>
+                    <p class="text-xs sm:text-sm text-slate-500 mt-1" data-i18n="chartASub">
+                        Agrégation des intentions de vote au 1er tour (Ipsos, Odoxa, Elabe, Ifop, Toluna-Harris Interactive).
+                    </p>
+                </div>
+
+                <!-- Interactive Candidate Filter Pills for 2027 -->
+                <div class="px-5 pt-3 pb-1 bg-slate-50/70 border-b border-slate-100">
+                    <div class="text-[11px] font-semibold uppercase tracking-wider text-slate-400 mb-2">
+                        Cliquer pour filtrer les personnalités testées :
+                    </div>
+                    <div id="pills2027" class="flex flex-wrap gap-1.5 pb-2"></div>
+                </div>
+
+                <!-- Canvas Container A -->
+                <div class="p-4 sm:p-6 flex-grow flex flex-col justify-center">
+                    <div class="chart-container">
+                        <canvas id="chart2027"></canvas>
+                    </div>
+                </div>
+
+                <!-- Analytical Footnote Card inside Chart A -->
+                <div class="px-5 py-3.5 bg-amber-50/70 border-t border-amber-100 text-xs text-slate-700 flex items-start space-x-2.5">
+                    <span class="font-bold text-amber-800 shrink-0">Observation déc. 2026 :</span>
+                    <span>
+                        Selon les enquêtes Odoxa et Ipsos de décembre 2026, <strong>David Lisnard</strong> atteint 15 % (+10 pts depuis l'été), tandis qu'<strong>Édouard Philippe</strong> recule de 17 % à 9 %. <strong>Marine Le Pen</strong> demeure stable autour de 31 %.
+                    </span>
+                </div>
+            </article>
+
+            <!-- CHART B: 2022 ELECTION CYCLE -->
+            <article class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden flex flex-col">
+                <div class="p-5 sm:p-6 border-b border-slate-100">
+                    <div class="flex items-center justify-between gap-2 mb-2">
+                        <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-semibold bg-slate-100 text-slate-700 border border-slate-200">
+                            Cycle 2022 • Référence historique
+                        </span>
+                        <span class="text-xs text-slate-400 font-medium">Sondages &amp; Résultat réel (%)</span>
+                    </div>
+                    <h3 class="font-serif text-xl sm:text-2xl font-bold text-slate-900" data-i18n="chartBTitle">
+                        Présidentielle 2022 — Le précédent historique (Sept. 2021 – Avril 2022)
+                    </h3>
+                    <p class="text-xs sm:text-sm text-slate-500 mt-1" data-i18n="chartBSub">
+                        De la poussée d'Éric Zemmour (automne 2021) au pic post-congrès de Valérie Pécresse (déc. 2021), jusqu'au verdict du 10 avril 2022.
+                    </p>
+                </div>
+
+                <!-- Interactive Candidate Filter Pills for 2022 -->
+                <div class="px-5 pt-3 pb-1 bg-slate-50/70 border-b border-slate-100">
+                    <div class="text-[11px] font-semibold uppercase tracking-wider text-slate-400 mb-2">
+                        Cliquer pour filtrer les candidats de 2022 :
+                    </div>
+                    <div id="pills2022" class="flex flex-wrap gap-1.5 pb-2"></div>
+                </div>
+
+                <!-- Canvas Container B -->
+                <div class="p-4 sm:p-6 flex-grow flex flex-col justify-center">
+                    <div class="chart-container">
+                        <canvas id="chart2022"></canvas>
+                    </div>
+                </div>
+
+                <!-- Analytical Footnote Card inside Chart B -->
+                <div class="px-5 py-3.5 bg-slate-100/80 border-t border-slate-200 text-xs text-slate-700 flex items-start space-x-2.5">
+                    <span class="font-bold text-slate-900 shrink-0">Rappel avril 2022 :</span>
+                    <span>
+                        Après avoir culminé à <strong>17 %</strong> en novembre 2021 (É. Zemmour) et <strong>20 %</strong> en décembre 2021 (V. Pécresse), les deux candidats ont terminé respectivement à <strong>7,07 %</strong> et <strong>4,78 %</strong> au 1er tour (Ministère de l'Intérieur).
+                    </span>
+                </div>
+            </article>
+        </div>
+
+        <!-- Interactive Milestone Timeline Cards -->
+        <section id="jalons" class="bg-white rounded-2xl border border-slate-200 p-5 sm:p-8 shadow-sm">
+            <div class="flex flex-col sm:flex-row sm:items-end justify-between mb-6 gap-2">
+                <div>
+                    <span class="text-xs font-bold uppercase tracking-wider text-frenchNavy">Points de bascule</span>
+                    <h2 class="font-serif text-2xl font-bold text-slate-900 mt-1" data-i18n="milestonesTitle">
+                        Anatomie des « bulles » et consolidations électorales
+                    </h2>
+                </div>
+                <p class="text-xs text-slate-500">Cliquez sur un jalon pour focaliser les graphiques correspondants</p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+                <!-- Milestone 1 -->
+                <button onclick="focusMilestone('zemmour2021')" class="text-left p-4 rounded-xl border border-slate-200 hover:border-purple-400 hover:bg-purple-50/30 transition group cursor-pointer flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-2">
+                            <span class="text-[11px] font-bold uppercase px-2 py-0.5 rounded bg-purple-100 text-purple-800">Oct.–Nov. 2021</span>
+                            <span class="text-xs text-slate-400 group-hover:text-purple-700 font-medium">2022 →</span>
+                        </div>
+                        <h3 class="font-bold text-slate-900 text-sm mb-1.5">L'ascension éclair d'Éric Zemmour</h3>
+                        <p class="text-xs text-slate-600 leading-relaxed">
+                            Avant même sa déclaration officielle, les enquêtes Ipsos et Harris Interactive le portent de 7 % (sept.) à 17 % (nov. 2021), entamant temporairement le socle de Marine Le Pen (15 %).
+                        </p>
+                    </div>
+                    <div class="mt-3 pt-2 border-t border-slate-100 text-[11px] font-semibold text-purple-800">
+                        Score final 1er tour : 7,07 %
+                    </div>
+                </button>
+
+                <!-- Milestone 2 -->
+                <button onclick="focusMilestone('pecresse2021')" class="text-left p-4 rounded-xl border border-slate-200 hover:border-sky-400 hover:bg-sky-50/30 transition group cursor-pointer flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-2">
+                            <span class="text-[11px] font-bold uppercase px-2 py-0.5 rounded bg-sky-100 text-sky-800">Décembre 2021</span>
+                            <span class="text-xs text-slate-400 group-hover:text-sky-700 font-medium">2022 →</span>
+                        </div>
+                        <h3 class="font-bold text-slate-900 text-sm mb-1.5">L'effet Congrès LR de Valérie Pécresse</h3>
+                        <p class="text-xs text-slate-600 leading-relaxed">
+                            Investie par Les Républicains début décembre 2021, elle bondit de 10 % à 20 % (et est testée gagnante au 2nd tour à 52 % dans un sondage Elabe) avant un effritement continu dès janvier 2022.
+                        </p>
+                    </div>
+                    <div class="mt-3 pt-2 border-t border-slate-100 text-[11px] font-semibold text-sky-800">
+                        Score final 1er tour : 4,78 %
+                    </div>
+                </button>
+
+                <!-- Milestone 3 -->
+                <button onclick="focusMilestone('melenchon2022')" class="text-left p-4 rounded-xl border border-slate-200 hover:border-red-400 hover:bg-red-50/30 transition group cursor-pointer flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-2">
+                            <span class="text-[11px] font-bold uppercase px-2 py-0.5 rounded bg-red-100 text-red-800">Mars–Avril 2022</span>
+                            <span class="text-xs text-slate-400 group-hover:text-red-700 font-medium">2022 →</span>
+                        </div>
+                        <h3 class="font-bold text-slate-900 text-sm mb-1.5">Le « vote utile » tardif à gauche</h3>
+                        <p class="text-xs text-slate-600 leading-relaxed">
+                            Longtemps plafonné autour de 8–9 % à l'automne 2021, Jean-Luc Mélenchon agrège l'électorat de gauche dans les trois dernières semaines pour atteindre 21,95 % au soir du 10 avril.
+                        </p>
+                    </div>
+                    <div class="mt-3 pt-2 border-t border-slate-100 text-[11px] font-semibold text-red-800">
+                        Progression finale : +13 pts
+                    </div>
+                </button>
+
+                <!-- Milestone 4 -->
+                <button onclick="focusMilestone('lisnard2026')" class="text-left p-4 rounded-xl border border-amber-300 bg-amber-50/30 hover:bg-amber-50/70 transition group cursor-pointer flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-2">
+                            <span class="text-[11px] font-bold uppercase px-2 py-0.5 rounded bg-amber-200 text-amber-900">Oct.–Déc. 2026</span>
+                            <span class="text-xs text-amber-800 font-medium">2027 →</span>
+                        </div>
+                        <h3 class="font-bold text-slate-900 text-sm mb-1.5">La « fusée » David Lisnard</h3>
+                        <p class="text-xs text-slate-600 leading-relaxed">
+                            Crédité de 5 % à l'été 2026, le maire de Cannes grimpe à 9 % (oct.), 12 % (nov.) puis 15 % (déc. 2026, Odoxa/Ipsos), captant une part de l'électorat d'Édouard Philippe et de Bruno Retailleau.
+                        </p>
+                    </div>
+                    <div class="mt-3 pt-2 border-t border-amber-200/70 text-[11px] font-semibold text-amber-900">
+                        Test 2nd tour Odoxa (déc. 2026) : 53 % – 47 %
+                    </div>
+                </button>
+            </div>
+        </section>
+
+        <!-- Side-by-side "Même stade de la campagne (Décembre N-1)" Comparison Cards -->
+        <section id="comparaison-decembre" class="space-y-4">
+            <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2">
+                <div>
+                    <span class="text-xs font-bold uppercase tracking-wider text-frenchRed">Arrêt sur image • J–4 mois</span>
+                    <h2 class="font-serif text-2xl font-bold text-slate-900 mt-1" data-i18n="decCompareTitle">
+                        Même stade de la campagne : Décembre 2021 vs Décembre 2026
+                    </h2>
+                </div>
+                <p class="text-xs text-slate-500">Photographie comparative à quatre mois du premier tour</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <!-- Card: December 2021 -->
+                <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm">
+                    <div class="flex items-center justify-between border-b border-slate-100 pb-4 mb-4">
+                        <div>
+                            <span class="text-xs font-semibold text-slate-400 uppercase tracking-wider">Archives Électorales</span>
+                            <h3 class="text-lg font-bold text-slate-900">Décembre 2021 (4 mois avant avril 2022)</h3>
+                        </div>
+                        <span class="px-3 py-1 rounded-lg bg-slate-100 text-slate-700 text-xs font-bold">Cycle 2022</span>
+                    </div>
+
+                    <div class="space-y-3">
+                        <div>
+                            <div class="flex justify-between text-xs font-semibold mb-1">
+                                <span>Emmanuel Macron (LREM)</span>
+                                <span>~24,0 % <span class="text-slate-400 font-normal">(Final : 27,85 %)</span></span>
+                            </div>
+                            <div class="w-full bg-slate-100 rounded-full h-2">
+                                <div class="bg-amber-500 h-2 rounded-full" style="width: 68%"></div>
+                            </div>
+                        </div>
+
+                        <div>
+                            <div class="flex justify-between text-xs font-semibold mb-1">
+                                <span class="text-sky-800">Valérie Pécresse (LR) • Pic post-congrès</span>
+                                <span class="text-sky-800">~18,5 % <span class="text-slate-400 font-normal">(Final : 4,78 %)</span></span>
+                            </div>
+                            <div class="w-full bg-slate-100 rounded-full h-2">
+                                <div class="bg-sky-600 h-2 rounded-full" style="width: 53%"></div>
+                            </div>
+                        </div>
+
+                        <div>
+                            <div class="flex justify-between text-xs font-semibold mb-1">
+                                <span>Marine Le Pen (RN)</span>
+                                <span>~16,0 % <span class="text-slate-400 font-normal">(Final : 23,15 %)</span></span>
+                            </div>
+                            <div class="w-full bg-slate-100 rounded-full h-2">
+                                <div class="bg-blue-900 h-2 rounded-full" style="width: 46%"></div>
+                            </div>
+                        </div>
+
+                        <div>
+                            <div class="flex justify-between text-xs font-semibold mb-1">
+                                <span class="text-purple-800">Éric Zemmour (Reconquête) • Décrue post-pic</span>
+                                <span class="text-purple-800">~14,5 % <span class="text-slate-400 font-normal">(Final : 7,07 %)</span></span>
+                            </div>
+                            <div class="w-full bg-slate-100 rounded-full h-2">
+                                <div class="bg-purple-700 h-2 rounded-full" style="width: 41%"></div>
+                            </div>
+                        </div>
+
+                        <div>
+                            <div class="flex justify-between text-xs font-semibold mb-1">
+                                <span>Jean-Luc Mélenchon (LFI)</span>
+                                <span>~9,0 % <span class="text-slate-400 font-normal">(Final : 21,95 %)</span></span>
+                            </div>
+                            <div class="w-full bg-slate-100 rounded-full h-2">
+                                <div class="bg-red-600 h-2 rounded-full" style="width: 26%"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <p class="mt-4 pt-3 border-t border-slate-100 text-xs text-slate-600 leading-relaxed">
+                        <strong>Enseignement :</strong> En décembre 2021, deux candidats de droite (V. Pécresse et É. Zemmour) totalisaient ~33 % des intentions de vote, reléguant Marine Le Pen à 16 % et Jean-Luc Mélenchon à 9 %. Quatre mois plus tard, ces deux derniers accédaient au podium final (23,15 % et 21,95 %).
+                    </p>
+                </div>
+
+                <!-- Card: December 2026 -->
+                <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm">
+                    <div class="flex items-center justify-between border-b border-slate-100 pb-4 mb-4">
+                        <div>
+                            <span class="text-xs font-semibold text-frenchNavy uppercase tracking-wider">Baromètre Actuel</span>
+                            <h3 class="text-lg font-bold text-slate-900">Décembre 2026 (4 mois avant avril 2027)</h3>
+                        </div>
+                        <span class="px-3 py-1 rounded-lg bg-blue-50 text-frenchNavy border border-blue-100 text-xs font-bold">Cycle 2027</span>
+                    </div>
+
+                    <div class="space-y-3">
+                        <div>
+                            <div class="flex justify-between text-xs font-semibold mb-1">
+                                <span>Marine Le Pen (RN)</span>
+                                <span>~31,0 % <span class="text-slate-400 font-normal">(Socle stable)</span></span>
+                            </div>
+                            <div class="w-full bg-slate-100 rounded-full h-2">
+                                <div class="bg-blue-900 h-2 rounded-full" style="width: 88%"></div>
+                            </div>
+                        </div>
+
+                        <div>
+                            <div class="flex justify-between text-xs font-semibold mb-1">
+                                <span>Jean-Luc Mélenchon (LFI)</span>
+                                <span>~18,0 % <span class="text-slate-400 font-normal">(+3 pts depuis l'été)</span></span>
+                            </div>
+                            <div class="w-full bg-slate-100 rounded-full h-2">
+                                <div class="bg-red-600 h-2 rounded-full" style="width: 51%"></div>
+                            </div>
+                        </div>
+
+                        <div>
+                            <div class="flex justify-between text-xs font-semibold mb-1">
+                                <span class="text-amber-800">David Lisnard (Nouvelle Énergie) • Dynamique haussière</span>
+                                <span class="text-amber-800">~15,0 % <span class="text-slate-400 font-normal">(+10 pts depuis l'été)</span></span>
+                            </div>
+                            <div class="w-full bg-slate-100 rounded-full h-2">
+                                <div class="bg-amber-600 h-2 rounded-full" style="width: 43%"></div>
+                            </div>
+                        </div>
+
+                        <div>
+                            <div class="flex justify-between text-xs font-semibold mb-1">
+                                <span>Édouard Philippe (Horizons) &amp; Raphaël Glucksmann (PP/PS)</span>
+                                <span>~9,0 % chacun</span>
+                            </div>
+                            <div class="w-full bg-slate-100 rounded-full h-2">
+                                <div class="bg-teal-600 h-2 rounded-full" style="width: 26%"></div>
+                            </div>
+                        </div>
+
+                        <div>
+                            <div class="flex justify-between text-xs font-semibold mb-1">
+                                <span>Gabriel Attal (Ren.) &amp; Bruno Retailleau (LR)</span>
+                                <span>~6,0 % chacun</span>
+                            </div>
+                            <div class="w-full bg-slate-100 rounded-full h-2">
+                                <div class="bg-slate-500 h-2 rounded-full" style="width: 17%"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <p class="mt-4 pt-3 border-t border-slate-100 text-xs text-slate-600 leading-relaxed">
+                        <strong>Point de vigilance :</strong> À l'inverse de décembre 2021, Marine Le Pen conserve en décembre 2026 un socle élevé (~31 %). En revanche, le bloc central et la droite classique (D. Lisnard 15 %, É. Philippe 9 %, G. Attal 6 %, B. Retailleau 6 %) connaissent une forte recomposition interne.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Explicit Source Attribution Footer & Methodology Note -->
+    <footer class="bg-slate-900 text-slate-300 border-t border-slate-800 mt-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 pb-8 border-b border-slate-800">
+                <div class="lg:col-span-2 space-y-3">
+                    <div class="flex items-center space-x-2">
+                        <span class="w-2.5 h-2.5 rounded-full bg-frenchRed"></span>
+                        <h4 class="text-sm font-bold uppercase tracking-wider text-white">Note méthodologique &amp; Marges d'erreur</h4>
+                    </div>
+                    <p class="text-xs text-slate-400 leading-relaxed">
+                        Les courbes présentées sur cette page agrègent les moyennes mensuelles d'intentions de vote au premier tour issues des enquêtes publiées auprès d'échantillons représentatifs de la population française inscrite sur les listes électorales (méthode des quotas). Conformément aux notices de la Commission des sondages, un sondage constitue une photographie à un instant donné et non une prédiction : les marges d'erreur se situent généralement entre ±1,4 et ±3,1 points selon la taille de l'échantillon et le niveau testé.
+                    </p>
+                    <p class="text-xs text-slate-400 leading-relaxed">
+                        <strong>Sources citées :</strong> Instituts <em>Ipsos</em>, <em>Odoxa</em> (notamment l'enquête de décembre 2026 testant les hypothèses de 1er et 2nd tour), <em>Elabe</em> (notamment l'enquête post-congrès LR de décembre 2021), <em>Ifop-Fiducial</em>, <em>Toluna-Harris Interactive</em>, ainsi que les agrégateurs publics <em>Sondax / data.gouv.fr</em> et les résultats officiels du premier tour de l'élection présidentielle du 10 avril 2022 publiés par le <em>Ministère de l'Intérieur</em>.
+                    </p>
+                </div>
+
+                <div class="bg-slate-800/60 rounded-xl p-5 border border-slate-700/70 space-y-2.5">
+                    <h4 class="text-xs font-bold uppercase tracking-wider text-white">Repères clés de lecture</h4>
+                    <ul class="text-xs text-slate-400 space-y-2">
+                        <li class="flex items-start space-x-2">
+                            <span class="text-amber-400 font-bold">•</span>
+                            <span><strong>Lignes pleines épaisses :</strong> Trajectoires à forte volatilité (« fusées » ou reflux rapides).</span>
+                        </li>
+                        <li class="flex items-start space-x-2">
+                            <span class="text-slate-400 font-bold">•</span>
+                            <span><strong>Lignes standard :</strong> Candidatures à évolution graduelle ou socle consolidé.</span>
+                        </li>
+                        <li class="flex items-start space-x-2">
+                            <span class="text-blue-400 font-bold">•</span>
+                            <span><strong>Dernier point (Graphique B) :</strong> Suffrages exprimés officiels du 10 avril 2022.</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="pt-6 flex flex-col sm:flex-row items-center justify-between text-xs text-slate-500 gap-3">
+                <div>© 2026 Élysée2027.eu • Observatoire indépendant des données électorales</div>
+                <div>Données arrêtées au 9 décembre 2026</div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Application Logic & Chart.js Configuration -->
+    <script>
+        // --- 1. DATA DEFINITIONS ---
+        const labels2027 = ['Juin 2026', 'Juil. 2026', 'Août 2026', 'Sept. 2026', 'Oct. 2026', 'Nov. 2026', 'Déc. 2026'];
+        const candidates2027 = [
+            {
+                id: 'lepen27',
+                label: 'Marine Le Pen (RN)',
+                shortLabel: 'M. Le Pen',
+                data: [30.0, 30.5, 31.0, 31.0, 31.5, 31.0, 31.0],
+                color: '#0F2C59',
+                isMeteor: false,
+                visible: true
+            },
+            {
+                id: 'melenchon27',
+                label: 'Jean-Luc Mélenchon (LFI)',
+                shortLabel: 'J.-L. Mélenchon',
+                data: [15.0, 15.0, 15.5, 16.0, 16.5, 17.5, 18.0],
+                color: '#DC2626',
+                isMeteor: false,
+                visible: true
+            },
+            {
+                id: 'lisnard27',
+                label: 'David Lisnard (Nouv. Énergie) 🚀',
+                shortLabel: 'D. Lisnard 🚀',
+                data: [5.0, 5.5, 6.0, 7.5, 9.0, 12.0, 15.0],
+                color: '#D97706', // Vibrant Amber/Gold for the 2026 meteor
+                isMeteor: true,
+                visible: true
+            },
+            {
+                id: 'philippe27',
+                label: 'Édouard Philippe (Horizons)',
+                shortLabel: 'É. Philippe',
+                data: [17.0, 16.5, 15.5, 14.0, 12.0, 10.0, 9.0],
+                color: '#0D9488',
+                isMeteor: false,
+                visible: true
+            },
+            {
+                id: 'glucksmann27',
+                label: 'Raphaël Glucksmann (PP/PS)',
+                shortLabel: 'R. Glucksmann',
+                data: [10.0, 10.0, 9.8, 9.5, 9.5, 9.0, 9.0],
+                color: '#EC4899',
+                isMeteor: false,
+                visible: true
+            },
+            {
+                id: 'attal27',
+                label: 'Gabriel Attal (Renaissance)',
+                shortLabel: 'G. Attal',
+                data: [9.0, 8.5, 8.0, 7.5, 7.0, 6.5, 6.0],
+                color: '#2563EB',
+                isMeteor: false,
+                visible: true
+            },
+            {
+                id: 'retailleau27',
+                label: 'Bruno Retailleau (LR)',
+                shortLabel: 'B. Retailleau',
+                data: [8.0, 8.0, 7.5, 7.5, 7.0, 6.5, 6.0],
+                color: '#475569',
+                isMeteor: false,
+                visible: true
+            },
+            {
+                id: 'zemmour27',
+                label: 'Éric Zemmour (Reconquête)',
+                shortLabel: 'É. Zemmour',
+                data: [5.0, 5.0, 4.8, 4.5, 4.5, 4.0, 4.0],
+                color: '#7C3AED',
+                isMeteor: false,
+                visible: true
+            }
+        ];
+
+        const labels2022 = ['Sept. 2021', 'Oct. 2021', 'Nov. 2021', 'Déc. 2021', 'Janv. 2022', 'Févr. 2022', 'Mars 2022', '10 Avr. 2022 (Réel)'];
+        const candidates2022 = [
+            {
+                id: 'macron22',
+                label: 'Emmanuel Macron (LREM)',
+                shortLabel: 'E. Macron',
+                data: [24.0, 23.5, 23.0, 24.0, 24.5, 25.5, 28.0, 27.85],
+                color: '#F59E0B',
+                isMeteor: false,
+                visible: true
+            },
+            {
+                id: 'lepen22',
+                label: 'Marine Le Pen (RN)',
+                shortLabel: 'M. Le Pen',
+                data: [18.0, 16.0, 15.0, 16.0, 17.0, 17.5, 21.0, 23.15],
+                color: '#0F2C59',
+                isMeteor: false,
+                visible: true
+            },
+            {
+                id: 'melenchon22',
+                label: 'Jean-Luc Mélenchon (LFI)',
+                shortLabel: 'J.-L. Mélenchon',
+                data: [8.5, 8.5, 9.0, 9.0, 10.0, 11.5, 15.5, 21.95],
+                color: '#DC2626',
+                isMeteor: false,
+                visible: true
+            },
+            {
+                id: 'zemmour22',
+                label: 'Éric Zemmour (Reconquête) 🚀',
+                shortLabel: 'É. Zemmour 🚀',
+                data: [7.0, 13.5, 17.0, 14.5, 13.0, 13.5, 10.5, 7.07],
+                color: '#7C3AED', // Purple for Zemmour meteor
+                isMeteor: true,
+                visible: true
+            },
+            {
+                id: 'pecresse22',
+                label: 'Valérie Pécresse (LR) 🚀',
+                shortLabel: 'V. Pécresse 🚀',
+                data: [10.0, 10.5, 11.0, 19.5, 16.5, 14.0, 10.0, 4.78],
+                color: '#0284C7', // Sky Blue for Pécresse meteor
+                isMeteor: true,
+                visible: true
+            },
+            {
+                id: 'jadot22',
+                label: 'Yannick Jadot (EELV)',
+                shortLabel: 'Y. Jadot',
+                data: [8.0, 8.0, 7.5, 7.0, 6.5, 5.5, 5.5, 4.63],
+                color: '#16A34A',
+                isMeteor: false,
+                visible: true
+            }
+        ];
+
+        // Global UI State
+        let meteorHighlightActive = false;
+        let currentLang = 'FR';
+        let chartInstance2027 = null;
+        let chartInstance2022 = null;
+
+        // --- 2. HELPER FUNCTIONS FOR STYLING DATASETS ---
+        function hexToRgba(hex, alpha) {
+            const r = parseInt(hex.slice(1, 3), 16);
+            const g = parseInt(hex.slice(3, 5), 16);
+            const b = parseInt(hex.slice(5, 7), 16);
+            return `rgba(${r}, ${g}, ${b}, ${alpha})`;
+        }
+
+        function buildDatasets(candidatesList) {
+            return candidatesList.map(c => {
+                const isDimmed = meteorHighlightActive && !c.isMeteor;
+                const isEmphasized = meteorHighlightActive && c.isMeteor;
+
+                return {
+                    label: c.label,
+                    data: c.data,
+                    borderColor: isDimmed ? hexToRgba(c.color, 0.18) : c.color,
+                    backgroundColor: isDimmed ? hexToRgba(c.color, 0.05) : hexToRgba(c.color, 0.12),
+                    borderWidth: isEmphasized ? 4 : (c.isMeteor ? 3 : (isDimmed ? 1.5 : 2.3)),
+                    borderDash: isDimmed ? [4, 4] : [],
+                    pointRadius: isEmphasized ? 5 : (isDimmed ? 2 : 3.5),
+                    pointHoverRadius: 7,
+                    pointBackgroundColor: isDimmed ? hexToRgba(c.color, 0.25) : c.color,
+                    pointBorderColor: '#FFFFFF',
+                    pointBorderWidth: 1.5,
+                    tension: 0.32,
+                    hidden: !c.visible,
+                    order: c.isMeteor ? 1 : 2
+                };
+            });
+        }
+
+        function getCommonChartOptions(is2022) {
+            return {
+                responsive: true,
+                maintainAspectRatio: false,
+                interaction: {
+                    mode: 'index',
+                    intersect: false,
+                },
+                plugins: {
+                    legend: {
+                        display: false // Replaced by clean custom interactive pills above each chart
+                    },
+                    tooltip: {
+                        backgroundColor: 'rgba(15, 23, 42, 0.95)',
+                        titleFont: { family: 'Inter', size: 13, weight: 'bold' },
+                        bodyFont: { family: 'Inter', size: 12 },
+                        padding: 12,
+                        cornerRadius: 10,
+                        itemSort: (a, b) => b.parsed.y - a.parsed.y,
+                        callbacks: {
+                            label: function(context) {
+                                const val = context.parsed.y;
+                                const suffix = (is2022 && context.dataIndex === 7) ? '% (Résultat officiel)' : '%';
+                                return ` ${context.dataset.label} : ${val.toFixed(val % 1 === 0 ? 0 : 2)}${suffix}`;
+                            }
+                        }
+                    }
+                },
+                scales: {
+                    y: {
+                        min: 0,
+                        max: 35,
+                        ticks: {
+                            stepSize: 5,
+                            font: { family: 'Inter', size: 11 },
+                            color: '#64748B',
+                            callback: value => value + '%'
+                        },
+                        grid: {
+                            color: '#F1F5F9',
+                            drawBorder: false
+                        }
+                    },
+                    x: {
+                        ticks: {
+                            font: { family: 'Inter', size: 11, weight: '500' },
+                            color: '#475569',
+                            maxRotation: 35,
+                            minRotation: 0
+                        },
+                        grid: {
+                            display: false
+                        }
+                    }
+                }
+            };
+        }
+
+        // --- 3. RENDER PILLS & CHARTS ---
+        function renderPills(containerId, candidatesList, chartGetter) {
+            const container = document.getElementById(containerId);
+            container.innerHTML = '';
+
+            candidatesList.forEach((cand, idx) => {
+                const btn = document.createElement('button');
+                btn.type = 'button';
+                const activeClasses = cand.visible
+                    ? 'bg-white text-slate-800 border-slate-300 shadow-2xs'
+                    : 'bg-slate-100 text-slate-400 border-transparent opacity-60 line-through';
+
+                const meteorRing = (meteorHighlightActive && cand.isMeteor && cand.visible)
+                    ? 'ring-2 ring-amber-400 border-amber-400 font-bold'
+                    : '';
+
+                btn.className = `pill-btn inline-flex items-center space-x-1.5 px-2.5 py-1 rounded-full text-xs font-medium border cursor-pointer ${activeClasses} ${meteorRing}`;
+                btn.innerHTML = `
+                    <span class="w-2.5 h-2.5 rounded-full shrink-0" style="background-color: ${cand.color}"></span>
+                    <span>${cand.shortLabel}</span>
+                `;
+
+                btn.addEventListener('click', () => {
+                    cand.visible = !cand.visible;
+                    updateAll();
+                });
+
+                container.appendChild(btn);
+            });
+        }
+
+        function initCharts() {
+            const ctx27 = document.getElementById('chart2027').getContext('2d');
+            chartInstance2027 = new Chart(ctx27, {
+                type: 'line',
+                data: {
+                    labels: labels2027,
+                    datasets: buildDatasets(candidates2027)
+                },
+                options: getCommonChartOptions(false)
+            });
+
+            const ctx22 = document.getElementById('chart2022').getContext('2d');
+            chartInstance2022 = new Chart(ctx22, {
+                type: 'line',
+                data: {
+                    labels: labels2022,
+                    datasets: buildDatasets(candidates2022)
+                },
+                options: getCommonChartOptions(true)
+            });
+
+            renderPills('pills2027', candidates2027, () => chartInstance2027);
+            renderPills('pills2022', candidates2022, () => chartInstance2022);
+        }
+
+        function updateAll() {
+            if (chartInstance2027) {
+                chartInstance2027.data.datasets = buildDatasets(candidates2027);
+                chartInstance2027.update();
+            }
+            if (chartInstance2022) {
+                chartInstance2022.data.datasets = buildDatasets(candidates2022);
+                chartInstance2022.update();
+            }
+            renderPills('pills2027', candidates2027, () => chartInstance2027);
+            renderPills('pills2022', candidates2022, () => chartInstance2022);
+
+            // Update Meteor Toggle Button appearance
+            const toggleBtn = document.getElementById('toggleMeteorBtn');
+            const toggleText = document.getElementById('toggleMeteorText');
+            if (meteorHighlightActive) {
+                toggleBtn.classList.remove('bg-frenchNavy', 'hover:bg-blue-900');
+                toggleBtn.classList.add('bg-amber-600', 'hover:bg-amber-700');
+                toggleText.textContent = currentLang === 'FR'
+                    ? 'Mode « Fusées » activé (Cliquer pour quitter)'
+                    : '« Meteor » Mode Active (Click to exit)';
+            } else {
+                toggleBtn.classList.remove('bg-amber-600', 'hover:bg-amber-700');
+                toggleBtn.classList.add('bg-frenchNavy', 'hover:bg-blue-900');
+                toggleText.textContent = currentLang === 'FR'
+                    ? 'Isoler les « fusées » électorales'
+                    : 'Highlight « Meteor » Trajectories';
+            }
+        }
+
+        // --- 4. MILESTONE & BUTTON INTERACTIONS ---
+        document.getElementById('toggleMeteorBtn').addEventListener('click', () => {
+            meteorHighlightActive = !meteorHighlightActive;
+            // Ensure all candidates are unhidden when toggling highlight so the contrast is clear
+            if (meteorHighlightActive) {
+                candidates2027.forEach(c => c.visible = true);
+                candidates2022.forEach(c => c.visible = true);
+            }
+            updateAll();
+        });
+
+        document.getElementById('resetChartsBtn').addEventListener('click', () => {
+            meteorHighlightActive = false;
+            candidates2027.forEach(c => c.visible = true);
+            candidates2022.forEach(c => c.visible = true);
+            updateAll();
+        });
+
+        function focusMilestone(key) {
+            meteorHighlightActive = false;
+            if (key === 'zemmour2021') {
+                candidates2022.forEach(c => c.visible = ['zemmour22', 'lepen22', 'macron22'].includes(c.id));
+                document.getElementById('chart2022').scrollIntoView({ behavior: 'smooth', block: 'center' });
+            } else if (key === 'pecresse2021') {
+                candidates2022.forEach(c => c.visible = ['pecresse22', 'macron22', 'lepen22'].includes(c.id));
+                document.getElementById('chart2022').scrollIntoView({ behavior: 'smooth', block: 'center' });
+            } else if (key === 'melenchon2022') {
+                candidates2022.forEach(c => c.visible = ['melenchon22', 'jadot22', 'macron22', 'lepen22'].includes(c.id));
+                document.getElementById('chart2022').scrollIntoView({ behavior: 'smooth', block: 'center' });
+            } else if (key === 'lisnard2026') {
+                candidates2027.forEach(c => c.visible = ['lisnard27', 'philippe27', 'retailleau27', 'lepen27'].includes(c.id));
+                document.getElementById('chart2027').scrollIntoView({ behavior: 'smooth', block: 'center' });
+            }
+            updateAll();
+        }
+
+        // --- 5. BILINGUAL SWITCHER (FR / EN) ---
+        const i18nDict = {
+            FR: {
+                kicker: 'Dossier Spécial • Volatilité Électorale',
+                heroTitle: 'Évolution des sondages : 2027 vs 2022 — La dynamique des « fusées » électorales',
+                heroSubtitle: "Alors que les enquêtes d'opinion publiées entre juin et décembre 2026 (Ipsos, Odoxa, Elabe, Ifop, Toluna-Harris Interactive) enregistrent une progression rapide de David Lisnard parallèlement au recul d'Édouard Philippe, la comparaison avec le cycle 2021–2022 rappelle combien les percées soudaines peuvent être spectaculaires — et réversibles — à quatre mois du premier tour.",
+                modeTitle: 'Mode d\'analyse : Trajectoires « Météores »',
+                modeDesc: 'Mettez en relief les ascensions fulgurantes et reflux rapides (D. Lisnard en 2026 ; É. Zemmour & V. Pécresse en 2021–2022) face aux socles plus stables.',
+                btnHighlight: 'Isoler les « fusées » électorales',
+                btnReset: 'Tout afficher',
+                chartATitle: 'Présidentielle 2027 — Dynamique récente (Juin – Décembre 2026)',
+                chartASub: 'Agrégation des intentions de vote au 1er tour (Ipsos, Odoxa, Elabe, Ifop, Toluna-Harris Interactive).',
+                chartBTitle: 'Présidentielle 2022 — Le précédent historique (Sept. 2021 – Avril 2022)',
+                chartBSub: "De la poussée d'Éric Zemmour (automne 2021) au pic post-congrès de Valérie Pécresse (déc. 2021), jusqu'au verdict du 10 avril 2022.",
+                milestonesTitle: 'Anatomie des « bulles » et consolidations électorales',
+                decCompareTitle: 'Même stade de la campagne : Décembre 2021 vs Décembre 2026'
+            },
+            EN: {
+                kicker: 'Special Report • Electoral Volatility',
+                heroTitle: 'Polling Evolution: 2027 vs 2022 — The Dynamics of Electoral "Rockets"',
+                heroSubtitle: 'While polls published between June and December 2026 (Ipsos, Odoxa, Elabe, Ifop, Toluna-Harris Interactive) show a rapid rise for David Lisnard alongside a decline for Édouard Philippe, comparing this to the 2021–2022 cycle highlights how sudden surges can appear quickly—and fade—four months before the first round.',
+                modeTitle: 'Analysis Mode: "Meteor" Trajectories',
+                modeDesc: 'Highlight rapid surges and reversals (D. Lisnard in 2026; É. Zemmour & V. Pécresse in 2021–2022) against steadier polling bases.',
+                btnHighlight: 'Highlight « Meteor » Trajectories',
+                btnReset: 'Show All',
+                chartATitle: '2027 Presidential Race — Recent Dynamics (June – December 2026)',
+                chartASub: 'Monthly 1st-round polling averages (Ipsos, Odoxa, Elabe, Ifop, Toluna-Harris Interactive).',
+                chartBTitle: '2022 Presidential Race — Historical Precedent (Sept. 2021 – April 2022)',
+                chartBSub: 'From Éric Zemmour’s autumn 2021 surge to Valérie Pécresse’s Dec. 2021 post-congress peak, through the April 10, 2022 vote.',
+                milestonesTitle: 'Anatomy of Electoral Bubbles & Late Consolidations',
+                decCompareTitle: 'Same Campaign Stage: December 2021 vs December 2026'
+            }
+        };
+
+        document.getElementById('langToggleBtn').addEventListener('click', () => {
+            currentLang = currentLang === 'FR' ? 'EN' : 'FR';
+            document.documentElement.lang = currentLang.toLowerCase();
+            const dict = i18nDict[currentLang];
+            document.querySelectorAll('[data-i18n]').forEach(el => {
+                const key = el.getAttribute('data-i18n');
+                if (dict[key]) {
+                    el.textContent = dict[key];
+                }
+            });
+            updateAll();
+        });
+
+        // Initialize on window load
+        window.addEventListener('DOMContentLoaded', initCharts);
+    </script>
+</body>
+</html>
