@@ -129,7 +129,7 @@ ${JSON.stringify(currentData, null, 2)}
 
   text = text.replace(/^```json\s*/i, '').replace(/```\s*$/i, '').trim();
 
-  const parsed = JSON.parse(text);
+  
   const updated = parsed.updatedJson;
 
   const requiredKeys = [
