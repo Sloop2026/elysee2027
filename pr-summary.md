@@ -1,4 +1,5 @@
-- **News Updates (Dec 8–9, 2026)**: Added reports covering VoxPublic and civil society associations forming a common front against the far right (Dec 9), Bruno Retailleau's call for center-right unification (Dec 8), Prime Minister Sébastien Lecornu's 49.3 trigger on the Social Security budget (Dec 8), and the Odoxa runoff survey showing David Lisnard defeating Marine Le Pen (Dec 8).
-- **Polling & Runoffs**: Maintained full synchronization with the Odoxa runoff poll (Lisnard 53% vs. Le Pen 47%, published Dec 8, 2026) and Toluna Harris Interactive Vague 11 (fieldwork Dec 2–3, published Dec 7, 2026).
-- **Fact-Checks**: Added contextual verification for claims surrounding David Lisnard's runoff lead versus first-round qualification hurdles.
-- **Metadata**: Updated system timestamp to December 9, 2026 (2026-12-09).
+- **Institutes**: Added Odoxa statutory entry (`odoxa`, fieldwork Dec 2–3, published Dec 8, 2026, sample size 1,302) to comply with French Law of 19 July 1977.
+- **News**: Updated with December 8–9, 2026 developments, including the Odoxa runoff poll showing David Lisnard defeating Marine Le Pen (53%–47%), Bruno Retailleau's call for accelerated center-right unity, Prime Minister Sébastien Lecornu triggering Article 49.3 on the Social Security budget, and VoxPublic's civil society coalition launch against the far-right.
+- **Runoffs & Scenarios**: Updated to integrate Odoxa's December 8 survey data showing David Lisnard leading Marine Le Pen in head-to-head testing.
+- **Fact-Checks**: Added context analysis regarding the interpretation of second-round runoff leads versus first-round qualification uncertainty for David Lisnard.
+- **Meta**: Updated `lastUpdated` to `2026-12-09` and display dates to December 9, 2026.
