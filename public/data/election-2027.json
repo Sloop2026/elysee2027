@@ -100,6 +100,13 @@
       "datesEn": "Dec 2–3, 2026 (Published Dec 7, 2026)",
       "datesFr": "2–3 déc. 2026 (Publié le 7 déc. 2026)",
       "sample": 2103
+    },
+    {
+      "id": "odoxa",
+      "name": "Odoxa",
+      "datesEn": "Dec 2–3, 2026 (Published Dec 8, 2026)",
+      "datesFr": "2–3 déc. 2026 (Publié le 8 déc. 2026)",
+      "sample": 1302
     }
   ],
   "scenarios": [
