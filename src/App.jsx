@@ -510,9 +510,11 @@ export default function App() {
         : 'Comparer avec la dynamique de 2021–2022 (Zemmour, Pécresse vs Lisnard) →'}
     </span>
   </button>
-</div>
+        </div>
 
-      <div className="space-y-6">
+        {/* TAB 1: POLLS & SCENARIOS */}
+        {activeTab === 'polls' && (
+          <div className="space-y-6">
             {/* Multi-Scenario Simulator */}
             <section className="bg-white rounded-xl border border-slate-200 p-5 shadow-sm">
               <div className="flex flex-wrap items-center justify-between gap-2 mb-4">
