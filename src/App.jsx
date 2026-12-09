@@ -148,7 +148,7 @@ export default function App() {
     { id: 'roadmap', icon: Calendar, labelEn: 'Road to the Élysée', labelFr: 'Route vers l’Élysée' },
     { id: 'news', icon: Newspaper, labelEn: 'News & fact-check', labelFr: 'Actus & Fact-Check' },
     { id: 'evolution', icon: TrendingUp, labelEn: 'Polling Trends (2027 vs 2022)', labelFr: 'Évolution (2027 vs 2022)' },
- },
+
 
   ];
 
