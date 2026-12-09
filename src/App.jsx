@@ -1,3 +1,5 @@
+import PollingEvolutionTab from './components/PollingEvolutionTab';
+
 import React, { useState, useEffect } from 'react';
 
 import {
@@ -145,6 +147,8 @@ export default function App() {
     { id: 'comparator', icon: Scale, labelEn: 'Policy comparator', labelFr: 'Comparateur' },
     { id: 'roadmap', icon: Calendar, labelEn: 'Road to the Élysée', labelFr: 'Route vers l’Élysée' },
     { id: 'news', icon: Newspaper, labelEn: 'News & fact-check', labelFr: 'Actus & Fact-Check' },
+    { id: 'evolution', labelEn: 'Polling Trends (2027 vs 2022)', labelFr: 'Évolution (2027 vs 2022)' },
+
   ];
 
   const dynamicIcons = {
@@ -483,9 +487,32 @@ export default function App() {
           </div>
         )}
 
+                {/* TAB: 2027 VS 2022 POLLING EVOLUTION */}
+        {activeTab === 'evolution' && (
+  <PollingEvolutionTab lang={isEn ? 'en' : 'fr'} data={data} />
+)}
+
+
         {/* TAB 1: POLLS & SCENARIOS */}
         {activeTab === 'polls' && (
-          <div className="space-y-6">
+          <div className="flex justify-end pt-2">
+  <button
+    type="button"
+    onClick={() => {
+      setActiveTab('evolution');
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }}
+    className="inline-flex items-center gap-2 text-xs sm:text-sm font-semibold text-[#002395] hover:text-blue-900 bg-blue-50 hover:bg-blue-100 px-4 py-2 rounded-xl border border-blue-200 transition cursor-pointer"
+  >
+    <span>
+      {isEn
+        ? 'Compare with 2021–2022 trajectory dynamics (Zemmour, Pécresse vs Lisnard) →'
+        : 'Comparer avec la dynamique de 2021–2022 (Zemmour, Pécresse vs Lisnard) →'}
+    </span>
+  </button>
+</div>
+
+      <div className="space-y-6">
             {/* Multi-Scenario Simulator */}
             <section className="bg-white rounded-xl border border-slate-200 p-5 shadow-sm">
               <div className="flex flex-wrap items-center justify-between gap-2 mb-4">
@@ -514,6 +541,8 @@ export default function App() {
                         ? 'border-blue-600 bg-blue-50/70 text-blue-950 font-semibold shadow-sm'
                         : 'border-slate-200 hover:border-slate-300 text-slate-700'
                     }`}
+
+                    
                   >
                     {isEn ? sc.titleEn : sc.titleFr}
                   </button>
