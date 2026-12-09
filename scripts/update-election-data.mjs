@@ -80,7 +80,7 @@ ${JSON.stringify(currentData, null, 2)}
   const model = 'gemini-3.5-flash-lite';
   const apiUrl = `https://${host}/v1beta/models/${model}:generateContent?key=${API_KEY}`;
 
-  const response = await fetch(apiUrl, {
+    const response = await fetch(apiUrl, {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
     body: JSON.stringify({
@@ -88,6 +88,7 @@ ${JSON.stringify(currentData, null, 2)}
       tools: [{ google_search: {} }],
       generationConfig: {
         temperature: 0.1,
+        maxOutputTokens: 32768,
         thinkingConfig: {
           thinkingLevel: 'HIGH',
         },
@@ -104,6 +105,26 @@ ${JSON.stringify(currentData, null, 2)}
   let text = result?.candidates?.[0]?.content?.parts?.[0]?.text;
   if (!text) {
     throw new Error('Empty response from Gemini API.');
+  }
+
+  text = text.replace(/^```json\s*/i, '').replace(/```\s*$/i, '').trim();
+
+  let parsed;
+  try {
+    parsed = JSON.parse(text);
+  } catch (parseErr) {
+    const lines = text.split('\n');
+    const start = Math.max(0, 535);
+    const end = Math.min(lines.length, 548);
+    console.error('JSON parse failed. Total response length:', text.length);
+    console.error(
+      'Lines around error:\n' +
+        lines
+          .slice(start, end)
+          .map((l, idx) => `${start + idx + 1}: ${l}`)
+          .join('\n')
+    );
+    throw parseErr;
   }
 
   text = text.replace(/^```json\s*/i, '').replace(/```\s*$/i, '').trim();
