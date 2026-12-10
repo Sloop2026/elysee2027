@@ -1,8 +1,8 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-09",
-    "displayDateEn": "December 9, 2026",
-    "displayDateFr": "9 décembre 2026",
+    "lastUpdated": "2026-12-10",
+    "displayDateEn": "December 10, 2026",
+    "displayDateFr": "10 décembre 2026",
     "electionRound1": "2027-04-18",
     "electionRound2": "2027-05-02",
     "sources": [
@@ -16,12 +16,12 @@
     ]
   },
   "overview": {
-    "headlineEn": "David Lisnard leads Marine Le Pen 53% to 47% in Odoxa runoff poll as center-right weighs unity ahead of January debate",
-    "headlineFr": "David Lisnard l'emporte 53 % à 47 % face à Marine Le Pen au second tour selon Odoxa, sur fond de quête d'union à droite",
-    "leadParagraph1En": "Following the Odoxa survey published on December 8, 2026, David Lisnard defeats Marine Le Pen 53% to 47% in a second-round runoff, marking the first time the far-right frontrunner is beaten in a runoff test since March 2026 while maintaining her first-round lead at 30%–33%.",
-    "leadParagraph1Fr": "Selon l'enquête Odoxa publiée le 8 décembre 2026, David Lisnard l'emporte 53 % à 47 % face à Marine Le Pen au second tour, marquant la première défaite de la favorite d'extrême droite dans un test de second tour depuis mars 2026, tandis qu'elle conserve la tête au premier tour (30 %–33 %).",
-    "leadParagraph2En": "As civil society groups mobilize and center-right figures like Bruno Retailleau urge unification, Cannes mayor David Lisnard consolidates his momentum at 16%–18% in first-round testing, remaining in a tight qualification battle with Jean-Luc Mélenchon (17%–19%).",
-    "leadParagraph2Fr": "Alors que la société civile se mobilise et que des figures de droite comme Bruno Retailleau appellent à l'union, le maire de Cannes David Lisnard consolide sa dynamique à 16 %–18 % au premier tour, engagé dans un duel serré avec Jean-Luc Mélenchon (17 %–19 %) pour la deuxième place.",
+    "headlineEn": "David Lisnard faces primetime scrutiny on France 2 as Les Écologistes vote on LFI pact amid historic Odoxa runoff poll",
+    "headlineFr": "David Lisnard testé en prime time sur France 2 alors que Les Écologistes votent sur l'accord LFI sur fond de sondage Odoxa",
+    "leadParagraph1En": "As Les Écologistes open their internal membership vote on the LFI coalition pact (December 10–13, 2026), Cannes mayor David Lisnard faces a high-stakes national hearing on France 2's 'L'Heure de vérité' following his breakthrough Odoxa runoff poll showing him defeating Marine Le Pen 53% to 47%.",
+    "leadParagraph1Fr": "Alors que Les Écologistes ouvrent leur vote interne sur l'accord de coalition avec LFI (10–13 décembre 2026), le maire de Cannes David Lisnard passe l'épreuve de 'L'Heure de vérité' sur France 2 après son score marquant dans le sondage Odoxa le donnant vainqueur face à Marine Le Pen (53 % à 47 %)",
+    "leadParagraph2En": "With first-round polling showing Le Pen leading at 30%–33% and Lisnard locked in a tight qualification battle with Jean-Luc Mélenchon (17%–19%), center-right and left-wing factions face decisive realignment pressures ahead of January.",
+    "leadParagraph2Fr": "Alors que les intentions de vote du premier tour placent Le Pen en tête (30 %–33 %) et Lisnard au coude-à-coude avec Jean-Luc Mélenchon (17 %–19 %) pour la deuxième place, les blocs de droite et de gauche font face à des pressions de recomposition décisives avant janvier.",
     "kpis": [
       {
         "labelEn": "1st-round frontrunner (Marine Le Pen)",
@@ -114,8 +114,8 @@
       "id": "fragmented",
       "titleEn": "Current Race (LFI–Écologistes Pact, Split Right)",
       "titleFr": "Configuration Actuelle (Accord LFI–Écologistes, Droite Divisée)",
-      "descEn": "Reflects Marine Tondelier's Nov 30 withdrawal to back Jean-Luc Mélenchon (pending Dec 10–13 Green member vote) and Toluna Harris Interactive Vague 11 polling (fieldwork Dec 2–3, published Dec 7, 2026, sample 2,103).",
-      "descFr": "Intègre le retrait de Marine Tondelier le 30 nov. au profit de Jean-Luc Mélenchon (soumis au vote des militants du 10 au 13 déc.) et le sondage Toluna Harris Interactive Vague 11 (terrain 2–3 déc., publié le 7 déc. 2026, échantillon 2 103).",
+      "descEn": "Reflects Marine Tondelier's Nov 30 withdrawal to back Jean-Luc Mélenchon (member vote Dec 10–13) and Toluna Harris Interactive Vague 11 polling (fieldwork Dec 2–3, published Dec 7, 2026, sample 2,103).",
+      "descFr": "Intègre le retrait de Marine Tondelier le 30 nov. au profit de Jean-Luc Mélenchon (vote des militants du 10 au 13 déc.) et le sondage Toluna Harris Interactive Vague 11 (terrain 2–3 déc., publié le 7 déc. 2026, échantillon 2 103).",
       "bars": [
         {
           "id": "lepen",
@@ -783,7 +783,7 @@
       "y": -68,
       "color": "#16a34a",
       "pollAvg": "Withdrawn (Endorsed Mélenchon)",
-      "statusEn": "WITHDRAWN (Nov 30, 2026) — Endorsed Jean-Luc Mélenchon (Pending Dec 10–13 Member Vote)",
+      "statusEn": "WITHDRAWN (Nov 30, 2026) — Endorsed Jean-Luc Mélenchon (Member Vote Dec 10–13)",
       "statusFr": "RETRAIT (30 nov. 2026) — Soutient Jean-Luc Mélenchon (vote des adhérents du 10 au 13 déc.)",
       "bioEn": "National secretary of Les Écologistes who announced on November 30, 2026 the withdrawal of her presidential bid to campaign for Jean-Luc Mélenchon under a joint programmatic and legislative pact (95 constituencies reserved for Greens), subject to party member ratification on December 10–13.",
       "bioFr": "Secrétaire nationale des Écologistes ayant annoncé le 30 novembre 2026 le retrait de sa candidature au profit de Jean-Luc Mélenchon dans le cadre d'un accord programmatique et législatif (95 circonscriptions réservées), soumis au vote des adhérents du 10 au 13 décembre.",
@@ -801,6 +801,26 @@
   ],
   "news": [
     {
+      "id": "n_dec10_lisnard_heure",
+      "dateEn": "Dec 10, 2026",
+      "dateFr": "10 déc. 2026",
+      "source": "France 2 / L'Heure de vérité",
+      "titleEn": "David Lisnard faces primetime scrutiny on France 2 to present his presidential platform",
+      "titleFr": "David Lisnard passe l'épreuve de 'L'Heure de vérité' sur France 2 pour détailler son projet présidentiel",
+      "summaryEn": "On December 10, 2026, David Lisnard is the featured guest on a special primetime edition of 'L'Heure de vérité' presented by Caroline Roux on France 2, where he faces rigorous questioning from journalists and editorialists on his economic liberalism and welfare proposals.",
+      "summaryFr": "Le 10 décembre 2026, David Lisnard est l'invité d'une émission spéciale de 'L'Heure de vérité' présentée par Caroline Roux sur France 2, l'occasion de confronter son libéralisme économique et ses propositions aux questions d'éditorialistes."
+    },
+    {
+      "id": "n_dec10_ecologistes_vote",
+      "dateEn": "Dec 10, 2026",
+      "dateFr": "10 déc. 2026",
+      "source": "Les Écologistes / AFP",
+      "titleEn": "Les Écologistes open electronic membership vote on LFI coalition agreement",
+      "titleFr": "Les Écologistes ouvrent le vote électronique des adhérents sur l'accord de coalition avec LFI",
+      "summaryEn": "Running from December 10 to 13, 2026, electronic voting opens for members of Les Écologistes to ratify or reject the historic coalition and legislative pact negotiated with La France insoumise.",
+      "summaryFr": "Du 10 au 13 décembre 2026, les adhérents du parti Les Écologistes sont appelés à voter par voie électronique pour valider ou rejeter l'accord de coalition et le pacte législatif conclus avec La France insoumise."
+    },
+    {
       "id": "n_dec9_voxpublic",
       "dateEn": "Dec 9, 2026",
       "dateFr": "9 déc. 2026",
@@ -809,6 +829,16 @@
       "titleFr": "20 associations de la société civile font front commun contre l'extrême droite à l'approche de la présidentielle",
       "summaryEn": "On December 9, 2026, 20 civil society organizations gathered at the initiative of VoxPublic to launch a structured mobilization and common front against far-right proposals, expressing concern over state funding cuts targeting associations.",
       "summaryFr": "Le 9 décembre 2026, 20 organisations de la société civile se sont réunies à l'initiative de VoxPublic pour lancer un front commun et structurer leur mobilisation face aux propositions du Rassemblement national."
+    },
+    {
+      "id": "n_dec9_senate_budget",
+      "dateEn": "Dec 9, 2026",
+      "dateFr": "9 déc. 2026",
+      "source": "Public Sénat / Sénat",
+      "titleEn": "Senate adopts 2027 finance bill after extensive right and center amendments",
+      "titleFr": "Le Sénat adopte le projet de loi de finances pour 2027 après une série de modifications",
+      "summaryEn": "On December 9, 2026, the Senate adopted the 2027 finance bill by 188 votes to 123 following three weeks of intensive debate and amendments pushed by the right- and center-right Senate majority.",
+      "summaryFr": "Le Sénat a adopté le 9 décembre 2026 le projet de loi de finances pour 2027 par 188 voix contre 123, à l'issue de trois semaines de débats et de modifications impulsées par la majorité de droite et du centre."
     },
     {
       "id": "n_dec8_odoxa",
@@ -841,16 +871,6 @@
       "summaryFr": "Sébastien Lecornu a engagé la responsabilité de son gouvernement le 8 décembre via le 49.3 sur le budget de la Sécurité sociale, s'exposant à des motions de censure."
     },
     {
-      "id": "n_grand_oral_dec7",
-      "dateEn": "Dec 7, 2026",
-      "dateFr": "7 déc. 2026",
-      "source": "LCP / Public Sénat / APP",
-      "titleEn": "Presidential candidates face media in 'Grand Oral' organized by the Presidential Press Association",
-      "titleFr": "Les candidats se prêtent au 'Grand oral' de la presse présidentielle sur la liberté d'informer",
-      "summaryEn": "The leading presidential candidates participated in a high-profile morning hearing organized by the Association de la presse présidentielle (APP) and broadcast on LCP and Public Sénat on December 7, 2026.",
-      "summaryFr": "Les principaux candidats à l'élection présidentielle ont participé le 7 décembre 2026 à une matinée d'auditions organisée par l'Association de la presse présidentielle (APP) et diffusée sur LCP et Public Sénat."
-    },
-    {
       "id": "n_harris_vague11_dec7",
       "dateEn": "Dec 7, 2026",
       "dateFr": "7 déc. 2026",
@@ -879,29 +899,19 @@
       "titleFr": "Raphaël Glucksmann tient son premier grand meeting à Paris et met en garde contre un « second tour suicidaire »",
       "summaryEn": "During his first major campaign meeting at the Paris Event Center on December 6, Raphaël Glucksmann mobilized socialist supporters and pledged to prevent a polarized runoff between Marine Le Pen and Jean-Luc Mélenchon.",
       "summaryFr": "Lors de son premier grand rassemblement au Paris Event Center le 6 décembre, Raphaël Glucksmann a mobilisé les militants socialistes et promis d'éviter un second tour polarisé entre Marine Le Pen et Jean-Luc Mélenchon."
-    },
-    {
-      "id": "n_macronist_rally_dec6",
-      "dateEn": "Dec 6, 2026",
-      "dateFr": "6 déc. 2026",
-      "source": "Orange Actu / AFP",
-      "titleEn": "Macronist MPs break away to support David Lisnard in blow to Gabriel Attal",
-      "titleFr": "Deux députés macronistes rallient David Lisnard dans un camouflet pour Gabriel Attal",
-      "summaryEn": "Two MPs from the presidential camp, including former minister Guillaume Kasbarian, announced on December 6 that they are leaving Renaissance to support David Lisnard's presidential candidacy.",
-      "summaryFr": "Deux élus du camp présidentiel, dont l'ancien ministre Guillaume Kasbarian, ont annoncé le 6 décembre quitter Renaissance pour apporter leur soutien à la candidature de David Lisnard."
-    },
-    {
-      "id": "n_melenchon_lehavre_dec5",
-      "dateEn": "Dec 5, 2026",
-      "dateFr": "5 déc. 2026",
-      "source": "TV5Monde / AFP",
-      "titleEn": "Jean-Luc Mélenchon draws thousands to major campaign rally in Le Havre",
-      "titleFr": "Jean-Luc Mélenchon rassemble des milliers de sympathisants lors d'un grand meeting au Havre",
-      "summaryEn": "Jean-Luc Mélenchon held a high-profile campaign rally in Le Havre on December 5, bringing together thousands of supporters alongside local rapper Médine.",
-      "summaryFr": "Jean-Luc Mélenchon a tenu le 5 décembre un grand meeting au Havre, rassemblant plusieurs milliers de sympathisants en présence notamment du rappeur Médine."
     }
   ],
   "factChecks": [
+    {
+      "id": "fc_dec10_lisnard",
+      "dateEn": "Dec 10, 2026",
+      "dateFr": "10 déc. 2026",
+      "verdict": "CONTEXT",
+      "claimEn": "\"David Lisnard's appearance on 'L'Heure de vérité' will instantly resolve all doubts regarding his economic and social program.\"",
+      "claimFr": "« L'intervention de David Lisnard dans 'L'Heure de vérité' lèvera instantanément tous les doutes sur son programme économique et social. »",
+      "analysisEn": "Needs context: While the primetime appearance on France 2 provides a major platform to present his platform, critics and rival camps continue to challenge the feasibility of his spending cuts and his proposals regarding social security competition.",
+      "analysisFr": "À nuancer : si l'intervention en prime time sur France 2 offre une tribune majeure pour exposer son projet, ses opposants continuent de contester la faisabilité de ses coupes budgétaires et ses propositions de mise en concurrence de la Sécurité sociale."
+    },
     {
       "id": "fc_dec8_odoxa",
       "dateEn": "Dec 8, 2026",
