@@ -1,6 +1,5 @@
-- Added December 9, 2026 news item regarding VoxPublic and 20 civil society associations launching a common front against the far-right.
-- Updated news and poll metrics with the official Odoxa survey (fieldwork Dec 2–3, published Dec 8, 2026, sample 1,302) showing David Lisnard defeating Marine Le Pen 53% to 47% in runoff testing.
-- Integrated Bruno Retailleau's December 8 call for accelerated center-right candidate unification.
-- Added Prime Minister Sébastien Lecornu's December 8 Article 49.3 trigger on the Social Security financing bill.
-- Incorporated Toluna Harris Interactive Vague 11 survey (fieldwork Dec 2–3, published Dec 7, 2026, sample 2,103) confirming David Lisnard at 16%–18% in a tight qualification race with Jean-Luc Mélenchon.
-- Updated overview KPIs, headlines, and key dynamics to reflect the latest Odoxa and Harris polling developments.
+- Updated site metadata to December 10, 2026.
+- Added major news items for December 9–10, 2026, covering David Lisnard's appearance on France 2's 'L'Heure de vérité', the opening of Les Écologistes' membership vote on the LFI coalition pact (Dec 10–13), the VoxPublic civil society anti-far-right mobilization, and the Senate's adoption of the 2027 budget.
+- Refreshed overview headlines, lead paragraphs, and KPIs to reflect current campaign dynamics.
+- Added a new fact-check regarding the scrutiny over David Lisnard's economic and social program during his primetime television appearance.
+- Preserved complete cross-section consistency across polling tables, institutes, runoffs, and scenarios.
