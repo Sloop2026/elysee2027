@@ -1,5 +1,6 @@
-- Updated site metadata to December 10, 2026.
-- Added major news items for December 9–10, 2026, covering David Lisnard's appearance on France 2's 'L'Heure de vérité', the opening of Les Écologistes' membership vote on the LFI coalition pact (Dec 10–13), the VoxPublic civil society anti-far-right mobilization, and the Senate's adoption of the 2027 budget.
-- Refreshed overview headlines, lead paragraphs, and KPIs to reflect current campaign dynamics.
-- Added a new fact-check regarding the scrutiny over David Lisnard's economic and social program during his primetime television appearance.
-- Preserved complete cross-section consistency across polling tables, institutes, runoffs, and scenarios.
+- **Institutes & Poll Table**: Updated `ifop` to the latest wave (fieldwork Dec 7–9, 2026, published Dec 10, 2026, sample 1,884) and `opinionway` to the latest wave (fieldwork Dec 8–9, 2026, published Dec 10, 2026, sample 945). Synchronized `pollTable` across all candidate rows for both institutes.
+- **Runoffs**: Updated the David Lisnard vs. Marine Le Pen runoff entry to incorporate the new Ifop survey (Dec 7–9, 2026, sample 1,884, showing a 50-50 tie) alongside the Odoxa survey.
+- **Overview**: Refreshed headline, lead paragraphs, and KPIs to feature the new Ifop 50-50 runoff tie and ongoing Écologistes electronic membership vote.
+- **News**: Added news items covering the Ifop runoff poll, the Écologistes electronic vote (Dec 10–13), David Lisnard's appearance on France 2's *L'Heure de vérité*, and the proxy voting deadline decree.
+- **Fact-Checks**: Added a contextual verification regarding the significance of runoff polling ties versus first-round qualification hurdles.
+- **Meta**: Advanced `lastUpdated` to `2026-12-11`.
