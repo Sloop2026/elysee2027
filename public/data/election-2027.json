@@ -801,6 +801,16 @@
   ],
   "news": [
     {
+      "id": "n_dec12_lisnard_rally",
+      "dateEn": "Dec 12, 2026",
+      "dateFr": "12 déc. 2026",
+      "source": "The Guardian / AFP",
+      "titleEn": "Cannes mayor David Lisnard prepares for major presidential rally amid soaring poll numbers",
+      "titleFr": "Le maire de Cannes David Lisnard s'apprête à tenir son grand meeting présidentiel sur fond de forte hausse dans les sondages",
+      "summaryEn": "Ahead of his major campaign rally on December 13, 2026, David Lisnard is profiled internationally as a free-market conservative challenger, drawing comparisons for his radical spending cuts and momentum against Marine Le Pen.",
+      "summaryFr": "À la veille de son grand meeting de campagne le 13 décembre 2026, David Lisnard fait l'objet d'une attention internationale en tant que challenger conservateur libéral, soutenu par sa dynamique face à Marine Le Pen."
+    },
+    {
       "id": "n_dec11_glucksmann_lisnard",
       "dateEn": "Dec 11, 2026",
       "dateFr": "11 déc. 2026",
@@ -889,19 +899,19 @@
       "titleFr": "Le sondage Toluna Harris Vague 11 confirme David Lisnard à 16 %–18 %, au coude-à-coude avec Jean-Luc Mélenchon",
       "summaryEn": "Published on December 7, 2026, the Toluna Harris Interactive survey (fieldwork Dec 2–3, sample 2,103) places David Lisnard at 16%–18%, putting him neck-and-neck with Jean-Luc Mélenchon (17%–18%) behind Marine Le Pen (31%–33%).",
       "summaryFr": "Publié le 7 décembre 2026, le sondage Toluna Harris Interactive (terrain 2–3 déc., échantillon 2 103) place David Lisnard à 16 %–18 %, au coude-à-coude avec Jean-Luc Mélenchon (17 %–18 %) derrière Marine Le Pen (31 %–33 %)."
-    },
-    {
-      "id": "n_debate_dec6",
-      "dateEn": "Dec 6, 2026",
-      "dateFr": "6 déc. 2026",
-      "source": "Anadolu / France Info",
-      "titleEn": "Center-right candidates accept parliamentary debate proposal signed by 187 lawmakers",
-      "titleFr": "Les candidats du centre et de la droite acceptent la proposition de débat signée par 187 parlementaires",
-      "summaryEn": "Édouard Philippe, Gabriel Attal, and Bruno Retailleau responded favorably on December 6 to a tribune by 187 cross-party parliamentarians requesting a joint televised debate and presentation of financing projects.",
-      "summaryFr": "Édouard Philippe, Gabriel Attal et Bruno Retailleau ont répondu favorablement le 6 décembre à l'appel de 187 parlementaires transpartisans souhaitant un débat télévisé et la présentation de leurs projets chiffrés."
     }
   ],
   "factChecks": [
+    {
+      "id": "fc_dec12_lisnard_comparison",
+      "dateEn": "Dec 12, 2026",
+      "dateFr": "12 déc. 2026",
+      "verdict": "CONTEXT",
+      "claimEn": "\"David Lisnard's proposed public spending cuts are identical to Javier Milei's reforms in Argentina.\"",
+      "claimFr": "\"Les coupes de dépenses publiques proposées par David Lisnard sont identiques aux réformes de Javier Milei en Argentine.\"",
+      "analysisEn": "Needs context: While international commentators draw comparisons due to Lisnard's aggressive rhetoric against the 'bloated state' and bureaucratic agencies, his framework operates within the French constitutional and European institutional framework rather than radical dollarization or complete abolition of state ministries.",
+      "analysisFr": "À nuancer : si des commentateurs internationaux établissent des parallèles en raison de la rhétorique anti-bureaucratique de Lisnard, son projet s'inscrit dans le cadre institutionnel français et européen, bien loin de la dollarisation ou de la suppression radicale de ministères."
+    },
     {
       "id": "fc_dec11_glucksmann",
       "dateEn": "Dec 11, 2026",
