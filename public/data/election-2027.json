@@ -1,8 +1,8 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-11",
-    "displayDateEn": "December 11, 2026",
-    "displayDateFr": "11 décembre 2026",
+    "lastUpdated": "2026-12-12",
+    "displayDateEn": "December 12, 2026",
+    "displayDateFr": "12 décembre 2026",
     "electionRound1": "2027-04-18",
     "electionRound2": "2027-05-02",
     "sources": [
@@ -16,12 +16,12 @@
     ]
   },
   "overview": {
-    "headlineEn": "David Lisnard ties Marine Le Pen at 50-50 in Ifop runoff poll as Les Écologistes hold electronic vote on LFI pact",
+    "headlineEn": "David Lisnard ties Marine Le Pen at 50-50 in Ifop runoff poll as Les Écologistes conduct electronic vote on LFI pact",
     "headlineFr": "David Lisnard à égalité 50-50 avec Marine Le Pen chez Ifop alors que Les Écologistes votent sur l'accord LFI",
     "leadParagraph1En": "As Les Écologistes conduct their electronic membership vote on the LFI coalition pact (December 10–13, 2026), Cannes mayor David Lisnard solidifies his runoff momentum, tying Marine Le Pen at 50-50 in the latest Ifop-Fiducial survey (Dec 7–9, 2026) following his breakthrough Odoxa poll.",
     "leadParagraph1Fr": "Alors que Les Écologistes réalisent leur vote électronique sur l'accord de coalition avec LFI (10–13 décembre 2026), le maire de Cannes David Lisnard confirme sa dynamique de second tour en égalisant face à Marine Le Pen (50-50) dans la dernière enquête Ifop-Fiducial (7–9 décembre 2026).",
-    "leadParagraph2En": "With first-round polling showing Le Pen leading at 31%–34% and Lisnard competing tightly with Jean-Luc Mélenchon (17%–18%) for second place, political realignment pressures peak across all camps ahead of January.",
-    "leadParagraph2Fr": "Alors que Le Pen domine le premier tour (31 %–34 %) et que Lisnard dispute la deuxième place au coude-à-coude avec Jean-Luc Mélenchon (17 %–18 %), les pressions de recomposition politique atteignent leur sommet dans tous les camps avant janvier.",
+    "leadParagraph2En": "With first-round polling showing Le Pen leading at 31%–34% and Lisnard competing tightly with Jean-Luc Mélenchon (17%–18%) for second place, political realignment pressures peak across all camps ahead of January debates.",
+    "leadParagraph2Fr": "Alors que Le Pen domine le premier tour (31 %–34 %) et que Lisnard dispute la deuxième place au coude-à-coude avec Jean-Luc Mélenchon (17 %–18 %), les pressions de recomposition politique atteignent leur sommet avant les débats de janvier.",
     "kpis": [
       {
         "labelEn": "1st-round frontrunner (Marine Le Pen)",
@@ -42,7 +42,7 @@
       {
         "labelEn": "2nd-place contest (Lisnard vs. Mélenchon)",
         "labelFr": "Bataille pour la 2e place (Lisnard vs. Mélenchon)",
-        "value": "16%–18% vs 18%",
+        "value": "16%–18% vs 17%–18%",
         "subEn": "Neck-and-neck qualification race",
         "subFr": "Course serrée pour la qualification",
         "accent": "amber"
@@ -155,7 +155,7 @@
           "party": "Horizons",
           "color": "#2563eb",
           "score": 7,
-          "range": "7% – 7%"
+          "range": "7% – 9%"
         },
         {
           "id": "attal",
@@ -187,7 +187,7 @@
           "party": "Indépendant",
           "color": "#64748b",
           "score": 1.2,
-          "range": "1% – 1.5%"
+          "range": "1% – 2%"
         }
       ]
     },
@@ -801,6 +801,16 @@
   ],
   "news": [
     {
+      "id": "n_dec11_glucksmann_lisnard",
+      "dateEn": "Dec 11, 2026",
+      "dateFr": "11 déc. 2026",
+      "source": "LCP / TV5Monde",
+      "titleEn": "Raphaël Glucksmann condemns David Lisnard's proposal on nationality for naturalized dual nationals",
+      "titleFr": "Raphaël Glucksmann condamne la proposition de David Lisnard sur la nationalité des binationaux",
+      "summaryEn": "On December 11, 2026, Raphaël Glucksmann sharply criticized David Lisnard's suggestion on France 2 to introduce a probationary period and potential loss of nationality for naturalized dual nationals committing crimes, calling it dangerous and demagogic.",
+      "summaryFr": "Le 11 décembre 2026, Raphaël Glucksmann a vivement critiqué la suggestion de David Lisnard sur France 2 d'instaurer une période d'essai et une possible déchéance de nationalité pour les binationaux naturalisés, qualifiant cette proposition de dangereuse et démagogique."
+    },
+    {
       "id": "n_dec11_ifop_poll",
       "dateEn": "Dec 11, 2026",
       "dateFr": "11 déc. 2026",
@@ -827,8 +837,8 @@
       "source": "France 2 / L'Heure de vérité",
       "titleEn": "David Lisnard faces primetime scrutiny on France 2 to present his presidential platform",
       "titleFr": "David Lisnard passe l'épreuve de 'L'Heure de vérité' sur France 2 pour détailler son projet présidentiel",
-      "summaryEn": "On December 10, 2026, David Lisnard was the featured guest on a special primetime edition of 'L'Heure de vérité' presented by Caroline Roux on France 2, facing rigorous questioning on his economic liberalism and welfare proposals.",
-      "summaryFr": "Le 10 décembre 2026, David Lisnard a été l'invité d'une émission spéciale de 'L'Heure de vérité' présentée par Caroline Roux sur France 2, confrontant son libéralisme économique aux questions d'éditorialistes."
+      "summaryEn": "On December 10, 2026, David Lisnard was the featured guest on a special primetime edition of 'L'Heure de vérité' presented by Caroline Roux on France 2, facing rigorous questioning on his economic liberalism and security proposals.",
+      "summaryFr": "Le 10 décembre 2026, David Lisnard a été l'invité d'une émission spéciale de 'L'Heure de vérité' présentée par Caroline Roux sur France 2, confrontant son libéralisme économique et ses propositions régaliennes."
     },
     {
       "id": "n_dec10_ecologistes_vote",
@@ -839,16 +849,6 @@
       "titleFr": "Les Écologistes ouvrent le vote électronique des adhérents sur l'accord de coalition avec LFI",
       "summaryEn": "Running from December 10 to 13, 2026, electronic voting opens for members of Les Écologistes to ratify or reject the historic coalition and legislative pact negotiated with La France insoumise.",
       "summaryFr": "Du 10 au 13 décembre 2026, les adhérents du parti Les Écologistes sont appelés à voter par voie électronique pour valider ou rejeter l'accord de coalition et le pacte législatif conclus avec La France insoumise."
-    },
-    {
-      "id": "n_dec9_voxpublic",
-      "dateEn": "Dec 9, 2026",
-      "dateFr": "9 déc. 2026",
-      "source": "Public Sénat / VoxPublic",
-      "titleEn": "Civil society associations form common front against far-right as 2027 presidential campaign intensifies",
-      "titleFr": "20 associations de la société civile font front commun contre l'extrême droite à l'approche de la présidentielle",
-      "summaryEn": "On December 9, 2026, 20 civil society organizations gathered at the initiative of VoxPublic to launch a structured mobilization and common front against far-right proposals, expressing concern over state funding cuts targeting associations.",
-      "summaryFr": "Le 9 décembre 2026, 20 organisations de la société civile se sont réunies à l'initiative de VoxPublic pour lancer un front commun et structurer leur mobilisation face aux propositions du Rassemblement national."
     },
     {
       "id": "n_dec9_senate_budget",
@@ -902,6 +902,16 @@
     }
   ],
   "factChecks": [
+    {
+      "id": "fc_dec11_glucksmann",
+      "dateEn": "Dec 11, 2026",
+      "dateFr": "11 déc. 2026",
+      "verdict": "CONTEXT",
+      "claimEn": "\"David Lisnard's proposal on dual nationality represents a standard constitutional practice already applied in France.\"",
+      "claimFr": "\"La proposition de David Lisnard sur la double nationalité représente une pratique constitutionnelle courante déjà appliquée en France.\"",
+      "analysisEn": "Needs context: While current French law allows the stripping of nationality under strict conditions (such as terrorism convictions), proposing a broader probationary period or revocation for general delinquency targets legal thresholds that have historically divided parliament and run against constitutional protections.",
+      "analysisFr": "À nuancer : si le droit actuel permet la déchéance de nationalité dans des cas très stricts (terrorisme), étendre cette mesure à des délits généraux via une période d'essai touche des principes constitutionnels et des équilibres juridiques hautement controversés."
+    },
     {
       "id": "fc_dec11_ifop_tie",
       "dateEn": "Dec 11, 2026",

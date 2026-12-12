@@ -1,6 +1,4 @@
-- **Institutes & Poll Table**: Updated `ifop` to the latest wave (fieldwork Dec 7–9, 2026, published Dec 10, 2026, sample 1,884) and `opinionway` to the latest wave (fieldwork Dec 8–9, 2026, published Dec 10, 2026, sample 945). Synchronized `pollTable` across all candidate rows for both institutes.
-- **Runoffs**: Updated the David Lisnard vs. Marine Le Pen runoff entry to incorporate the new Ifop survey (Dec 7–9, 2026, sample 1,884, showing a 50-50 tie) alongside the Odoxa survey.
-- **Overview**: Refreshed headline, lead paragraphs, and KPIs to feature the new Ifop 50-50 runoff tie and ongoing Écologistes electronic membership vote.
-- **News**: Added news items covering the Ifop runoff poll, the Écologistes electronic vote (Dec 10–13), David Lisnard's appearance on France 2's *L'Heure de vérité*, and the proxy voting deadline decree.
-- **Fact-Checks**: Added a contextual verification regarding the significance of runoff polling ties versus first-round qualification hurdles.
-- **Meta**: Advanced `lastUpdated` to `2026-12-11`.
+### Summary of Updates (December 12, 2026)
+- **Polling Matrix & Institutes**: Synchronized OpinionWay (fieldwork Dec 8–9, published Dec 10, sample 945), Ifop-Fiducial (fieldwork Dec 7–9, published Dec 10, sample 1,884), Toluna Harris Interactive (fieldwork Dec 2–3, published Dec 7, sample 2,103), and Odoxa (fieldwork Dec 2–3, published Dec 8, sample 1,302). Maintained strict 4-column matrix in `pollTable` and statutory compliance for Odoxa in `institutes`.
+- **Runoffs & Scenarios**: Updated runoff matchups to reflect David Lisnard's 50-50 tie with Marine Le Pen in Ifop and 53%–47% victory in Odoxa, alongside Mélenchon's position and the ongoing LFI-Écologistes pact vote.
+- **News & Fact-Checks**: Added new developments up to December 12, 2026, including Les Écologistes electronic membership vote (Dec 10–13), David Lisnard's appearance on France 2 'L'Heure de vérité', Raphaël Glucksmann's critique of Lisnard's dual nationality proposals, the Senate's adoption of the 2027 finance bill, and new fact-checks on runoff interpretations.
