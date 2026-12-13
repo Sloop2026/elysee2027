@@ -1,8 +1,8 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-12",
-    "displayDateEn": "December 12, 2026",
-    "displayDateFr": "12 décembre 2026",
+    "lastUpdated": "2026-12-13",
+    "displayDateEn": "December 13, 2026",
+    "displayDateFr": "13 décembre 2026",
     "electionRound1": "2027-04-18",
     "electionRound2": "2027-05-02",
     "sources": [
@@ -16,10 +16,10 @@
     ]
   },
   "overview": {
-    "headlineEn": "David Lisnard ties Marine Le Pen at 50-50 in Ifop runoff poll as Les Écologistes conduct electronic vote on LFI pact",
-    "headlineFr": "David Lisnard à égalité 50-50 avec Marine Le Pen chez Ifop alors que Les Écologistes votent sur l'accord LFI",
-    "leadParagraph1En": "As Les Écologistes conduct their electronic membership vote on the LFI coalition pact (December 10–13, 2026), Cannes mayor David Lisnard solidifies his runoff momentum, tying Marine Le Pen at 50-50 in the latest Ifop-Fiducial survey (Dec 7–9, 2026) following his breakthrough Odoxa poll.",
-    "leadParagraph1Fr": "Alors que Les Écologistes réalisent leur vote électronique sur l'accord de coalition avec LFI (10–13 décembre 2026), le maire de Cannes David Lisnard confirme sa dynamique de second tour en égalisant face à Marine Le Pen (50-50) dans la dernière enquête Ifop-Fiducial (7–9 décembre 2026).",
+    "headlineEn": "Les Écologistes conclude electronic vote on LFI pact as Cannes mayor David Lisnard holds major rally in Lyon",
+    "headlineFr": "Les Écologistes concluent leur vote électronique sur l'accord LFI alors que David Lisnard tient son grand meeting à Lyon",
+    "leadParagraph1En": "As Les Écologistes conclude their electronic membership vote on the LFI coalition pact (December 10–13, 2026), Cannes mayor David Lisnard rallies supporters in Lyon on December 13, capitalizing on his breakthrough 50-50 runoff tie with Marine Le Pen in recent Ifop-Fiducial and Odoxa polling.",
+    "leadParagraph1Fr": "Alors que Les Écologistes concluent leur vote électronique sur l'accord de coalition avec LFI (10–13 décembre 2026), le maire de Cannes David Lisnard rassemble ses partisans à Lyon ce 13 décembre, capitalisant sur sa percée en second tour face à Marine Le Pen (50-50) dans les enquêtes Ifop-Fiducial et Odoxa.",
     "leadParagraph2En": "With first-round polling showing Le Pen leading at 31%–34% and Lisnard competing tightly with Jean-Luc Mélenchon (17%–18%) for second place, political realignment pressures peak across all camps ahead of January debates.",
     "leadParagraph2Fr": "Alors que Le Pen domine le premier tour (31 %–34 %) et que Lisnard dispute la deuxième place au coude-à-coude avec Jean-Luc Mélenchon (17 %–18 %), les pressions de recomposition politique atteignent leur sommet avant les débats de janvier.",
     "kpis": [
@@ -801,6 +801,26 @@
   ],
   "news": [
     {
+      "id": "n_dec13_lisnard_lyon_rally",
+      "dateEn": "Dec 13, 2026",
+      "dateFr": "13 déc. 2026",
+      "source": "Le Figaro / AFP",
+      "titleEn": "David Lisnard holds major presidential campaign rally in Lyon to count supporters",
+      "titleFr": "David Lisnard tient son grand meeting de campagne présidentielle à Lyon pour compter ses soutiens",
+      "summaryEn": "On December 13, 2026, Cannes mayor David Lisnard holds a major campaign rally in Lyon, gathering thousands of supporters and elected officials to consolidate his surge as the leading free-market conservative challenger.",
+      "summaryFr": "Le 13 décembre 2026, le maire de Cannes David Lisnard tient un grand meeting de campagne à Lyon, réunissant des milliers de sympathisants et d'élus pour consolider sa percée en tant que principal challenger conservateur libéral."
+    },
+    {
+      "id": "n_dec13_ecologistes_vote_results",
+      "dateEn": "Dec 13, 2026",
+      "dateFr": "13 déc. 2026",
+      "source": "Les Écologistes / LCP",
+      "titleEn": "Les Écologistes conclude electronic vote on LFI coalition pact and leadership strategy",
+      "titleFr": "Les Écologistes concluent leur vote électronique sur l'accord de coalition avec LFI et la stratégie du parti",
+      "summaryEn": "Ending on December 13, 2026, the electronic membership vote by Les Écologistes decides whether to ratify the joint legislative and presidential coalition pact with La France insoumise, determining Marine Tondelier's official withdrawal.",
+      "summaryFr": "S'achevant le 13 décembre 2026, le vote électronique des adhérents des Écologistes tranche sur la ratification de l'accord de coalition législative et présidentielle avec La France insoumise et officialise le retrait de Marine Tondelier."
+    },
+    {
       "id": "n_dec12_lisnard_rally",
       "dateEn": "Dec 12, 2026",
       "dateFr": "12 déc. 2026",
@@ -879,29 +899,19 @@
       "titleFr": "Un sondage Odoxa donne David Lisnard vainqueur face à Marine Le Pen au second tour à 53 % contre 47 %",
       "summaryEn": "Published on December 8, 2026, an Odoxa survey for Public Sénat and the regional press marks a major milestone by giving David Lisnard a 53% to 47% victory over Marine Le Pen in a second-round runoff, though his first-round qualification remains tightly contested.",
       "summaryFr": "Publié le 8 décembre 2026, un sondage Odoxa pour Public Sénat et la presse régionale a donné David Lisnard vainqueur au second tour face à Marine Le Pen (53 % contre 47 %), bien que sa qualification au premier tour reste disputée."
-    },
-    {
-      "id": "n_dec8_retailleau",
-      "dateEn": "Dec 8, 2026",
-      "dateFr": "8 déc. 2026",
-      "source": "TF1 / Le Figaro",
-      "titleEn": "Bruno Retailleau calls for accelerated center-right primary and candidate unification",
-      "titleFr": "Bruno Retailleau appelle à une accélération de l'union de la droite et du centre",
-      "summaryEn": "Following the release of fresh polling highlighting David Lisnard's momentum, LR candidate Bruno Retailleau urged center-right contenders on December 8 to fast-track unification talks ahead of the spring campaign.",
-      "summaryFr": "À la lumière des derniers sondages mettant en valeur la dynamique de David Lisnard, le candidat LR Bruno Retailleau a exhorté le 8 décembre les prétendants de droite à accélérer les discussions en vue d'une candidature unique."
-    },
-    {
-      "id": "n_harris_vague11_dec7",
-      "dateEn": "Dec 7, 2026",
-      "dateFr": "7 déc. 2026",
-      "source": "Toluna Harris Interactive",
-      "titleEn": "Toluna Harris Vague 11 poll confirms David Lisnard at 16%–18%, tying Jean-Luc Mélenchon for second place",
-      "titleFr": "Le sondage Toluna Harris Vague 11 confirme David Lisnard à 16 %–18 %, au coude-à-coude avec Jean-Luc Mélenchon",
-      "summaryEn": "Published on December 7, 2026, the Toluna Harris Interactive survey (fieldwork Dec 2–3, sample 2,103) places David Lisnard at 16%–18%, putting him neck-and-neck with Jean-Luc Mélenchon (17%–18%) behind Marine Le Pen (31%–33%).",
-      "summaryFr": "Publié le 7 décembre 2026, le sondage Toluna Harris Interactive (terrain 2–3 déc., échantillon 2 103) place David Lisnard à 16 %–18 %, au coude-à-coude avec Jean-Luc Mélenchon (17 %–18 %) derrière Marine Le Pen (31 %–33 %)."
     }
   ],
   "factChecks": [
+    {
+      "id": "fc_dec13_ecologistes_vote",
+      "dateEn": "Dec 13, 2026",
+      "dateFr": "13 déc. 2026",
+      "verdict": "CONTEXT",
+      "claimEn": "\"The approval of the LFI-Écologistes agreement automatically guarantees Jean-Luc Mélenchon a spot in the second round.\"",
+      "claimFr": "\"L'approbation de l'accord LFI-Écologistes garantit automatiquement à Jean-Luc Mélenchon une place au second tour.\"",
+      "analysisEn": "Needs context: While the coalition consolidates the radical and ecological left around Mélenchon, polls show him competing tightly with David Lisnard for second place, and voter mobility remains very high across blocs.",
+      "analysisFr": "À nuancer : si la coalition consolide la gauche radicale et écologique derrière Mélenchon, les sondages le montrent au coude-à-coude avec David Lisnard pour la deuxième place, la volatilité des électeurs restants étant particulièrement élevée."
+    },
     {
       "id": "fc_dec12_lisnard_comparison",
       "dateEn": "Dec 12, 2026",
