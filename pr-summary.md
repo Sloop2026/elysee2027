@@ -1,5 +1,5 @@
-### Élysée 2027 Observatory Update — December 12, 2026
-
-- **Polling Matrix & Runoffs**: Synchronized all baseline waves with the latest Ifop-Fiducial (fieldwork Dec 7–9, pub. Dec 10, 2026) and Odoxa runoff data (fieldwork Dec 2–3, pub. Dec 8, 2026), confirming David Lisnard tying Marine Le Pen 50-50 in Ifop testing and leading 53% to 47% in Odoxa testing.
-- **News & Campaigns**: Integrated recent developments up to December 12, 2026, including Raphaël Glucksmann's critique of David Lisnard's dual nationality proposals and the ongoing Les Écologistes electronic membership vote on the LFI pact (Dec 10–13).
-- **Fact-Checks**: Updated analytical context regarding conservative spending cut comparisons and runoff qualification dynamics.
+- Updated observatory metadata to December 13, 2026 (`2026-12-13`).
+- Revised overview headlines, lead paragraphs, and dynamics to reflect the conclusion of Les Écologistes' electronic membership vote on the LFI coalition pact (Dec 10–13, 2026) and David Lisnard's major campaign rally in Lyon.
+- Added two key news items for December 13, 2026: David Lisnard's Lyon rally and the conclusion of the internal Green vote on the LFI alliance.
+- Added a new fact-check analyzing the electoral impact of the LFI–Écologistes coalition pact on the tight second-round qualification contest.
+- Ensured full cross-section consistency across polling tables, institute registers, scenarios, and runoff matchups.
