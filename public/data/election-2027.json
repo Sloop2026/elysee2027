@@ -1,8 +1,8 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-13",
-    "displayDateEn": "December 13, 2026",
-    "displayDateFr": "13 décembre 2026",
+    "lastUpdated": "2026-12-14",
+    "displayDateEn": "December 14, 2026",
+    "displayDateFr": "14 décembre 2026",
     "electionRound1": "2027-04-18",
     "electionRound2": "2027-05-02",
     "sources": [
@@ -16,12 +16,12 @@
     ]
   },
   "overview": {
-    "headlineEn": "Les Écologistes conclude electronic vote on LFI pact as Cannes mayor David Lisnard holds major rally in Lyon",
-    "headlineFr": "Les Écologistes concluent leur vote électronique sur l'accord LFI alors que David Lisnard tient son grand meeting à Lyon",
-    "leadParagraph1En": "As Les Écologistes conclude their electronic membership vote on the LFI coalition pact (December 10–13, 2026), Cannes mayor David Lisnard rallies supporters in Lyon on December 13, capitalizing on his breakthrough 50-50 runoff tie with Marine Le Pen in recent Ifop-Fiducial and Odoxa polling.",
-    "leadParagraph1Fr": "Alors que Les Écologistes concluent leur vote électronique sur l'accord de coalition avec LFI (10–13 décembre 2026), le maire de Cannes David Lisnard rassemble ses partisans à Lyon ce 13 décembre, capitalisant sur sa percée en second tour face à Marine Le Pen (50-50) dans les enquêtes Ifop-Fiducial et Odoxa.",
-    "leadParagraph2En": "With first-round polling showing Le Pen leading at 31%–34% and Lisnard competing tightly with Jean-Luc Mélenchon (17%–18%) for second place, political realignment pressures peak across all camps ahead of January debates.",
-    "leadParagraph2Fr": "Alors que Le Pen domine le premier tour (31 %–34 %) et que Lisnard dispute la deuxième place au coude-à-coude avec Jean-Luc Mélenchon (17 %–18 %), les pressions de recomposition politique atteignent leur sommet avant les débats de janvier.",
+    "headlineEn": "David Lisnard draws 15,000 supporters to major Lyon rally as Les Écologistes conclude electronic vote on LFI pact",
+    "headlineFr": "David Lisnard rassemble 15 000 sympathisants lors de son grand meeting à Lyon alors que Les Écologistes concluent leur vote sur l'accord LFI",
+    "leadParagraph1En": "Drawing 15,000 supporters to Eurexpo Lyon on December 13, 2026, Cannes mayor David Lisnard sought to shatter the anticipated Le Pen-Mélenchon runoff scenario, capitalizing on his breakthrough 50-50 tie with Marine Le Pen in recent Ifop polling and his 53% runoff win in Odoxa testing.",
+    "leadParagraph1Fr": "Rassemblant 15 000 sympathisants à Eurexpo Lyon le 13 décembre 2026, le maire de Cannes David Lisnard a cherché à faire voler en éclats le scénario d'un duel Le Pen-Mélenchon, capitalisant sur son égalité 50-50 face à Marine Le Pen chez Ifop et sa victoire à 53 % chez Odoxa.",
+    "leadParagraph2En": "Concurrently, Les Écologistes completed their electronic membership vote on December 10–13 regarding the legislative and presidential pact with Jean-Luc Mélenchon, as first-round polling holds Marine Le Pen firmly frontrunning at 31%–34%.",
+    "leadParagraph2Fr": "Concurremment, Les Écologistes ont achevé leur vote électronique du 10 au 13 décembre sur l'accord législatif et présidentiel avec Jean-Luc Mélenchon, tandis que les sondages de premier tour maintiennent Marine Le Pen en tête à 31 %–34 %.",
     "kpis": [
       {
         "labelEn": "1st-round frontrunner (Marine Le Pen)",
@@ -32,8 +32,8 @@
         "accent": "white"
       },
       {
-        "labelEn": "Runoff matchup (Ifop Dec 10)",
-        "labelFr": "Duel de second tour (Ifop 10 déc.)",
+        "labelEn": "Runoff matchup (Lisnard vs. Le Pen)",
+        "labelFr": "Duel de second tour (Lisnard vs. Le Pen)",
         "value": "Lisnard 50% – Le Pen 50%",
         "subEn": "Ifop survey published Dec 10, 2026",
         "subFr": "Enquête Ifop publiée le 10 décembre 2026",
@@ -601,8 +601,8 @@
       "y": 38,
       "color": "#0284c7",
       "pollAvg": "16.5% (22% unified)",
-      "statusEn": "Surging Challenger — Ties Le Pen 50-50 in Ifop runoff poll",
-      "statusFr": "Dynamique en forte hausse — Égale Le Pen 50-50 chez Ifop au second tour",
+      "statusEn": "Surging Challenger — Drew 15,000 to Lyon rally (Dec 13)",
+      "statusFr": "Dynamique en forte hausse — Réunit 15 000 personnes à Lyon (13 déc.)",
       "bioEn": "Mayor of Cannes and head of Nouvelle Énergie combining aggressive economic liberalism (€200B spending cuts) with firm stances on security and border control.",
       "bioFr": "Maire de Cannes et président de Nouvelle Énergie alliant libéralisme économique assumé (200 Md€ d'économies) et fermeté régalienne.",
       "pillarsEn": [
@@ -801,34 +801,34 @@
   ],
   "news": [
     {
-      "id": "n_dec13_lisnard_lyon_rally",
-      "dateEn": "Dec 13, 2026",
-      "dateFr": "13 déc. 2026",
-      "source": "Le Figaro / AFP",
-      "titleEn": "David Lisnard holds major presidential campaign rally in Lyon to count supporters",
-      "titleFr": "David Lisnard tient son grand meeting de campagne présidentielle à Lyon pour compter ses soutiens",
-      "summaryEn": "On December 13, 2026, Cannes mayor David Lisnard holds a major campaign rally in Lyon, gathering thousands of supporters and elected officials to consolidate his surge as the leading free-market conservative challenger.",
-      "summaryFr": "Le 13 décembre 2026, le maire de Cannes David Lisnard tient un grand meeting de campagne à Lyon, réunissant des milliers de sympathisants et d'élus pour consolider sa percée en tant que principal challenger conservateur libéral."
+      "id": "n_dec14_lisnard_lyon_rally",
+      "dateEn": "Dec 14, 2026",
+      "dateFr": "14 déc. 2026",
+      "source": "Public Sénat / LCP",
+      "titleEn": "David Lisnard draws 15,000 supporters to Lyon rally, targeting Jean-Luc Mélenchon as main challenger",
+      "titleFr": "David Lisnard rassemble 15 000 personnes à Lyon et cible Jean-Luc Mélenchon comme principal adversaire",
+      "summaryEn": "In his first major campaign meeting at Eurexpo Lyon on December 13, 2026, David Lisnard gathered 15,000 militants, launching a sharp critique against the radical left and aiming to upend the projected Le Pen-Mélenchon runoff.",
+      "summaryFr": "Lors de son premier grand meeting de campagne à Eurexpo Lyon le 13 décembre 2026, David Lisnard a réuni 15 000 militants, lançant une charge contre la gauche radicale pour dynamiter le duel annoncé Le Pen-Mélenchon."
     },
     {
-      "id": "n_dec13_ecologistes_vote_results",
+      "id": "n_dec13_ecologistes_vote_concluded",
       "dateEn": "Dec 13, 2026",
       "dateFr": "13 déc. 2026",
-      "source": "Les Écologistes / LCP",
-      "titleEn": "Les Écologistes conclude electronic vote on LFI coalition pact and leadership strategy",
-      "titleFr": "Les Écologistes concluent leur vote électronique sur l'accord de coalition avec LFI et la stratégie du parti",
-      "summaryEn": "Ending on December 13, 2026, the electronic membership vote by Les Écologistes decides whether to ratify the joint legislative and presidential coalition pact with La France insoumise, determining Marine Tondelier's official withdrawal.",
-      "summaryFr": "S'achevant le 13 décembre 2026, le vote électronique des adhérents des Écologistes tranche sur la ratification de l'accord de coalition législative et présidentielle avec La France insoumise et officialise le retrait de Marine Tondelier."
+      "source": "Les Écologistes / AFP",
+      "titleEn": "Les Écologistes conclude electronic membership vote on LFI coalition agreement",
+      "titleFr": "Les Écologistes concluent le vote électronique des adhérents sur l'accord de coalition avec LFI",
+      "summaryEn": "Concluding on December 13, 2026, the internal membership ballot of Les Écologistes finalizes the ratification of the joint legislative and presidential pact with La France insoumise.",
+      "summaryFr": "S'achevant le 13 décembre 2026, la consultation interne des adhérents des Écologistes entérine la ratification de l'accord législatif et présidentiel conclu avec La France insoumise."
     },
     {
-      "id": "n_dec12_lisnard_rally",
+      "id": "n_dec12_lisnard_preview",
       "dateEn": "Dec 12, 2026",
       "dateFr": "12 déc. 2026",
       "source": "The Guardian / AFP",
       "titleEn": "Cannes mayor David Lisnard prepares for major presidential rally amid soaring poll numbers",
       "titleFr": "Le maire de Cannes David Lisnard s'apprête à tenir son grand meeting présidentiel sur fond de forte hausse dans les sondages",
-      "summaryEn": "Ahead of his major campaign rally on December 13, 2026, David Lisnard is profiled internationally as a free-market conservative challenger, drawing comparisons for his radical spending cuts and momentum against Marine Le Pen.",
-      "summaryFr": "À la veille de son grand meeting de campagne le 13 décembre 2026, David Lisnard fait l'objet d'une attention internationale en tant que challenger conservateur libéral, soutenu par sa dynamique face à Marine Le Pen."
+      "summaryEn": "Ahead of his major campaign rally on December 13, 2026, David Lisnard received international profiling as a free-market conservative challenger gaining significant momentum against Marine Le Pen.",
+      "summaryFr": "À la veille de son grand meeting de campagne le 13 décembre 2026, David Lisnard a fait l'objet d'une attention internationale en tant que challenger conservateur libéral en forte dynamique face à Marine Le Pen."
     },
     {
       "id": "n_dec11_glucksmann_lisnard",
@@ -837,8 +837,8 @@
       "source": "LCP / TV5Monde",
       "titleEn": "Raphaël Glucksmann condemns David Lisnard's proposal on nationality for naturalized dual nationals",
       "titleFr": "Raphaël Glucksmann condamne la proposition de David Lisnard sur la nationalité des binationaux",
-      "summaryEn": "On December 11, 2026, Raphaël Glucksmann sharply criticized David Lisnard's suggestion on France 2 to introduce a probationary period and potential loss of nationality for naturalized dual nationals committing crimes, calling it dangerous and demagogic.",
-      "summaryFr": "Le 11 décembre 2026, Raphaël Glucksmann a vivement critiqué la suggestion de David Lisnard sur France 2 d'instaurer une période d'essai et une possible déchéance de nationalité pour les binationaux naturalisés, qualifiant cette proposition de dangereuse et démagogique."
+      "summaryEn": "On December 11, 2026, Raphaël Glucksmann sharply criticized David Lisnard's suggestion on France 2 regarding naturalized dual nationals, calling it dangerous and demagogic.",
+      "summaryFr": "Le 11 décembre 2026, Raphaël Glucksmann a vivement critiqué la suggestion de David Lisnard sur France 2 concernant les binationaux naturalisés, qualifiant cette proposition de dangereuse et démagogique."
     },
     {
       "id": "n_dec11_ifop_poll",
@@ -857,8 +857,8 @@
       "source": "Ministère de l'Intérieur / Service Public",
       "titleEn": "Decree sets official proxy voting deadline for 2027 presidential election at Friday before each round",
       "titleFr": "Un décret fixe la date limite pour établir une procuration au vendredi précédant chaque tour en 2027",
-      "summaryEn": "A decree published in December 2026 formally updates the electoral code, setting the deadline for voters to establish a proxy vote at midnight on the Friday preceding each round of the 2027 presidential election (April 16, 2027 for Round 1).",
-      "summaryFr": "Un décret publié en décembre 2026 modifie le code électoral et fixe la date limite d'établissement des procurations au vendredi précédant chaque tour du scrutin présidentiel (soit le 16 avril 2027 pour le premier tour)."
+      "summaryEn": "A decree published in December 2026 formally updates the electoral code, setting the deadline for voters to establish a proxy vote at midnight on the Friday preceding each round of the 2027 presidential election.",
+      "summaryFr": "Un décret publié en décembre 2026 modifie le code électoral et fixe la date limite d'établissement des procurations au vendredi précédant chaque tour du scrutin présidentiel."
     },
     {
       "id": "n_dec10_lisnard_heure",
@@ -867,18 +867,8 @@
       "source": "France 2 / L'Heure de vérité",
       "titleEn": "David Lisnard faces primetime scrutiny on France 2 to present his presidential platform",
       "titleFr": "David Lisnard passe l'épreuve de 'L'Heure de vérité' sur France 2 pour détailler son projet présidentiel",
-      "summaryEn": "On December 10, 2026, David Lisnard was the featured guest on a special primetime edition of 'L'Heure de vérité' presented by Caroline Roux on France 2, facing rigorous questioning on his economic liberalism and security proposals.",
-      "summaryFr": "Le 10 décembre 2026, David Lisnard a été l'invité d'une émission spéciale de 'L'Heure de vérité' présentée par Caroline Roux sur France 2, confrontant son libéralisme économique et ses propositions régaliennes."
-    },
-    {
-      "id": "n_dec10_ecologistes_vote",
-      "dateEn": "Dec 10, 2026",
-      "dateFr": "10 déc. 2026",
-      "source": "Les Écologistes / AFP",
-      "titleEn": "Les Écologistes open electronic membership vote on LFI coalition agreement",
-      "titleFr": "Les Écologistes ouvrent le vote électronique des adhérents sur l'accord de coalition avec LFI",
-      "summaryEn": "Running from December 10 to 13, 2026, electronic voting opens for members of Les Écologistes to ratify or reject the historic coalition and legislative pact negotiated with La France insoumise.",
-      "summaryFr": "Du 10 au 13 décembre 2026, les adhérents du parti Les Écologistes sont appelés à voter par voie électronique pour valider ou rejeter l'accord de coalition et le pacte législatif conclus avec La France insoumise."
+      "summaryEn": "On December 10, 2026, David Lisnard was the featured guest on a special primetime edition of 'L'Heure de vérité' presented by Caroline Roux on France 2.",
+      "summaryFr": "Le 10 décembre 2026, David Lisnard a été l'invité d'une émission spéciale de 'L'Heure de vérité' présentée par Caroline Roux sur France 2."
     },
     {
       "id": "n_dec9_senate_budget",
@@ -887,7 +877,7 @@
       "source": "Public Sénat / Sénat",
       "titleEn": "Senate adopts 2027 finance bill after extensive right and center amendments",
       "titleFr": "Le Sénat adopte le projet de loi de finances pour 2027 après une série de modifications",
-      "summaryEn": "On December 9, 2026, the Senate adopted the 2027 finance bill by 188 votes to 123 following three weeks of intensive debate and amendments pushed by the right- and center-right Senate majority.",
+      "summaryEn": "On December 9, 2026, the Senate adopted the 2027 finance bill by 188 votes to 123 following three weeks of debate and amendments pushed by the right- and center-right Senate majority.",
       "summaryFr": "Le Sénat a adopté le 9 décembre 2026 le projet de loi de finances pour 2027 par 188 voix contre 123, à l'issue de trois semaines de débats et de modifications impulsées par la majorité de droite et du centre."
     },
     {
@@ -897,11 +887,31 @@
       "source": "Odoxa / Public Sénat / Le Nouvel Obs",
       "titleEn": "Odoxa poll shows David Lisnard defeating Marine Le Pen 53% to 47% in second-round runoff",
       "titleFr": "Un sondage Odoxa donne David Lisnard vainqueur face à Marine Le Pen au second tour à 53 % contre 47 %",
-      "summaryEn": "Published on December 8, 2026, an Odoxa survey for Public Sénat and the regional press marks a major milestone by giving David Lisnard a 53% to 47% victory over Marine Le Pen in a second-round runoff, though his first-round qualification remains tightly contested.",
-      "summaryFr": "Publié le 8 décembre 2026, un sondage Odoxa pour Public Sénat et la presse régionale a donné David Lisnard vainqueur au second tour face à Marine Le Pen (53 % contre 47 %), bien que sa qualification au premier tour reste disputée."
+      "summaryEn": "Published on December 8, 2026, an Odoxa survey for Public Sénat and regional press gives David Lisnard a 53% to 47% victory over Marine Le Pen in a second-round runoff.",
+      "summaryFr": "Publié le 8 décembre 2026, un sondage Odoxa pour Public Sénat et la presse régionale a donné David Lisnard vainqueur au second tour face à Marine Le Pen (53 % contre 47 %)."
+    },
+    {
+      "id": "n_dec7_harris_poll",
+      "dateEn": "Dec 7, 2026",
+      "dateFr": "7 déc. 2026",
+      "source": "Toluna Harris Interactive",
+      "titleEn": "Toluna Harris Interactive survey tracks steady Le Pen lead and competitive 3-way race",
+      "titleFr": "L'enquête Toluna Harris Interactive mesure l'avance de Marine Le Pen et une triangulaire disputée",
+      "summaryEn": "Published on December 7, 2026, Toluna Harris Interactive's baseline poll (fieldwork Dec 2–3) underscores Marine Le Pen's lead at 31%–33% alongside close contention between Mélenchon and Lisnard.",
+      "summaryFr": "Publié le 7 déc. 2026, le sondage Toluna Harris Interactive (terrain 2–3 déc.) confirme l'avance de Marine Le Pen à 31 %–33 % aux côtés d'une lutte serrée entre Mélenchon et Lisnard."
     }
   ],
   "factChecks": [
+    {
+      "id": "fc_dec14_lyon_rally_attendance",
+      "dateEn": "Dec 14, 2026",
+      "dateFr": "14 déc. 2026",
+      "verdict": "CONTEXT",
+      "claimEn": "\"David Lisnard's Lyon rally gathered 15,000 people inside the venue, making it the largest political meeting of the 2027 campaign so far.\"",
+      "claimFr": "\"Le meeting de David Lisnard à Lyon a rassemblé 15 000 personnes à l'intérieur, constituant le plus grand meeting de la campagne 2027 à ce jour.\"",
+      "analysisEn": "Needs context: While campaign organizers and Public Sénat reported 15,000 attendees overall (including crowds outside and registered participants), interior capacities and exact venue counts are subject to standard verification disparities typical of major campaign launches.",
+      "analysisFr": "À nuancer : si les organisateurs et Public Sénat font état de 15 000 participants au total (incluant le public massé à l'extérieur et les inscrits), la jauge exacte de la salle et les comptages définitifs font l'objet d'écarts d'appréciation classiques lors des grands meetings de lancement."
+    },
     {
       "id": "fc_dec13_ecologistes_vote",
       "dateEn": "Dec 13, 2026",
@@ -923,16 +933,6 @@
       "analysisFr": "À nuancer : si des commentateurs internationaux établissent des parallèles en raison de la rhétorique anti-bureaucratique de Lisnard, son projet s'inscrit dans le cadre institutionnel français et européen, bien loin de la dollarisation ou de la suppression radicale de ministères."
     },
     {
-      "id": "fc_dec11_glucksmann",
-      "dateEn": "Dec 11, 2026",
-      "dateFr": "11 déc. 2026",
-      "verdict": "CONTEXT",
-      "claimEn": "\"David Lisnard's proposal on dual nationality represents a standard constitutional practice already applied in France.\"",
-      "claimFr": "\"La proposition de David Lisnard sur la double nationalité représente une pratique constitutionnelle courante déjà appliquée en France.\"",
-      "analysisEn": "Needs context: While current French law allows the stripping of nationality under strict conditions (such as terrorism convictions), proposing a broader probationary period or revocation for general delinquency targets legal thresholds that have historically divided parliament and run against constitutional protections.",
-      "analysisFr": "À nuancer : si le droit actuel permet la déchéance de nationalité dans des cas très stricts (terrorisme), étendre cette mesure à des délits généraux via une période d'essai touche des principes constitutionnels et des équilibres juridiques hautement controversés."
-    },
-    {
       "id": "fc_dec11_ifop_tie",
       "dateEn": "Dec 11, 2026",
       "dateFr": "11 déc. 2026",
@@ -941,16 +941,6 @@
       "claimFr": "\"L'égalité de David Lisnard avec Marine Le Pen dans le dernier sondage Ifop garantit sa victoire à la présidentielle s'il se qualifie.\"",
       "analysisEn": "Needs context: While tying or beating Le Pen in runoff scenarios indicates strong appeal among moderate and conservative voters, first-round qualification remains an uphill battle requiring broad center-right consolidation.",
       "analysisFr": "À nuancer : si égaler ou battre Le Pen en duel témoigne d'un fort attrait auprès des modérés et conservateurs, la qualification au premier tour reste un défi majeur nécessitant une vaste union de la droite et du centre."
-    },
-    {
-      "id": "fc_dec10_lisnard",
-      "dateEn": "Dec 10, 2026",
-      "dateFr": "10 déc. 2026",
-      "verdict": "CONTEXT",
-      "claimEn": "\"David Lisnard's appearance on 'L'Heure de vérité' will instantly resolve all doubts regarding his economic and social program.\"",
-      "claimFr": "\"L'intervention de David Lisnard dans 'L'Heure de vérité' lèvera instantanément tous les doutes sur son programme économique et social.\"",
-      "analysisEn": "Needs context: While the primetime appearance on France 2 provides a major platform to present his platform, critics and rival camps continue to challenge the feasibility of his spending cuts and his proposals regarding social security competition.",
-      "analysisFr": "À nuancer : si l'intervention en prime time sur France 2 offre une tribune majeure pour exposer son projet, ses opposants continuent de contester la faisabilité de ses coupes budgétaires et ses propositions de mise en concurrence de la Sécurité sociale."
     },
     {
       "id": "fc_dec8_odoxa",
@@ -970,7 +960,7 @@
       "claimEn": "\"The LFI–Écologistes presidential alliance is already final and binding.\"",
       "claimFr": "\"L'accord présidentiel entre LFI et Les Écologistes est déjà définitivement entériné.\"",
       "analysisEn": "Needs context: While Marine Tondelier announced the coalition pact with Jean-Luc Mélenchon on November 30, Les Écologistes' party rules require a membership ratification vote scheduled for December 10–13, 2026 before the withdrawal becomes formal.",
-      "analysisFr": "À nuancer : si Marine Tondelier a annoncé l'accord de coalition avec Jean-Luc Mélenchon le 30 novembre, les statuts des Écologistes imposent une consultation des adhérents prévue du 10 au 13 décembre 2026 pour le valider définitivement."
+      "analysisFr": "À nuancer : si Marine Tondelier a annoncé l'accord de coalition avec Jean-Luc Mélenchon le 30 novembre, les statuts des Écologistes imposent une consultation des adhérents prévoyant le vote du 10 au 13 décembre 2026 pour le valider définitivement."
     },
     {
       "id": "fc1",
