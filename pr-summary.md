@@ -1,5 +1,4 @@
-- Updated observatory metadata and timestamps for December 14, 2026.
-- Revised overview headlines, lead paragraphs, and KPI cards to spotlight David Lisnard's major campaign rally at Eurexpo Lyon on December 13, 2026, gathering 15,000 supporters, and the conclusion of Les Écologistes' electronic membership vote on the LFI coalition pact (December 10–13).
-- Synchronized polling matrix (`pollTable`), institute records (`institutes`), and runoff matchups (`runoffs`) with the latest Ifop-Fiducial (fieldwork Dec 7–9, published Dec 10, sample 1,884) and Odoxa (published Dec 8, sample 1,302) surveys, confirming David Lisnard's runoff parity (50-50) and victory (53%-47%) against Marine Le Pen.
-- Added and updated news entries for December 13–14, 2026, covering the Lyon rally, the conclusion of the Green-LFI vote, and ongoing inter-camp reactions.
-- Added fresh fact-check verifications regarding the Lyon rally and coalition vote implications.
+- Updated observatory metadata to December 15, 2026 (`meta.lastUpdated`, `meta.displayDateEn`, `meta.displayDateFr`).
+- Added a new news item for December 15, 2026 covering the official formalization of the 67% member approval by Les Écologistes for the joint LFI legislative and presidential pact following the electronic vote concluded on December 13.
+- Added a new fact-check entry verifying the 67% member ratification result of the LFI-Écologistes coalition agreement.
+- Maintained strict cross-section consistency across polling tables (`pollTable`), institute tracking (`institutes`), scenarios, and runoff matchups (`runoffs`) reflecting the latest December 2026 survey waves (Ifop Dec 7–9, OpinionWay Dec 8–9, Odoxa Dec 2–3, and Toluna Harris Interactive Dec 2–3).
