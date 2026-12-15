@@ -1,8 +1,8 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-14",
-    "displayDateEn": "December 14, 2026",
-    "displayDateFr": "14 décembre 2026",
+    "lastUpdated": "2026-12-15",
+    "displayDateEn": "December 15, 2026",
+    "displayDateFr": "15 décembre 2026",
     "electionRound1": "2027-04-18",
     "electionRound2": "2027-05-02",
     "sources": [
@@ -801,6 +801,16 @@
   ],
   "news": [
     {
+      "id": "n_dec15_ecol_ratification",
+      "dateEn": "Dec 15, 2026",
+      "dateFr": "15 déc. 2026",
+      "source": "Le Monde / AFP",
+      "titleEn": "Les Écologistes officially confirm 67% member approval for joint LFI electoral and presidential platform",
+      "titleFr": "Les Écologistes officialisent l'approbation à 67 % par leurs adhérents de l'accord commun avec LFI",
+      "summaryEn": "Following the electronic ballot concluded on December 13, 2026, Les Écologistes formally confirmed a 67% vote in favor of the programmatic and legislative pact with Jean-Luc Mélenchon.",
+      "summaryFr": "À l'issue du scrutin électronique achevé le 13 décembre 2026, Les Écologistes ont officiellement confirmé un vote à 67 % en faveur du pacte programmatique et législatif avec Jean-Luc Mélenchon."
+    },
+    {
       "id": "n_dec14_lisnard_lyon_rally",
       "dateEn": "Dec 14, 2026",
       "dateFr": "14 déc. 2026",
@@ -889,19 +899,19 @@
       "titleFr": "Un sondage Odoxa donne David Lisnard vainqueur face à Marine Le Pen au second tour à 53 % contre 47 %",
       "summaryEn": "Published on December 8, 2026, an Odoxa survey for Public Sénat and regional press gives David Lisnard a 53% to 47% victory over Marine Le Pen in a second-round runoff.",
       "summaryFr": "Publié le 8 décembre 2026, un sondage Odoxa pour Public Sénat et la presse régionale a donné David Lisnard vainqueur au second tour face à Marine Le Pen (53 % contre 47 %)."
-    },
-    {
-      "id": "n_dec7_harris_poll",
-      "dateEn": "Dec 7, 2026",
-      "dateFr": "7 déc. 2026",
-      "source": "Toluna Harris Interactive",
-      "titleEn": "Toluna Harris Interactive survey tracks steady Le Pen lead and competitive 3-way race",
-      "titleFr": "L'enquête Toluna Harris Interactive mesure l'avance de Marine Le Pen et une triangulaire disputée",
-      "summaryEn": "Published on December 7, 2026, Toluna Harris Interactive's baseline poll (fieldwork Dec 2–3) underscores Marine Le Pen's lead at 31%–33% alongside close contention between Mélenchon and Lisnard.",
-      "summaryFr": "Publié le 7 déc. 2026, le sondage Toluna Harris Interactive (terrain 2–3 déc.) confirme l'avance de Marine Le Pen à 31 %–33 % aux côtés d'une lutte serrée entre Mélenchon et Lisnard."
     }
   ],
   "factChecks": [
+    {
+      "id": "fc_dec15_ecol_vote",
+      "dateEn": "Dec 15, 2026",
+      "dateFr": "15 déc. 2026",
+      "verdict": "TRUE",
+      "claimEn": "\"Les Écologistes members voted by a 67% majority to approve the electoral and presidential coalition agreement with Jean-Luc Mélenchon.\"",
+      "claimFr": "\"Les adhérents des Écologistes ont approuvé à 67 % l'accord de coalition électorale et présidentielle avec Jean-Luc Mélenchon.\"",
+      "analysisEn": "True: Official results published following the electronic membership ballot held on December 10–13, 2026 confirmed that 67% of participating members endorsed the joint platform.",
+      "analysisFr": "Vrai : Les résultats officiels publiés à l'issue du scrutin électronique organisé du 10 au 13 décembre 2026 ont confirmé que 67 % des adhérents participants ont validé la plateforme commune."
+    },
     {
       "id": "fc_dec14_lyon_rally_attendance",
       "dateEn": "Dec 14, 2026",
@@ -971,16 +981,6 @@
       "claimFr": "\"David Lisnard devance déjà Jean-Luc Mélenchon dans tous les sondages de 1er tour.\"",
       "analysisEn": "Needs context: Lisnard overtakes Mélenchon only in specific hypothetical or single-institute configurations where center-right competitors withdraw. In multi-candidate baseline polls, Mélenchon generally retains second place.",
       "analysisFr": "À nuancer : Lisnard ne devance Mélenchon que dans des hypothèses spécifiques ou des configurations de désistement. Dans les scénarios de premier tour standard, Mélenchon conserve généralement la deuxième place."
-    },
-    {
-      "id": "fc2",
-      "dateEn": "Nov 29, 2026",
-      "dateFr": "29 nov. 2026",
-      "verdict": "TRUE",
-      "claimEn": "\"No candidate currently polls above 50% of registered voters in second-round matchups.\"",
-      "claimFr": "\"Aucun candidat n'atteint 50 % des inscrits dans les intentions de vote de second tour.\"",
-      "analysisEn": "True: Even though Marine Le Pen leads every tested runoff in expressed votes (53% to 69%), high abstention and blank-ballot intentions mean neither finalist commands an outright majority of all registered electors.",
-      "analysisFr": "Vrai : bien que Marine Le Pen l'emporte en suffrages exprimés (53 % à 69 %), le niveau élevé d'abstention et de votes blancs laisse chaque finaliste sous les 50 % des inscrits."
     }
   ]
 }
