@@ -1,8 +1,8 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-15",
-    "displayDateEn": "December 15, 2026",
-    "displayDateFr": "15 décembre 2026",
+    "lastUpdated": "2026-12-16",
+    "displayDateEn": "December 16, 2026",
+    "displayDateFr": "16 décembre 2026",
     "electionRound1": "2027-04-18",
     "electionRound2": "2027-05-02",
     "sources": [
@@ -16,33 +16,33 @@
     ]
   },
   "overview": {
-    "headlineEn": "David Lisnard draws 15,000 supporters to major Lyon rally as Les Écologistes conclude electronic vote on LFI pact",
-    "headlineFr": "David Lisnard rassemble 15 000 sympathisants lors de son grand meeting à Lyon alors que Les Écologistes concluent leur vote sur l'accord LFI",
-    "leadParagraph1En": "Drawing 15,000 supporters to Eurexpo Lyon on December 13, 2026, Cannes mayor David Lisnard sought to shatter the anticipated Le Pen-Mélenchon runoff scenario, capitalizing on his breakthrough 50-50 tie with Marine Le Pen in recent Ifop polling and his 53% runoff win in Odoxa testing.",
-    "leadParagraph1Fr": "Rassemblant 15 000 sympathisants à Eurexpo Lyon le 13 décembre 2026, le maire de Cannes David Lisnard a cherché à faire voler en éclats le scénario d'un duel Le Pen-Mélenchon, capitalisant sur son égalité 50-50 face à Marine Le Pen chez Ifop et sa victoire à 53 % chez Odoxa.",
-    "leadParagraph2En": "Concurrently, Les Écologistes completed their electronic membership vote on December 10–13 regarding the legislative and presidential pact with Jean-Luc Mélenchon, as first-round polling holds Marine Le Pen firmly frontrunning at 31%–34%.",
-    "leadParagraph2Fr": "Concurremment, Les Écologistes ont achevé leur vote électronique du 10 au 13 décembre sur l'accord législatif et présidentiel avec Jean-Luc Mélenchon, tandis que les sondages de premier tour maintiennent Marine Le Pen en tête à 31 %–34 %.",
+    "headlineEn": "David Lisnard draws 15,000 supporters to major Lyon rally as Cour de cassation examines Marine Le Pen's QPC",
+    "headlineFr": "David Lisnard rassemble 15 000 sympathisants à Lyon alors que la Cour de cassation examine les QPC de Marine Le Pen",
+    "leadParagraph1En": "Drawing 15,000 supporters to Eurexpo Lyon on December 13, 2026, Cannes mayor David Lisnard capitalizes on his breakthrough 51-49 runoff lead over Marine Le Pen in December OpinionWay polling and a 50-50 tie in Ifop testing.",
+    "leadParagraph1Fr": "Rassemblant 15 000 sympathisants à Eurexpo Lyon le 13 décembre 2026, le maire de Cannes David Lisnard capitalise sur son avance de 51 % à 49 % face à Marine Le Pen chez OpinionWay et son égalité 50-50 chez Ifop.",
+    "leadParagraph2En": "Concurrently, the Cour de cassation convened on December 16, 2026, to examine priority constitutional questions raised by Marine Le Pen's defense, while center-right candidates Édouard Philippe and Gabriel Attal navigate strategic positioning ahead of January debates.",
+    "leadParagraph2Fr": "Concurremment, la Cour de cassation a examiné le 16 décembre 2026 les questions prioritaires de constitutionnalité soulevées par la défense de Marine Le Pen, tandis que les candidats du centre Édouard Philippe et Gabriel Attal précisent leurs stratégies.",
     "kpis": [
       {
         "labelEn": "1st-round frontrunner (Marine Le Pen)",
         "labelFr": "Favorite du 1er tour (Marine Le Pen)",
         "value": "31% – 34%",
-        "subEn": "Ifop & OpinionWay polling (Dec 7–9, 2026)",
-        "subFr": "Sondages Ifop et OpinionWay (7–9 déc. 2026)",
+        "subEn": "Ifop & OpinionWay polling (Dec 7–15, 2026)",
+        "subFr": "Sondages Ifop et OpinionWay (7–15 déc. 2026)",
         "accent": "white"
       },
       {
         "labelEn": "Runoff matchup (Lisnard vs. Le Pen)",
         "labelFr": "Duel de second tour (Lisnard vs. Le Pen)",
-        "value": "Lisnard 50% – Le Pen 50%",
-        "subEn": "Ifop survey published Dec 10, 2026",
-        "subFr": "Enquête Ifop publiée le 10 décembre 2026",
+        "value": "Lisnard 51% – Le Pen 49%",
+        "subEn": "OpinionWay survey published Dec 15, 2026",
+        "subFr": "Enquête OpinionWay publiée le 15 décembre 2026",
         "accent": "sky"
       },
       {
         "labelEn": "2nd-place contest (Lisnard vs. Mélenchon)",
         "labelFr": "Bataille pour la 2e place (Lisnard vs. Mélenchon)",
-        "value": "16%–18% vs 17%–18%",
+        "value": "18% vs 19%",
         "subEn": "Neck-and-neck qualification race",
         "subFr": "Course serrée pour la qualification",
         "accent": "amber"
@@ -60,8 +60,8 @@
         "icon": "users",
         "titleEn": "The left-right paradox",
         "titleFr": "Le paradoxe gauche-droite",
-        "bodyEn": "While Jean-Luc Mélenchon and David Lisnard now run neck-and-neck for second place around 17%–18%, Mélenchon suffers from the highest rejection rate in a head-to-head runoff. Conversely, David Lisnard is better positioned to retain traditional conservative voters while attracting moderate voters, emerging as a competitive challenger capable of tying Le Pen in runoff testing.",
-        "bodyFr": "Alors que Jean-Luc Mélenchon et David Lisnard sont désormais au coude-à-coude pour la deuxième place autour de 17 %–18 %, Mélenchon subit le taux de rejet le plus élevé en duel de second tour. À l’inverse, David Lisnard est mieux placé pour retenir l’électorat conservateur tout en attirant des modérés, s'imposant comme un challenger capable d'égaliser face à Le Pen en test de second tour."
+        "bodyEn": "While Jean-Luc Mélenchon and David Lisnard now run neck-and-neck for second place around 18%–19%, Mélenchon suffers from the highest rejection rate in a head-to-head runoff. Conversely, David Lisnard is better positioned to retain traditional conservative voters while attracting moderate voters, emerging as a competitive challenger capable of leading Le Pen in runoff testing.",
+        "bodyFr": "Alors que Jean-Luc Mélenchon et David Lisnard sont désormais au coude-à-coude pour la deuxième place autour de 18 %–19 %, Mélenchon subit le taux de rejet le plus élevé en duel de second tour. À l’inverse, David Lisnard est mieux placé pour retenir l’électorat conservateur tout en attirant des modérés, s'imposant comme un challenger capable de devancer Le Pen en test de second tour."
       },
       {
         "icon": "vote",
@@ -83,9 +83,9 @@
     {
       "id": "opinionway",
       "name": "OpinionWay",
-      "datesEn": "Dec 8–9, 2026 (Published Dec 10, 2026)",
-      "datesFr": "8–9 déc. 2026 (Publié le 10 déc. 2026)",
-      "sample": 945
+      "datesEn": "Dec 14–15, 2026 (Published Dec 15, 2026)",
+      "datesFr": "14–15 déc. 2026 (Publié le 15 déc. 2026)",
+      "sample": 1001
     },
     {
       "id": "cluster17",
@@ -114,32 +114,32 @@
       "id": "fragmented",
       "titleEn": "Current Race (LFI–Écologistes Pact, Split Right)",
       "titleFr": "Configuration Actuelle (Accord LFI–Écologistes, Droite Divisée)",
-      "descEn": "Reflects Marine Tondelier's withdrawal to back Jean-Luc Mélenchon (member vote Dec 10–13) and Ifop/OpinionWay December polling waves.",
-      "descFr": "Intègre le retrait de Marine Tondelier au profit de Jean-Luc Mélenchon (vote des militants du 10 au 13 déc.) et les vagues de sondages Ifop et OpinionWay de décembre.",
+      "descEn": "Reflects Marine Tondelier's withdrawal to back Jean-Luc Mélenchon (member vote ratified Dec 15) and mid-December Ifop and OpinionWay polling waves.",
+      "descFr": "Intègre le retrait de Marine Tondelier au profit de Jean-Luc Mélenchon (ratification du vote des militants le 15 déc.) et les vagues de sondages Ifop et OpinionWay de mi-décembre.",
       "bars": [
         {
           "id": "lepen",
           "name": "Marine Le Pen",
           "party": "RN",
           "color": "#1e3a8a",
-          "score": 32.5,
-          "range": "31% – 34%"
+          "score": 31.5,
+          "range": "31% – 32%"
         },
         {
           "id": "melenchon",
           "name": "Jean-Luc Mélenchon",
           "party": "LFI / Les Écologistes",
           "color": "#dc2626",
-          "score": 18,
-          "range": "18% – 18%"
+          "score": 18.5,
+          "range": "18% – 19%"
         },
         {
           "id": "lisnard",
           "name": "David Lisnard",
           "party": "Nouvelle Énergie",
           "color": "#0284c7",
-          "score": 16.5,
-          "range": "16% – 17%"
+          "score": 17.5,
+          "range": "17% – 18%"
         },
         {
           "id": "glucksmann",
@@ -155,7 +155,7 @@
           "party": "Horizons",
           "color": "#2563eb",
           "score": 7,
-          "range": "7% – 9%"
+          "range": "7% – 7%"
         },
         {
           "id": "attal",
@@ -178,15 +178,15 @@
           "name": "Éric Zemmour",
           "party": "Reconquête",
           "color": "#312e81",
-          "score": 3,
-          "range": "3% – 3%"
+          "score": 2.5,
+          "range": "2% – 3%"
         },
         {
           "id": "villepin",
           "name": "Dominique de Villepin",
           "party": "Indépendant",
           "color": "#64748b",
-          "score": 1.2,
+          "score": 1.5,
           "range": "1% – 2%"
         }
       ]
@@ -344,15 +344,15 @@
       "candidate": "Marine Le Pen",
       "party": "RN",
       "ifop": "31% (Ifop-Fiducial, fieldwork Dec 7–9, pub. Dec 10, 2026, sample 1,884)",
-      "opinionway": "34% (OpinionWay, fieldwork Dec 8–9, pub. Dec 10, 2026, sample 945)",
+      "opinionway": "32% (OpinionWay, fieldwork Dec 14–15, pub. Dec 15, 2026, sample 1,001)",
       "cluster17": "28.5% – 29% (Cluster17, fieldwork Nov 24–26, pub. Nov 27, 2026, sample 1,534)",
       "harris": "31% – 33% (Toluna Harris Interactive, fieldwork Dec 2–3, pub. Dec 7, 2026, sample 2,103)"
     },
     {
       "candidate": "Jean-Luc Mélenchon",
-      "party": "LFI (backed by Écologistes Nov 30)",
+      "party": "LFI (backed by Écologistes Dec 15)",
       "ifop": "18% (Ifop-Fiducial, fieldwork Dec 7–9, pub. Dec 10, 2026, sample 1,884)",
-      "opinionway": "18% (OpinionWay, fieldwork Dec 8–9, pub. Dec 10, 2026, sample 945)",
+      "opinionway": "19% (OpinionWay, fieldwork Dec 14–15, pub. Dec 15, 2026, sample 1,001)",
       "cluster17": "20% – 21% (Cluster17, fieldwork Nov 24–26, pub. Nov 27, 2026, sample 1,534)",
       "harris": "17% – 18% (Toluna Harris Interactive, fieldwork Dec 2–3, pub. Dec 7, 2026, sample 2,103)"
     },
@@ -360,7 +360,7 @@
       "candidate": "David Lisnard",
       "party": "Nouvelle Énergie",
       "ifop": "17% (Ifop-Fiducial, fieldwork Dec 7–9, pub. Dec 10, 2026, sample 1,884)",
-      "opinionway": "16% (OpinionWay, fieldwork Dec 8–9, pub. Dec 10, 2026, sample 945)",
+      "opinionway": "18% (OpinionWay, fieldwork Dec 14–15, pub. Dec 15, 2026, sample 1,001)",
       "cluster17": "10% – 11% (Cluster17, fieldwork Nov 24–26, pub. Nov 27, 2026, sample 1,534)",
       "harris": "16% – 18% (Toluna Harris Interactive, fieldwork Dec 2–3, pub. Dec 7, 2026, sample 2,103)"
     },
@@ -368,7 +368,7 @@
       "candidate": "Raphaël Glucksmann",
       "party": "Place Publique",
       "ifop": "10% (Ifop-Fiducial, fieldwork Dec 7–9, pub. Dec 10, 2026, sample 1,884)",
-      "opinionway": "12% (OpinionWay, fieldwork Dec 8–9, pub. Dec 10, 2026, sample 945)",
+      "opinionway": "12% (OpinionWay, fieldwork Dec 14–15, pub. Dec 15, 2026, sample 1,001)",
       "cluster17": "9% – 10% (Cluster17, fieldwork Nov 24–26, pub. Nov 27, 2026, sample 1,534)",
       "harris": "9% – 11% (Toluna Harris Interactive, fieldwork Dec 2–3, pub. Dec 7, 2026, sample 2,103)"
     },
@@ -376,7 +376,7 @@
       "candidate": "Édouard Philippe",
       "party": "Horizons",
       "ifop": "7% (Ifop-Fiducial, fieldwork Dec 7–9, pub. Dec 10, 2026, sample 1,884)",
-      "opinionway": "7% (OpinionWay, fieldwork Dec 8–9, pub. Dec 10, 2026, sample 945)",
+      "opinionway": "7% (OpinionWay, fieldwork Dec 14–15, pub. Dec 15, 2026, sample 1,001)",
       "cluster17": "8% – 8.5% (Cluster17, fieldwork Nov 24–26, pub. Nov 27, 2026, sample 1,534)",
       "harris": "6% – 8% (Toluna Harris Interactive, fieldwork Dec 2–3, pub. Dec 7, 2026, sample 2,103)"
     },
@@ -384,7 +384,7 @@
       "candidate": "Bruno Retailleau",
       "party": "LR",
       "ifop": "2% (Ifop-Fiducial, fieldwork Dec 7–9, pub. Dec 10, 2026, sample 1,884)",
-      "opinionway": "3% (OpinionWay, fieldwork Dec 8–9, pub. Dec 10, 2026, sample 945)",
+      "opinionway": "3% (OpinionWay, fieldwork Dec 14–15, pub. Dec 15, 2026, sample 1,001)",
       "cluster17": "5% – 5.5% (Cluster17, fieldwork Nov 24–26, pub. Nov 27, 2026, sample 1,534)",
       "harris": "4% – 5% (Toluna Harris Interactive, fieldwork Dec 2–3, pub. Dec 7, 2026, sample 2,103)"
     },
@@ -392,7 +392,7 @@
       "candidate": "Gabriel Attal",
       "party": "Renaissance",
       "ifop": "3% (Ifop-Fiducial, fieldwork Dec 7–9, pub. Dec 10, 2026, sample 1,884)",
-      "opinionway": "2% (OpinionWay, fieldwork Dec 8–9, pub. Dec 10, 2026, sample 945)",
+      "opinionway": "2% (OpinionWay, fieldwork Dec 14–15, pub. Dec 15, 2026, sample 1,001)",
       "cluster17": "2% – 2.5% (Cluster17, fieldwork Nov 24–26, pub. Nov 27, 2026, sample 1,534)",
       "harris": "5% – 6% (Toluna Harris Interactive, fieldwork Dec 2–3, pub. Dec 7, 2026, sample 2,103)"
     },
@@ -400,7 +400,7 @@
       "candidate": "Éric Zemmour",
       "party": "Reconquête",
       "ifop": "3% (Ifop-Fiducial, fieldwork Dec 7–9, pub. Dec 10, 2026, sample 1,884)",
-      "opinionway": "3% (OpinionWay, fieldwork Dec 8–9, pub. Dec 10, 2026, sample 945)",
+      "opinionway": "2% (OpinionWay, fieldwork Dec 14–15, pub. Dec 15, 2026, sample 1,001)",
       "cluster17": "2% – 2.5% (Cluster17, fieldwork Nov 24–26, pub. Nov 27, 2026, sample 1,534)",
       "harris": "3% – 5% (Toluna Harris Interactive, fieldwork Dec 2–3, pub. Dec 7, 2026, sample 2,103)"
     },
@@ -408,7 +408,7 @@
       "candidate": "Dominique de Villepin",
       "party": "Indépendant",
       "ifop": "1.5% (Ifop-Fiducial, fieldwork Dec 7–9, pub. Dec 10, 2026, sample 1,884)",
-      "opinionway": "1% (OpinionWay, fieldwork Dec 8–9, pub. Dec 10, 2026, sample 945)",
+      "opinionway": "2% (OpinionWay, fieldwork Dec 14–15, pub. Dec 15, 2026, sample 1,001)",
       "cluster17": "3% (Cluster17, fieldwork Nov 24–26, pub. Nov 27, 2026, sample 1,534)",
       "harris": "2% (Toluna Harris Interactive, fieldwork Dec 2–3, pub. Dec 7, 2026, sample 2,103)"
     },
@@ -416,7 +416,7 @@
       "candidate": "Marine Tondelier (Withdrawn Nov 30)",
       "party": "Les Écologistes → Endorsed Mélenchon",
       "ifop": "1.5% (pre-exit) (Ifop-Fiducial, fieldwork Dec 7–9, pub. Dec 10, 2026, sample 1,884)",
-      "opinionway": "1% (OpinionWay, fieldwork Dec 8–9, pub. Dec 10, 2026, sample 945)",
+      "opinionway": "1% (OpinionWay, fieldwork Dec 14–15, pub. Dec 15, 2026, sample 1,001)",
       "cluster17": "2% (Cluster17, fieldwork Nov 24–26, pub. Nov 27, 2026, sample 1,534)",
       "harris": "1% (Toluna Harris Interactive, fieldwork Dec 2–3, pub. Dec 7, 2026, sample 2,103)"
     }
@@ -430,16 +430,16 @@
       "poll1Institute": "Ifop-Fiducial",
       "poll1DatesEn": "Dec 7–9, 2026 (Published Dec 10, 2026)",
       "poll1DatesFr": "7–9 déc. 2026 (Publié le 10 déc. 2026)",
-      "poll2Label": "ODOXA (2–3 DEC 2026, PUB. 8 DEC)",
-      "poll2Institute": "Odoxa",
-      "poll2DatesEn": "Dec 2–3, 2026 (Published Dec 8, 2026)",
-      "poll2DatesFr": "2–3 déc. 2026 (Publié le 8 déc. 2026)",
+      "poll2Label": "OPINIONWAY (14–15 DEC 2026, PUB. 15 DEC)",
+      "poll2Institute": "OpinionWay",
+      "poll2DatesEn": "Dec 14–15, 2026 (Published Dec 15, 2026)",
+      "poll2DatesFr": "14–15 déc. 2026 (Publié le 15 déc. 2026)",
       "lePenIfop": 50,
       "oppIfop": 50,
-      "lePenOw": 47,
-      "oppOw": 53,
-      "noteEn": "Reaches a 50-50 tie with Marine Le Pen in Ifop runoff testing (fieldwork Dec 7–9, published Dec 10, 2026, sample 1,884) and leads 53% to 47% in Odoxa runoff testing (fieldwork Dec 2–3, published Dec 8, 2026, sample 1,302) while retaining conservative and moderate backing.",
-      "noteFr": "Atteint l'égalité 50-50 face à Marine Le Pen dans le test de second tour Ifop (terrain 7–9 déc., publié le 10 déc. 2026, échantillon 1 884) et l'emporte 53 % contre 47 % chez Odoxa (terrain 2–3 déc., publié le 8 déc. 2026, échantillon 1 302) tout en mobilisant l'électorat modéré."
+      "lePenOw": 49,
+      "oppOw": 51,
+      "noteEn": "Reaches a 50-50 tie with Marine Le Pen in Ifop runoff testing (fieldwork Dec 7–9, published Dec 10, 2026, sample 1,884) and leads 51% to 49% in OpinionWay runoff testing (fieldwork Dec 14–15, published Dec 15, 2026, sample 1,001) while retaining conservative and moderate backing.",
+      "noteFr": "Atteint l'égalité 50-50 face à Marine Le Pen dans le test de second tour Ifop (terrain 7–9 déc., publié le 10 déc. 2026, échantillon 1 884) et l'emporte 51 % contre 49 % chez OpinionWay (terrain 14–15 déc., publié le 15 déc. 2026, échantillon 1 001) tout en mobilisant l'électorat modéré."
     },
     {
       "id": "philippe",
@@ -468,14 +468,14 @@
       "poll1Institute": "Ifop-Fiducial",
       "poll1DatesEn": "Nov 27–30, 2026 (Published Dec 1, 2026)",
       "poll1DatesFr": "27–30 nov. 2026 (Publié le 1er déc. 2026)",
-      "poll2Label": "OPINIONWAY (25–26 NOV 2026, PUB. 27 NOV)",
+      "poll2Label": "OPINIONWAY (14–15 DEC 2026, PUB. 15 DEC)",
       "poll2Institute": "OpinionWay",
-      "poll2DatesEn": "Nov 25–26, 2026 (Published Nov 27, 2026)",
-      "poll2DatesFr": "25–26 nov. 2026 (Publié le 27 nov. 2026)",
+      "poll2DatesEn": "Dec 14–15, 2026 (Published Dec 15, 2026)",
+      "poll2DatesFr": "14–15 déc. 2026 (Publié le 15 déc. 2026)",
       "lePenIfop": 59,
       "oppIfop": 41,
-      "lePenOw": 58,
-      "oppOw": 42,
+      "lePenOw": 55,
+      "oppOw": 45,
       "noteEn": "Boosted by campaign momentum and Paris rally presence, though center-right abstention remains high.",
       "noteFr": "Soutenu par la dynamique de campagne, mais forte abstention de la droite."
     },
@@ -525,16 +525,16 @@
       "poll1Institute": "Ifop-Fiducial",
       "poll1DatesEn": "Dec 7–9, 2026 (Published Dec 10, 2026)",
       "poll1DatesFr": "7–9 déc. 2026 (Publié le 10 déc. 2026)",
-      "poll2Label": "OPINIONWAY (25–26 NOV 2026, PUB. 27 NOV)",
+      "poll2Label": "OPINIONWAY (14–15 DEC 2026, PUB. 15 DEC)",
       "poll2Institute": "OpinionWay",
-      "poll2DatesEn": "Nov 25–26, 2026 (Published Nov 27, 2026)",
-      "poll2DatesFr": "25–26 nov. 2026 (Publié le 27 nov. 2026)",
+      "poll2DatesEn": "Dec 14–15, 2026 (Published Dec 15, 2026)",
+      "poll2DatesFr": "14–15 déc. 2026 (Publié le 15 déc. 2026)",
       "lePenIfop": 67,
       "oppIfop": 33,
-      "lePenOw": 69,
-      "oppOw": 31,
-      "noteEn": "Backed by Marine Tondelier since Nov 30, but suffers the highest second-round rejection rate among center and right-wing voters.",
-      "noteFr": "Soutenu par Marine Tondelier depuis le 30 nov., mais souffre du taux de rejet le plus élevé chez les électeurs du centre et de la droite."
+      "lePenOw": 68,
+      "oppOw": 32,
+      "noteEn": "Backed by Marine Tondelier (ratified Dec 15), but suffers the highest second-round rejection rate among center and right-wing voters.",
+      "noteFr": "Soutenu par Marine Tondelier (ratifié le 15 déc.), mais souffre du taux de rejet le plus élevé chez les électeurs du centre et de la droite."
     }
   ],
   "candidates": [
@@ -574,11 +574,11 @@
       "x": -78,
       "y": -55,
       "color": "#dc2626",
-      "pollAvg": "18.0% (with Green pact)",
-      "statusEn": "Endorsed by Marine Tondelier & Les Écologistes (Member vote Dec 10–13)",
-      "statusFr": "Soutenu par Marine Tondelier et Les Écologistes (vote des adhérents du 10 au 13 déc.)",
-      "bioEn": "Founder of La France Insoumise running on a joint 'Popular Union for the 6th Republic' coalition platform with Les Écologistes following Marine Tondelier's November 30 withdrawal.",
-      "bioFr": "Fondateur de La France Insoumise portant un contrat de coalition avec Les Écologistes (« Union populaire pour la 6e République ») après le ralliement de Marine Tondelier le 30 novembre.",
+      "pollAvg": "18.5% (with Green pact)",
+      "statusEn": "Endorsed by Marine Tondelier & Les Écologistes (Member vote ratified Dec 15)",
+      "statusFr": "Soutenu par Marine Tondelier et Les Écologistes (vote des adhérents ratifié le 15 déc.)",
+      "bioEn": "Founder of La France Insoumise running on a joint 'Popular Union for the 6th Republic' coalition platform with Les Écologistes following Marine Tondelier's formal integration.",
+      "bioFr": "Fondateur de La France Insoumise portant un contrat de coalition avec Les Écologistes (« Union populaire pour la 6e République ») après la ratification du ralliement de Marine Tondelier.",
       "pillarsEn": [
         "Sixth Republic constituent assembly & joint LFI–Green legislative pact",
         "Retirement at 60 & €1,600 net minimum wage",
@@ -600,7 +600,7 @@
       "x": 74,
       "y": 38,
       "color": "#0284c7",
-      "pollAvg": "16.5% (22% unified)",
+      "pollAvg": "17.5% (22% unified)",
       "statusEn": "Surging Challenger — Drew 15,000 to Lyon rally (Dec 13)",
       "statusFr": "Dynamique en forte hausse — Réunit 15 000 personnes à Lyon (13 déc.)",
       "bioEn": "Mayor of Cannes and head of Nouvelle Énergie combining aggressive economic liberalism (€200B spending cuts) with firm stances on security and border control.",
@@ -627,10 +627,10 @@
       "y": -32,
       "color": "#e11d48",
       "pollAvg": "11.0%",
-      "statusEn": "Held major Paris meeting at La Villette (Dec 6, 2026)",
-      "statusFr": "A tenu son premier grand meeting à Paris à La Villette (6 déc. 2026)",
-      "bioEn": "MEP and Place Publique co-founder leading the pro-European social-democratic left independently of the LFI–Écologistes alliance, holding his major campaign rally in Paris on December 6, 2026.",
-      "bioFr": "Député européen et cofondateur de Place Publique incarnant la gauche sociale-démocrate et européenne en dehors de l'alliance LFI–Écologistes, en grand meeting à Paris le 6 décembre 2026.",
+      "statusEn": "Active campaign presence following Paris rally",
+      "statusFr": "Présence de campagne active suite au meeting de Paris",
+      "bioEn": "MEP and Place Publique co-founder leading the pro-European social-democratic left independently of the LFI–Écologistes alliance.",
+      "bioFr": "Député européen et cofondateur de Place Publique incarnant la gauche sociale-démocrate et européenne en dehors de l'alliance LFI–Écologistes.",
       "pillarsEn": [
         "European defense & common industrial debt",
         "Repeal of 2023 pension reform & progressive wealth tax",
@@ -653,8 +653,8 @@
       "y": -8,
       "color": "#2563eb",
       "pollAvg": "7.0%",
-      "statusEn": "Center-Right Contender — Accepted Jan 12 parliamentary debate",
-      "statusFr": "Candidat Horizons — A accepté le débat parlementaire du 12 janv.",
+      "statusEn": "Center-Right Contender — Acknowledged polling lag on BFMTV (Dec 16)",
+      "statusFr": "Candidat Horizons — A reconnu son retard dans les sondages sur BFMTV (16 déc.)",
       "bioEn": "Former Prime Minister (2017–2020) and Mayor of Le Havre running on fiscal discipline, gradual pension age adjustments, and institutional stability.",
       "bioFr": "Ancien Premier ministre (2017–2020) et maire du Havre misant sur le redressement des comptes publics et la stabilité institutionnelle.",
       "pillarsEn": [
@@ -679,8 +679,8 @@
       "y": -18,
       "color": "#f59e0b",
       "pollAvg": "2.5%",
-      "statusEn": "Renaissance Leader — Accepted Jan 12 parliamentary debate",
-      "statusFr": "Chef de file Renaissance — A accepté le débat parlementaire du 12 janv.",
+      "statusEn": "Renaissance Leader — Confirmed maintenance of candidacy (Dec 16)",
+      "statusFr": "Chef de file Renaissance — A confirmé le maintien de sa candidature (16 déc.)",
       "bioEn": "Former Prime Minister and Renaissance secretary-general focusing on work incentives, youth authority in schools, and pro-business continuity.",
       "bioFr": "Ancien Premier ministre et secrétaire général de Renaissance axant son discours sur la valeur travail, l'autorité à l'école et l'attractivité économique.",
       "pillarsEn": [
@@ -705,8 +705,8 @@
       "y": 55,
       "color": "#1d4ed8",
       "pollAvg": "2.5%",
-      "statusEn": "LR Standard-Bearer — Called for center-right unity (Dec 8)",
-      "statusFr": "Représentant Les Républicains — Appelle à l'union de la droite (8 déc.)",
+      "statusEn": "LR Standard-Bearer",
+      "statusFr": "Représentant Les Républicains",
       "bioEn": "Conservative figure emphasizing law-and-order enforcement, border sovereignty, and traditional family values.",
       "bioFr": "Figure conservatrice mettant en avant l'autorité de l'État, la fermeté migratoire et la défense de la ruralité.",
       "pillarsEn": [
@@ -730,7 +730,7 @@
       "x": 65,
       "y": 90,
       "color": "#312e81",
-      "pollAvg": "3.0%",
+      "pollAvg": "2.5%",
       "statusEn": "Identitarian Right",
       "statusFr": "Droite identitaire",
       "bioEn": "Reconquête president advocating zero net immigration, cultural assimilation, and free-market deregulation.",
@@ -756,7 +756,7 @@
       "x": -12,
       "y": 15,
       "color": "#64748b",
-      "pollAvg": "1.2%",
+      "pollAvg": "1.5%",
       "statusEn": "Declared Nov 20, 2026",
       "statusFr": "Candidat déclaré le 20 nov. 2026",
       "bioEn": "Former Prime Minister (2005–2007) running an independent neo-Gaullist campaign centered on diplomatic independence and national cohesion.",
@@ -783,23 +783,53 @@
       "y": -68,
       "color": "#16a34a",
       "pollAvg": "Withdrawn (Endorsed Mélenchon)",
-      "statusEn": "WITHDRAWN (Nov 30, 2026) — Endorsed Jean-Luc Mélenchon (Member Vote Dec 10–13)",
-      "statusFr": "RETRAIT (30 nov. 2026) — Soutient Jean-Luc Mélenchon (vote des adhérents du 10 au 13 déc.)",
-      "bioEn": "National secretary of Les Écologistes who announced on November 30, 2026 the withdrawal of her presidential bid to campaign for Jean-Luc Mélenchon under a joint programmatic and legislative pact (95 constituencies reserved for Greens), subject to party member ratification on December 10–13.",
-      "bioFr": "Secrétaire nationale des Écologistes ayant annoncé le 30 novembre 2026 le retrait de sa candidature au profit de Jean-Luc Mélenchon dans le cadre d'un accord programmatique et législatif (95 circonscriptions réservées), soumis au vote des adhérents du 10 au 13 décembre.",
+      "statusEn": "WITHDRAWN (Nov 30, 2026) — Endorsed Jean-Luc Mélenchon (Ratified Dec 15)",
+      "statusFr": "RETRAIT (30 nov. 2026) — Soutient Jean-Luc Mélenchon (ratifié le 15 déc.)",
+      "bioEn": "National secretary of Les Écologistes who withdrew her presidential bid to campaign for Jean-Luc Mélenchon under a joint programmatic and legislative pact, ratified by members on December 15, 2026.",
+      "bioFr": "Secrétaire nationale des Écologistes ayant retiré sa candidature au profit de Jean-Luc Mélenchon dans le cadre d'un accord programmatique et législatif, ratifié par les adhérents le 15 décembre 2026.",
       "pillarsEn": [
-        "Withdrew presidential bid on Nov 30, 2026 to back Jean-Luc Mélenchon",
+        "Withdrew presidential bid to back Jean-Luc Mélenchon",
         "Joint LFI–Écologistes legislative pact reserving 95 constituencies & budget discipline",
         "100% renewable electricity, food social security & pesticide phase-out"
       ],
       "pillarsFr": [
-        "Retrait de sa candidature le 30 nov. 2026 pour faire campagne pour Jean-Luc Mélenchon",
+        "Retrait de sa candidature pour faire campagne pour Jean-Luc Mélenchon",
         "Accord législatif commun avec LFI réservant 95 circonscriptions aux Écologistes",
         "100 % d'énergies renouvelables, sécurité sociale de l'alimentation et sortie des pesticides"
       ]
     }
   ],
   "news": [
+    {
+      "id": "n_dec16_cassation_qpc",
+      "dateEn": "Dec 16, 2026",
+      "dateFr": "16 déc. 2026",
+      "source": "AFP / Le Monde",
+      "titleEn": "Cour de cassation examines priority constitutional questions raised by Marine Le Pen's defense",
+      "titleFr": "La Cour de cassation examine les questions prioritaires de constitutionnalité soulevées par la défense de Marine Le Pen",
+      "summaryEn": "On December 16, 2026, the Cour de cassation held a crucial hearing to review constitutional questions raised in Marine Le Pen's appeal, which could impact the judicial timeline ahead of the 2027 election.",
+      "summaryFr": "La Cour de cassation a tenu le 16 décembre 2026 une audience clé pour examiner les questions prioritaires de constitutionnalité soulevées par la défense de Marine Le Pen dans le cadre de son pourvoi."
+    },
+    {
+      "id": "n_dec16_philippe_attal",
+      "dateEn": "Dec 16, 2026",
+      "dateFr": "16 déc. 2026",
+      "source": "BFMTV / Anadolu Ajansı",
+      "titleEn": "Édouard Philippe acknowledges polling lag while Gabriel Attal confirms independent campaign continuation",
+      "titleFr": "Édouard Philippe reconnaît son retard dans les sondages tandis que Gabriel Attal confirme le maintien de sa campagne",
+      "summaryEn": "Speaking on December 16, 2026, Édouard Philippe acknowledged lagging behind in recent polling while maintaining his presidential run, as Gabriel Attal formally confirmed his candidacy following the collapse of a joint center-right primary.",
+      "summaryFr": "S'exprimant le 16 décembre 2026, Édouard Philippe a reconnu son recul dans les enquêtes d'opinion tout en maintenant sa course, tandis que Gabriel Attal a confirmé le maintien de sa candidature après l'échec d'une primaire commune."
+    },
+    {
+      "id": "n_dec15_opinionway_poll",
+      "dateEn": "Dec 15, 2026",
+      "dateFr": "15 déc. 2026",
+      "source": "OpinionWay / CNews",
+      "titleEn": "OpinionWay poll places David Lisnard at 18% and shows him leading Marine Le Pen in second-round runoff",
+      "titleFr": "Un sondage OpinionWay place David Lisnard à 18 % et le donne vainqueur face à Marine Le Pen au second tour",
+      "summaryEn": "Published on December 15, 2026, an OpinionWay survey for CNews (fieldwork Dec 14–15, sample 1,001) places David Lisnard at 18% in the first round and records a 51% to 49% victory over Marine Le Pen in runoff testing.",
+      "summaryFr": "Publié le 15 décembre 2026, un sondage OpinionWay pour CNews (terrain 14–15 déc., échantillon 1 001) crédite David Lisnard de 18 % au premier tour et le donne vainqueur à 51 % contre 49 % face à Marine Le Pen au second tour."
+    },
     {
       "id": "n_dec15_ecol_ratification",
       "dateEn": "Dec 15, 2026",
@@ -831,26 +861,6 @@
       "summaryFr": "S'achevant le 13 décembre 2026, la consultation interne des adhérents des Écologistes entérine la ratification de l'accord législatif et présidentiel conclu avec La France insoumise."
     },
     {
-      "id": "n_dec12_lisnard_preview",
-      "dateEn": "Dec 12, 2026",
-      "dateFr": "12 déc. 2026",
-      "source": "The Guardian / AFP",
-      "titleEn": "Cannes mayor David Lisnard prepares for major presidential rally amid soaring poll numbers",
-      "titleFr": "Le maire de Cannes David Lisnard s'apprête à tenir son grand meeting présidentiel sur fond de forte hausse dans les sondages",
-      "summaryEn": "Ahead of his major campaign rally on December 13, 2026, David Lisnard received international profiling as a free-market conservative challenger gaining significant momentum against Marine Le Pen.",
-      "summaryFr": "À la veille de son grand meeting de campagne le 13 décembre 2026, David Lisnard a fait l'objet d'une attention internationale en tant que challenger conservateur libéral en forte dynamique face à Marine Le Pen."
-    },
-    {
-      "id": "n_dec11_glucksmann_lisnard",
-      "dateEn": "Dec 11, 2026",
-      "dateFr": "11 déc. 2026",
-      "source": "LCP / TV5Monde",
-      "titleEn": "Raphaël Glucksmann condemns David Lisnard's proposal on nationality for naturalized dual nationals",
-      "titleFr": "Raphaël Glucksmann condamne la proposition de David Lisnard sur la nationalité des binationaux",
-      "summaryEn": "On December 11, 2026, Raphaël Glucksmann sharply criticized David Lisnard's suggestion on France 2 regarding naturalized dual nationals, calling it dangerous and demagogic.",
-      "summaryFr": "Le 11 décembre 2026, Raphaël Glucksmann a vivement critiqué la suggestion de David Lisnard sur France 2 concernant les binationaux naturalisés, qualifiant cette proposition de dangereuse et démagogique."
-    },
-    {
       "id": "n_dec11_ifop_poll",
       "dateEn": "Dec 11, 2026",
       "dateFr": "11 déc. 2026",
@@ -869,16 +879,6 @@
       "titleFr": "Un décret fixe la date limite pour établir une procuration au vendredi précédant chaque tour en 2027",
       "summaryEn": "A decree published in December 2026 formally updates the electoral code, setting the deadline for voters to establish a proxy vote at midnight on the Friday preceding each round of the 2027 presidential election.",
       "summaryFr": "Un décret publié en décembre 2026 modifie le code électoral et fixe la date limite d'établissement des procurations au vendredi précédant chaque tour du scrutin présidentiel."
-    },
-    {
-      "id": "n_dec10_lisnard_heure",
-      "dateEn": "Dec 10, 2026",
-      "dateFr": "10 déc. 2026",
-      "source": "France 2 / L'Heure de vérité",
-      "titleEn": "David Lisnard faces primetime scrutiny on France 2 to present his presidential platform",
-      "titleFr": "David Lisnard passe l'épreuve de 'L'Heure de vérité' sur France 2 pour détailler son projet présidentiel",
-      "summaryEn": "On December 10, 2026, David Lisnard was the featured guest on a special primetime edition of 'L'Heure de vérité' presented by Caroline Roux on France 2.",
-      "summaryFr": "Le 10 décembre 2026, David Lisnard a été l'invité d'une émission spéciale de 'L'Heure de vérité' présentée par Caroline Roux sur France 2."
     },
     {
       "id": "n_dec9_senate_budget",
@@ -902,6 +902,16 @@
     }
   ],
   "factChecks": [
+    {
+      "id": "fc_dec16_cassation",
+      "dateEn": "Dec 16, 2026",
+      "dateFr": "16 déc. 2026",
+      "verdict": "CONTEXT",
+      "claimEn": "\"The Cour de cassation hearing on December 16, 2026 automatically grants Marine Le Pen immunity from her trial before the presidential election.\"",
+      "claimFr": "\"L'audience de la Cour de cassation du 16 décembre 2026 accorde automatiquement à Marine Le Pen l'immunité contre son procès avant l'élection présidentielle.\"",
+      "analysisEn": "Needs context: The hearing concerns priority constitutional questions (QPC). If transmitted to the Constitutional Council, a decision could be delayed until June (after the election); however, if rejected, the appeal ruling will be examined in early March 2027, with a final verdict before the first round.",
+      "analysisFr": "À nuancer : l'audience porte sur des questions prioritaires de constitutionnalité (QPC). Si elles sont transmises au Conseil constitutionnel, l'examen sera reporté à juin (après l'élection) ; en cas de rejet, le pourvoi sera jugé début mars 2027, avec une décision avant le premier tour."
+    },
     {
       "id": "fc_dec15_ecol_vote",
       "dateEn": "Dec 15, 2026",
@@ -933,16 +943,6 @@
       "analysisFr": "À nuancer : si la coalition consolide la gauche radicale et écologique derrière Mélenchon, les sondages le montrent au coude-à-coude avec David Lisnard pour la deuxième place, la volatilité des électeurs restants étant particulièrement élevée."
     },
     {
-      "id": "fc_dec12_lisnard_comparison",
-      "dateEn": "Dec 12, 2026",
-      "dateFr": "12 déc. 2026",
-      "verdict": "CONTEXT",
-      "claimEn": "\"David Lisnard's proposed public spending cuts are identical to Javier Milei's reforms in Argentina.\"",
-      "claimFr": "\"Les coupes de dépenses publiques proposées par David Lisnard sont identiques aux réformes de Javier Milei en Argentine.\"",
-      "analysisEn": "Needs context: While international commentators draw comparisons due to Lisnard's aggressive rhetoric against the 'bloated state' and bureaucratic agencies, his framework operates within the French constitutional and European institutional framework rather than radical dollarization or complete abolition of state ministries.",
-      "analysisFr": "À nuancer : si des commentateurs internationaux établissent des parallèles en raison de la rhétorique anti-bureaucratique de Lisnard, son projet s'inscrit dans le cadre institutionnel français et européen, bien loin de la dollarisation ou de la suppression radicale de ministères."
-    },
-    {
       "id": "fc_dec11_ifop_tie",
       "dateEn": "Dec 11, 2026",
       "dateFr": "11 déc. 2026",
@@ -971,16 +971,6 @@
       "claimFr": "\"L'accord présidentiel entre LFI et Les Écologistes est déjà définitivement entériné.\"",
       "analysisEn": "Needs context: While Marine Tondelier announced the coalition pact with Jean-Luc Mélenchon on November 30, Les Écologistes' party rules require a membership ratification vote scheduled for December 10–13, 2026 before the withdrawal becomes formal.",
       "analysisFr": "À nuancer : si Marine Tondelier a annoncé l'accord de coalition avec Jean-Luc Mélenchon le 30 novembre, les statuts des Écologistes imposent une consultation des adhérents prévoyant le vote du 10 au 13 décembre 2026 pour le valider définitivement."
-    },
-    {
-      "id": "fc1",
-      "dateEn": "Dec 2, 2026",
-      "dateFr": "2 déc. 2026",
-      "verdict": "CONTEXT",
-      "claimEn": "\"David Lisnard already leads Jean-Luc Mélenchon in all first-round polls.\"",
-      "claimFr": "\"David Lisnard devance déjà Jean-Luc Mélenchon dans tous les sondages de 1er tour.\"",
-      "analysisEn": "Needs context: Lisnard overtakes Mélenchon only in specific hypothetical or single-institute configurations where center-right competitors withdraw. In multi-candidate baseline polls, Mélenchon generally retains second place.",
-      "analysisFr": "À nuancer : Lisnard ne devance Mélenchon que dans des hypothèses spécifiques ou des configurations de désistement. Dans les scénarios de premier tour standard, Mélenchon conserve généralement la deuxième place."
     }
   ]
 }
