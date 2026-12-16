@@ -1,4 +1,5 @@
-- Updated observatory metadata to December 15, 2026 (`meta.lastUpdated`, `meta.displayDateEn`, `meta.displayDateFr`).
-- Added a new news item for December 15, 2026 covering the official formalization of the 67% member approval by Les Écologistes for the joint LFI legislative and presidential pact following the electronic vote concluded on December 13.
-- Added a new fact-check entry verifying the 67% member ratification result of the LFI-Écologistes coalition agreement.
-- Maintained strict cross-section consistency across polling tables (`pollTable`), institute tracking (`institutes`), scenarios, and runoff matchups (`runoffs`) reflecting the latest December 2026 survey waves (Ifop Dec 7–9, OpinionWay Dec 8–9, Odoxa Dec 2–3, and Toluna Harris Interactive Dec 2–3).
+- Updated OpinionWay poll data (fieldwork Dec 14–15, 2026, sample 1,001, published Dec 15, 2026): Marine Le Pen at 32%, Jean-Luc Mélenchon at 19%, David Lisnard at 18%, Raphaël Glucksmann at 12%, Édouard Philippe at 7%. In runoff testing, David Lisnard leads Marine Le Pen 51% to 49%.
+- Synchronized `institutes`, `pollTable`, and `runoffs` matrices to reflect the latest OpinionWay survey.
+- Added news items covering the Cour de cassation hearing on Marine Le Pen's QPC (Dec 16, 2026), Édouard Philippe acknowledging poll lag on BFMTV, and Gabriel Attal confirming the maintenance of his candidacy (Dec 16, 2026).
+- Added a new fact-check regarding the legal and constitutional implications of the Cour de cassation review for Marine Le Pen's 2027 eligibility.
+- Advanced metadata to December 16, 2026 (`meta.lastUpdated`: `2026-12-16`).
