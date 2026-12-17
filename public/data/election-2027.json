@@ -34,9 +34,9 @@
       {
         "labelEn": "Runoff matchup (Lisnard vs. Le Pen)",
         "labelFr": "Duel de second tour (Lisnard vs. Le Pen)",
-        "value": "Lisnard 49% – Le Pen 51%",
-        "subEn": "Ifop survey published Dec 16, 2026",
-        "subFr": "Enquête Ifop publiée le 16 décembre 2026",
+        "value": "Lisnard 53% – Le Pen 47%",
+        "subEn": "Odoxa survey published Dec 8, 2026",
+        "subFr": "Enquête Odoxa publiée le 8 décembre 2026",
         "accent": "sky"
       },
       {
@@ -430,16 +430,16 @@
       "poll1Institute": "Ifop-Fiducial",
       "poll1DatesEn": "Dec 14–16, 2026 (Published Dec 16, 2026)",
       "poll1DatesFr": "14–16 déc. 2026 (Publié le 16 déc. 2026)",
-      "poll2Label": "OPINIONWAY (14–15 DEC 2026, PUB. 15 DEC)",
-      "poll2Institute": "OpinionWay",
-      "poll2DatesEn": "Dec 14–15, 2026 (Published Dec 15, 2026)",
-      "poll2DatesFr": "14–15 déc. 2026 (Publié le 15 déc. 2026)",
+      "poll2Label": "ODOXA (2–3 DEC 2026, PUB. 8 DEC)",
+      "poll2Institute": "Odoxa",
+      "poll2DatesEn": "Dec 2–3, 2026 (Published Dec 8, 2026)",
+      "poll2DatesFr": "2–3 déc. 2026 (Publié le 8 déc. 2026)",
       "lePenIfop": 51,
       "oppIfop": 49,
-      "lePenOw": 49,
-      "oppOw": 51,
-      "noteEn": "Records 49% against Marine Le Pen in Ifop runoff testing (fieldwork Dec 14–16, published Dec 16, 2026, sample 1,605) and leads 51% to 49% in OpinionWay runoff testing (fieldwork Dec 14–15, published Dec 15, 2026, sample 1,001) while retaining conservative and moderate backing.",
-      "noteFr": "Recueille 49 % face à Marine Le Pen dans le test de second tour Ifop (terrain 14–16 déc., publié le 16 déc. 2026, échantillon 1 605) et l'emporte 51 % contre 49 % chez OpinionWay (terrain 14–15 déc., publié le 15 déc. 2026, échantillon 1 001) tout en mobilisant l'électorat modéré."
+      "lePenOw": 47,
+      "oppOw": 53,
+      "noteEn": "Records 49% against Marine Le Pen in Ifop runoff testing (fieldwork Dec 14–16, published Dec 16, 2026, sample 1,605) and leads 53% to 47% in Odoxa runoff testing (fieldwork Dec 2–3, published Dec 8, 2026, sample 1,302) while retaining conservative and moderate backing.",
+      "noteFr": "Recueille 49 % face à Marine Le Pen dans le test de second tour Ifop (terrain 14–16 déc., publié le 16 déc. 2026, échantillon 1 605) et l'emporte 53 % contre 47 % chez Odoxa (terrain 2–3 déc., publié le 8 déc. 2026, échantillon 1 302) tout en mobilisant l'électorat modéré."
     },
     {
       "id": "philippe",
