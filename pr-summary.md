@@ -1,5 +1,5 @@
-- Updated Ifop-Fiducial survey entry in institutes, pollTable, and runoffs to reflect the newly published Wave 9 barometer (fieldwork Dec 14–16, 2026, sample 1,605).
-- Updated candidate polling figures in pollTable for Marine Le Pen (31.5%), Jean-Luc Mélenchon (19%), David Lisnard (17%), Raphaël Glucksmann (11.5%), Édouard Philippe (6%), and Gabriel Attal (3%) based on the latest Ifop data.
-- Synchronized runoff matchup figures and labels for Ifop across all head-চন্দ্র-to-head scenarios (Lisnard vs. Le Pen at 49%-51%, Glucksmann vs. Le Pen at 45%-55%, Mélenchon vs. Le Pen at 34%-66%, Philippe vs. Le Pen at 43%-57%).
-- Added news item covering the release of the Ifop Wave 9 barometer on December 16, 2026.
-- Updated overview headlines, lead paragraphs, and KPI subtitles to reflect the mid-December polling consensus.
+- Updated observatory metadata to December 17, 2026 (`meta.lastUpdated`, `displayDateEn`, `displayDateFr`).
+- Integrated Odoxa (fieldwork Dec 2–3, published Dec 8, 2026) and Ifop-Fiducial (fieldwork Dec 14–16, published Dec 16, 2026) survey data into the runoff matrix, highlighting David Lisnard's 53%-47% runoff victory over Marine Le Pen in Odoxa testing.
+- Refreshed overview headlines, lead paragraphs, and KPIs to capture mid-December polling trends and campaign milestones, including David Lisnard's 15,000-strong Lyon rally (Dec 13) and Les Écologistes' formal 67% member ratification of the LFI coalition pact (Dec 15).
+- Maintained the strict 4-column first-round polling matrix (`pollTable`) alongside statutory institute tracking (`institutes`) for Odoxa, Ifop, OpinionWay, Cluster17, and Toluna Harris Interactive.
+- Verified and preserved all recent news developments and constitutional fact-checks up to December 17, 2026.
