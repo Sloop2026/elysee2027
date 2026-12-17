@@ -1,5 +1,5 @@
-- Updated OpinionWay poll data (fieldwork Dec 14–15, 2026, sample 1,001, published Dec 15, 2026): Marine Le Pen at 32%, Jean-Luc Mélenchon at 19%, David Lisnard at 18%, Raphaël Glucksmann at 12%, Édouard Philippe at 7%. In runoff testing, David Lisnard leads Marine Le Pen 51% to 49%.
-- Synchronized `institutes`, `pollTable`, and `runoffs` matrices to reflect the latest OpinionWay survey.
-- Added news items covering the Cour de cassation hearing on Marine Le Pen's QPC (Dec 16, 2026), Édouard Philippe acknowledging poll lag on BFMTV, and Gabriel Attal confirming the maintenance of his candidacy (Dec 16, 2026).
-- Added a new fact-check regarding the legal and constitutional implications of the Cour de cassation review for Marine Le Pen's 2027 eligibility.
-- Advanced metadata to December 16, 2026 (`meta.lastUpdated`: `2026-12-16`).
+- Updated Ifop-Fiducial survey entry in institutes, pollTable, and runoffs to reflect the newly published Wave 9 barometer (fieldwork Dec 14–16, 2026, sample 1,605).
+- Updated candidate polling figures in pollTable for Marine Le Pen (31.5%), Jean-Luc Mélenchon (19%), David Lisnard (17%), Raphaël Glucksmann (11.5%), Édouard Philippe (6%), and Gabriel Attal (3%) based on the latest Ifop data.
+- Synchronized runoff matchup figures and labels for Ifop across all head-চন্দ্র-to-head scenarios (Lisnard vs. Le Pen at 49%-51%, Glucksmann vs. Le Pen at 45%-55%, Mélenchon vs. Le Pen at 34%-66%, Philippe vs. Le Pen at 43%-57%).
+- Added news item covering the release of the Ifop Wave 9 barometer on December 16, 2026.
+- Updated overview headlines, lead paragraphs, and KPI subtitles to reflect the mid-December polling consensus.
