@@ -1,5 +1,4 @@
-- Updated observatory metadata to December 17, 2026 (`meta.lastUpdated`, `displayDateEn`, `displayDateFr`).
-- Integrated Odoxa (fieldwork Dec 2–3, published Dec 8, 2026) and Ifop-Fiducial (fieldwork Dec 14–16, published Dec 16, 2026) survey data into the runoff matrix, highlighting David Lisnard's 53%-47% runoff victory over Marine Le Pen in Odoxa testing.
-- Refreshed overview headlines, lead paragraphs, and KPIs to capture mid-December polling trends and campaign milestones, including David Lisnard's 15,000-strong Lyon rally (Dec 13) and Les Écologistes' formal 67% member ratification of the LFI coalition pact (Dec 15).
-- Maintained the strict 4-column first-round polling matrix (`pollTable`) alongside statutory institute tracking (`institutes`) for Odoxa, Ifop, OpinionWay, Cluster17, and Toluna Harris Interactive.
-- Verified and preserved all recent news developments and constitutional fact-checks up to December 17, 2026.
+- **Polling Updates**: Integrated Ifop-Fiducial Wave 9 (fieldwork Dec 14–16, 2026, sample 1,605) and OpinionWay mid-December survey (fieldwork Dec 14–15, 2026, sample 1,001), cementing Marine Le Pen in the lead (31.5%–32%), Jean-Luc Mélenchon second (19%), and David Lisnard surging (17%–18%).
+- **Judicial Developments**: Added news and fact-checks regarding the Cour de cassation's rejection of Marine Le Pen's QPC on Dec 16, 2026, scheduling her appeal hearing for March 4, 2027, and Jean-Luc Mélenchon's critical remarks on the electoral calendar.
+- **Political Strategy**: Documented Édouard Philippe's acknowledgment of his polling lag on BFMTV, Gabriel Attal's confirmation of his independent campaign continuation, and the formal ratification by Les Écologistes (67% member approval) of their coalition pact with LFI.
+- **Overview & KPIs**: Refreshed overview headline, lead paragraphs, and KPIs to capture the tightening 2nd-place race between David Lisnard and Jean-Luc Mélenchon.

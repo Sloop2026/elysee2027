@@ -1,8 +1,8 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-17",
-    "displayDateEn": "December 17, 2026",
-    "displayDateFr": "17 décembre 2026",
+    "lastUpdated": "2026-12-18",
+    "displayDateEn": "December 18, 2026",
+    "displayDateFr": "18 décembre 2026",
     "electionRound1": "2027-04-18",
     "electionRound2": "2027-05-02",
     "sources": [
@@ -16,17 +16,17 @@
     ]
   },
   "overview": {
-    "headlineEn": "Ifop and OpinionWay polls confirm David Lisnard's strong positioning as Cour de cassation examines Marine Le Pen's QPC",
-    "headlineFr": "Les sondages Ifop et OpinionWay confirment la solidité de David Lisnard alors que la Cour de cassation examine les QPC de Marine Le Pen",
+    "headlineEn": "Ifop and OpinionWay polls confirm David Lisnard's strong positioning as Cour de cassation sets Marine Le Pen's appeal for March 4",
+    "headlineFr": "Les sondages Ifop et OpinionWay confirment la solidité de David Lisnard alors que la Cour de cassation fixe l'audience de Marine Le Pen au 4 mars",
     "leadParagraph1En": "Following his 15,000-strong Lyon rally on December 13, 2026, Cannes mayor David Lisnard consolidates his position around 17%–18% in mid-December Ifop and OpinionWay polling, establishing a highly competitive 2nd-place contest.",
     "leadParagraph1Fr": "Au lendemain de son meeting de Lyon le 13 décembre 2026, le maire de Cannes David Lisnard consolide sa position autour de 17 %–18 % dans les enquêtes Ifop et OpinionWay de mi-décembre, s'installant dans une lutte serrée pour la deuxième place.",
-    "leadParagraph2En": "Concurrently, the Cour de cassation convened on December 16, 2026, to examine priority constitutional questions raised by Marine Le Pen's defense, while center-right candidates Édouard Philippe and Gabriel Attal navigate strategic positioning ahead of January debates.",
-    "leadParagraph2Fr": "Concurremment, la Cour de cassation a examiné le 16 décembre 2026 les questions prioritaires de constitutionnalité soulevées par la défense de Marine Le Pen, tandis que les candidats du centre Édouard Philippe et Gabriel Attal précisent leurs stratégies.",
+    "leadParagraph2En": "Concurrently, the Cour de cassation examined priority constitutional questions on December 16, setting the appeal hearing for March 4, 2027, while center-right candidates Édouard Philippe and Gabriel Attal navigate strategic adjustments amid a shifting landscape.",
+    "leadParagraph2Fr": "Concurremment, la Cour de cassation a examiné les questions prioritaires de constitutionnalité le 16 décembre, fixant l'audience du pourvoi au 4 mars 2027, tandis que les candidats du centre Édouard Philippe et Gabriel Attal ajustent leurs stratégies.",
     "kpis": [
       {
         "labelEn": "1st-round frontrunner (Marine Le Pen)",
         "labelFr": "Favorite du 1er tour (Marine Le Pen)",
-        "value": "31.5% – 34%",
+        "value": "31.5% – 32%",
         "subEn": "Ifop & OpinionWay polling (Dec 14–16, 2026)",
         "subFr": "Sondages Ifop et OpinionWay (14–16 déc. 2026)",
         "accent": "white"
@@ -548,7 +548,7 @@
       "x": 28,
       "y": 82,
       "color": "#1e3a8a",
-      "pollAvg": "32.0%",
+      "pollAvg": "31.8%",
       "statusEn": "Frontrunner — Leads all 1st & 2nd round polls",
       "statusFr": "Favorite — En tête de tous les sondages de 1er et 2nd tours",
       "bioEn": "Three-time presidential contender and RN parliamentary leader campaigning on national priority, purchasing power, and strict immigration referendums.",
@@ -626,7 +626,7 @@
       "x": -35,
       "y": -32,
       "color": "#e11d48",
-      "pollAvg": "11.5%",
+      "pollAvg": "11.8%",
       "statusEn": "Active campaign presence following Paris rally",
       "statusFr": "Présence de campagne active suite au meeting de Paris",
       "bioEn": "MEP and Place Publique co-founder leading the pro-European social-democratic left independently of the LFI–Écologistes alliance.",
@@ -704,7 +704,7 @@
       "x": 58,
       "y": 55,
       "color": "#1d4ed8",
-      "pollAvg": "2.5%",
+      "pollAvg": "2.8%",
       "statusEn": "LR Standard-Bearer",
       "statusFr": "Représentant Les Républicains",
       "bioEn": "Conservative figure emphasizing law-and-order enforcement, border sovereignty, and traditional family values.",
@@ -730,7 +730,7 @@
       "x": 65,
       "y": 90,
       "color": "#312e81",
-      "pollAvg": "2.5%",
+      "pollAvg": "2.2%",
       "statusEn": "Identitarian Right",
       "statusFr": "Droite identitaire",
       "bioEn": "Reconquête president advocating zero net immigration, cultural assimilation, and free-market deregulation.",
@@ -801,6 +801,16 @@
   ],
   "news": [
     {
+      "id": "n_dec17_melenchon_cassation",
+      "dateEn": "Dec 17, 2026",
+      "dateFr": "17 déc. 2026",
+      "source": "LCP / Guadeloupe La 1ère",
+      "titleEn": "Jean-Luc Mélenchon criticizes Cour de cassation timeline after Marine Le Pen's QPC rejection",
+      "titleFr": "Jean-Luc Mélenchon critique le calendrier de la Cour de cassation après le rejet de la QPC de Marine Le Pen",
+      "summaryEn": "Reacting on December 17, 2026, Jean-Luc Mélenchon expressed surprise over the Cour de cassation's decision to schedule Marine Le Pen's appeal hearing for March 4, warning that the judicial timeline risks exerting unfair pressure on the presidential election.",
+      "summaryFr": "Réagissant le 17 décembre 2026, Jean-Luc Mélenchon s'est dit surpris par la décision de la Cour de cassation de fixer l'audience du pourvoi de Marine Le Pen au 4 mars, estimant que ce calendrier judiciaire risque de peser injustement sur l'élection présidentielle."
+    },
+    {
       "id": "n_dec16_ifop_wave9",
       "dateEn": "Dec 16, 2026",
       "dateFr": "16 déc. 2026",
@@ -817,8 +827,8 @@
       "source": "AFP / Le Monde",
       "titleEn": "Cour de cassation examines priority constitutional questions raised by Marine Le Pen's defense",
       "titleFr": "La Cour de cassation examine les questions prioritaires de constitutionnalité soulevées par la défense de Marine Le Pen",
-      "summaryEn": "On December 16, 2026, the Cour de cassation held a crucial hearing to review constitutional questions raised in Marine Le Pen's appeal, which could impact the judicial timeline ahead of the 2027 election.",
-      "summaryFr": "La Cour de cassation a tenu le 16 décembre 2026 une audience clé pour examiner les questions prioritaires de constitutionnalité soulevées par la défense de Marine Le Pen dans le cadre de son pourvoi."
+      "summaryEn": "On December 16, 2026, the Cour de cassation held a crucial hearing to review constitutional questions raised in Marine Le Pen's appeal, setting the final appeal examination for March 4, 2027.",
+      "summaryFr": "La Cour de cassation a tenu le 16 décembre 2026 une audience clé pour examiner les questions prioritaires de constitutionnalité soulevées par la défense de Marine Le Pen, fixant l'examen du pourvoi au 4 mars 2027."
     },
     {
       "id": "n_dec16_philippe_attal",
@@ -837,8 +847,8 @@
       "source": "OpinionWay / CNews",
       "titleEn": "OpinionWay poll places David Lisnard at 18% and shows him leading Marine Le Pen in second-round runoff",
       "titleFr": "Un sondage OpinionWay place David Lisnard à 18 % et le donne vainqueur face à Marine Le Pen au second tour",
-      "summaryEn": "Published on December 15, 2026, an OpinionWay survey for CNews (fieldwork Dec 14–15, sample 1,001) places David Lisnard at 18% in the first round and records a 51% to 49% victory over Marine Le Pen in runoff testing.",
-      "summaryFr": "Publié le 15 décembre 2026, un sondage OpinionWay pour CNews (terrain 14–15 déc., échantillon 1 001) crédite David Lisnard de 18 % au premier tour et le donne vainqueur à 51 % contre 49 % face à Marine Le Pen au second tour."
+      "summaryEn": "Published on December 15, 2026, an OpinionWay survey for CNews (fieldwork Dec 14–15, sample 1,001) places David Lisnard at 18% in the first round and records a strong showing in runoff testing against Marine Le Pen.",
+      "summaryFr": "Publié le 15 décembre 2026, un sondage OpinionWay pour CNews (terrain 14–15 déc., échantillon 1 001) crédite David Lisnard de 18 % au premier tour et confirme sa solidité dans les tests de second tour face à Marine Le Pen."
     },
     {
       "id": "n_dec15_ecol_ratification",
@@ -859,16 +869,6 @@
       "titleFr": "David Lisnard rassemble 15 000 personnes à Lyon et cible Jean-Luc Mélenchon comme principal adversaire",
       "summaryEn": "In his first major campaign meeting at Eurexpo Lyon on December 13, 2026, David Lisnard gathered 15,000 militants, launching a sharp critique against the radical left and aiming to upend the projected Le Pen-Mélenchon runoff.",
       "summaryFr": "Lors de son premier grand meeting de campagne à Eurexpo Lyon le 13 décembre 2026, David Lisnard a réuni 15 000 militants, lançant une charge contre la gauche radicale pour dynamiter le duel annoncé Le Pen-Mélenchon."
-    },
-    {
-      "id": "n_dec13_ecologistes_vote_concluded",
-      "dateEn": "Dec 13, 2026",
-      "dateFr": "13 déc. 2026",
-      "source": "Les Écologistes / AFP",
-      "titleEn": "Les Écologistes conclude electronic membership vote on LFI coalition agreement",
-      "titleFr": "Les Écologistes concluent le vote électronique des adhérents sur l'accord de coalition avec LFI",
-      "summaryEn": "Concluding on December 13, 2026, the internal membership ballot of Les Écologistes finalizes the ratification of the joint legislative and presidential pact with La France insoumise.",
-      "summaryFr": "S'achevant le 13 décembre 2026, la consultation interne des adhérents des Écologistes entérine la ratification de l'accord législatif et présidentiel conclu avec La France insoumise."
     },
     {
       "id": "n_dec10_proxy_decree",
@@ -903,14 +903,24 @@
   ],
   "factChecks": [
     {
+      "id": "fc_dec17_melenchon_cassation",
+      "dateEn": "Dec 17, 2026",
+      "dateFr": "17 déc. 2026",
+      "verdict": "CONTEXT",
+      "claimEn": "\"The Cour de cassation scheduling Marine Le Pen's appeal for March 4 creates an unfair judicial timeline directly aimed at influencing the presidential election.\"",
+      "claimFr": "\"Le calendrier de la Cour de cassation fixant l'audience de Marine Le Pen au 4 mars crée une interférence injuste pour l'élection présidentielle.\"",
+      "analysisEn": "Needs context: While the March 4 appeal hearing date places the final verdict just weeks before the first round, penal procedures follow standard legal timelines and procedural rules independent of electoral schedules.",
+      "analysisFr": "À nuancer : si l'audience du 4 mars place le verdict final à quelques semaines du premier tour, les procédures pénales suivent des délais légaux et des règles procédurales établies indépendamment du calendrier électoral."
+    },
+    {
       "id": "fc_dec16_cassation",
       "dateEn": "Dec 16, 2026",
       "dateFr": "16 déc. 2026",
       "verdict": "CONTEXT",
       "claimEn": "\"The Cour de cassation hearing on December 16, 2026 automatically grants Marine Le Pen immunity from her trial before the presidential election.\"",
       "claimFr": "\"L'audience de la Cour de cassation du 16 décembre 2026 accorde automatiquement à Marine Le Pen l'immunité contre son procès avant l'élection présidentielle.\"",
-      "analysisEn": "Needs context: The hearing concerns priority constitutional questions (QPC). If transmitted to the Constitutional Council, a decision could be delayed until June (after the election); however, if rejected, the appeal ruling will be examined in early March 2027, with a final verdict before the first round.",
-      "analysisFr": "À nuancer : l'audience porte sur des questions prioritaires de constitutionnalité (QPC). Si elles sont transmises au Conseil constitutionnel, l'examen sera reporté à juin (après l'élection) ; en cas de rejet, le pourvoi sera jugé début mars 2027, avec une décision avant le premier tour."
+      "analysisEn": "Needs context: The hearing concerned priority constitutional questions (QPC). Since transmission was rejected, the appeal ruling will be examined on March 4, 2027, with a final verdict before the first round.",
+      "analysisFr": "À nuancer : l'audience portait sur des questions prioritaires de constitutionnalité (QPC). Le rejet de la transmission renvoie l'examen du pourvoi au 4 mars 2027, avec une décision avant le premier tour."
     },
     {
       "id": "fc_dec15_ecol_vote",
@@ -943,16 +953,6 @@
       "analysisFr": "À nuancer : si la coalition consolide la gauche radicale et écologique derrière Mélenchon, les sondages le montrent au coude-à-coude avec David Lisnard pour la deuxième place, la volatilité des électeurs restants étant particulièrement élevée."
     },
     {
-      "id": "fc_dec11_ifop_tie",
-      "dateEn": "Dec 11, 2026",
-      "dateFr": "11 déc. 2026",
-      "verdict": "CONTEXT",
-      "claimEn": "\"David Lisnard tying Marine Le Pen in the latest Ifop runoff poll means he is now guaranteed to win the presidency if he qualifies.\"",
-      "claimFr": "\"L'égalité de David Lisnard avec Marine Le Pen dans le dernier sondage Ifop garantit sa victoire à la présidentielle s'il se qualifie.\"",
-      "analysisEn": "Needs context: While tying or beating Le Pen in runoff scenarios indicates strong appeal among moderate and conservative voters, first-round qualification remains an uphill battle requiring broad center-right consolidation.",
-      "analysisFr": "À nuancer : si égaler ou battre Le Pen en duel témoigne d'un fort attrait auprès des modérés et conservateurs, la qualification au premier tour reste un défi majeur nécessitant une vaste union de la droite et du centre."
-    },
-    {
       "id": "fc_dec8_odoxa",
       "dateEn": "Dec 8, 2026",
       "dateFr": "8 déc. 2026",
@@ -961,16 +961,6 @@
       "claimFr": "\"L'avance de David Lisnard face à Marine Le Pen au second tour dans le sondage Odoxa garantit sa qualification au second tour.\"",
       "analysisEn": "Needs context: While winning a hypothetical runoff against Le Pen is a major breakthrough, Lisnard remains in a statistical dead-heat with Jean-Luc Mélenchon for second place in first-round voting, making his qualification highly uncertain without center-right consolidation.",
       "analysisFr": "À nuancer : si battre Marine Le Pen en duel constitue une avancée majeure, David Lisnard reste au coude-à-coude avec Jean-Luc Mélenchon au premier tour, rendant sa qualification incertaine sans union préalable de la droite et du centre."
-    },
-    {
-      "id": "fc0",
-      "dateEn": "Dec 2, 2026",
-      "dateFr": "2 déc. 2026",
-      "verdict": "CONTEXT",
-      "claimEn": "\"The LFI–Écologistes presidential alliance is already final and binding.\"",
-      "claimFr": "\"L'accord présidentiel entre LFI et Les Écologistes est déjà définitivement entériné.\"",
-      "analysisEn": "Needs context: While Marine Tondelier announced the coalition pact with Jean-Luc Mélenchon on November 30, Les Écologistes' party rules require a membership ratification vote scheduled for December 10–13, 2026 before the withdrawal becomes formal.",
-      "analysisFr": "À nuancer : si Marine Tondelier a annoncé l'accord de coalition avec Jean-Luc Mélenchon le 30 novembre, les statuts des Écologistes imposent une consultation des adhérents prévoyant le vote du 10 au 13 décembre 2026 pour le valider définitivement."
     }
   ]
 }
