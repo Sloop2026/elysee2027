@@ -1,4 +1,5 @@
-- **Polling Updates**: Integrated Ifop-Fiducial Wave 9 (fieldwork Dec 14–16, 2026, sample 1,605) and OpinionWay mid-December survey (fieldwork Dec 14–15, 2026, sample 1,001), cementing Marine Le Pen in the lead (31.5%–32%), Jean-Luc Mélenchon second (19%), and David Lisnard surging (17%–18%).
-- **Judicial Developments**: Added news and fact-checks regarding the Cour de cassation's rejection of Marine Le Pen's QPC on Dec 16, 2026, scheduling her appeal hearing for March 4, 2027, and Jean-Luc Mélenchon's critical remarks on the electoral calendar.
-- **Political Strategy**: Documented Édouard Philippe's acknowledgment of his polling lag on BFMTV, Gabriel Attal's confirmation of his independent campaign continuation, and the formal ratification by Les Écologistes (67% member approval) of their coalition pact with LFI.
-- **Overview & KPIs**: Refreshed overview headline, lead paragraphs, and KPIs to capture the tightening 2nd-place race between David Lisnard and Jean-Luc Mélenchon.
+- Updated meta fields to December 19, 2026 (`lastUpdated`: "2026-12-19", `displayDateEn`: "December 19, 2026", `displayDateFr`: "19 décembre 2026").
+- Added news item for December 18, 2026: Former Prime Minister Bernard Cazeneuve offers political support to Raphaël Glucksmann to build a moderate left coalition.
+- Added news item for December 18, 2026: National Assembly President Yaël Braun-Pivet calls for a unified centrist candidate while explicitly excluding any alliance with David Lisnard or the National Rally.
+- Added new political fact-check regarding Bernard Cazeneuve's support for Raphaël Glucksmann (`fc_dec18_cazeneuve_support`).
+- Maintained strict 4-column polling matrix (`pollTable`) and Odoxa statutory tracking across institutes, runoffs, and scenarios.

@@ -1,8 +1,8 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-18",
-    "displayDateEn": "December 18, 2026",
-    "displayDateFr": "18 décembre 2026",
+    "lastUpdated": "2026-12-19",
+    "displayDateEn": "December 19, 2026",
+    "displayDateFr": "19 décembre 2026",
     "electionRound1": "2027-04-18",
     "electionRound2": "2027-05-02",
     "sources": [
@@ -16,12 +16,12 @@
     ]
   },
   "overview": {
-    "headlineEn": "Ifop and OpinionWay polls confirm David Lisnard's strong positioning as Cour de cassation sets Marine Le Pen's appeal for March 4",
-    "headlineFr": "Les sondages Ifop et OpinionWay confirment la solidité de David Lisnard alors que la Cour de cassation fixe l'audience de Marine Le Pen au 4 mars",
-    "leadParagraph1En": "Following his 15,000-strong Lyon rally on December 13, 2026, Cannes mayor David Lisnard consolidates his position around 17%–18% in mid-December Ifop and OpinionWay polling, establishing a highly competitive 2nd-place contest.",
-    "leadParagraph1Fr": "Au lendemain de son meeting de Lyon le 13 décembre 2026, le maire de Cannes David Lisnard consolide sa position autour de 17 %–18 % dans les enquêtes Ifop et OpinionWay de mi-décembre, s'installant dans une lutte serrée pour la deuxième place.",
-    "leadParagraph2En": "Concurrently, the Cour de cassation examined priority constitutional questions on December 16, setting the appeal hearing for March 4, 2027, while center-right candidates Édouard Philippe and Gabriel Attal navigate strategic adjustments amid a shifting landscape.",
-    "leadParagraph2Fr": "Concurremment, la Cour de cassation a examiné les questions prioritaires de constitutionnalité le 16 décembre, fixant l'audience du pourvoi au 4 mars 2027, tandis que les candidats du centre Édouard Philippe et Gabriel Attal ajustent leurs stratégies.",
+    "headlineEn": "Former PM Bernard Cazeneuve backs Raphaël Glucksmann as centrist divisions persist and Ifop polling confirms tight second-place race",
+    "headlineFr": "L'ancien Premier ministre Bernard Cazeneuve soutient Raphaël Glucksmann tandis que les divisions centristes persistent et que l'Ifop confirme une lutte serrée pour la 2e place",
+    "leadParagraph1En": "Following Bernard Cazeneuve's formal endorsement and political support on December 18, 2026, Raphaël Glucksmann's moderate left candidacy gains momentum as National Assembly President Yaël Braun-Pivet calls for a unified centrist standard-bearer.",
+    "leadParagraph1Fr": "Au lendemain du soutien politique apporté le 18 décembre 2026 par Bernard Cazeneuve, la candidature de la gauche sociale-démocrate de Raphaël Glucksmann prend de l'épaisseur, tandis que la présidente de l'Assemblée nationale Yaël Braun-Pivet plaide pour un rassemblement du centre.",
+    "leadParagraph2En": "Concurrently, mid-December polling confirms Marine Le Pen leading the first round around 31.5%, with Jean-Luc Mélenchon and David Lisnard locked in an intense, highly competitive contest for second place.",
+    "leadParagraph2Fr": "Concurremment, les sondages de mi-décembre confirment Marine Le Pen en tête du premier tour autour de 31,5 %, tandis que Jean-Luc Mélenchon et David Lisnard se livrent une bataille serrée pour la deuxième place.",
     "kpis": [
       {
         "labelEn": "1st-round frontrunner (Marine Le Pen)",
@@ -627,10 +627,10 @@
       "y": -32,
       "color": "#e11d48",
       "pollAvg": "11.8%",
-      "statusEn": "Active campaign presence following Paris rally",
-      "statusFr": "Présence de campagne active suite au meeting de Paris",
-      "bioEn": "MEP and Place Publique co-founder leading the pro-European social-democratic left independently of the LFI–Écologistes alliance.",
-      "bioFr": "Député européen et cofondateur de Place Publique incarnant la gauche sociale-démocrate et européenne en dehors de l'alliance LFI–Écologistes.",
+      "statusEn": "Backed by former PM Bernard Cazeneuve (Dec 18)",
+      "statusFr": "Soutenu par l'ancien Premier ministre Bernard Cazeneuve (18 déc.)",
+      "bioEn": "MEP and Place Publique co-founder leading the pro-European social-democratic left independently of the LFI–Écologistes alliance, bolstered by Bernard Cazeneuve's support.",
+      "bioFr": "Député européen et cofondateur de Place Publique incarnant la gauche sociale-démocrate et européenne en dehors de l'alliance LFI–Écologistes, renforcé par le soutien de Bernard Cazeneuve.",
       "pillarsEn": [
         "European defense & common industrial debt",
         "Repeal of 2023 pension reform & progressive wealth tax",
@@ -801,6 +801,26 @@
   ],
   "news": [
     {
+      "id": "n_dec18_cazeneuve_glucksmann",
+      "dateEn": "Dec 18, 2026",
+      "dateFr": "18 déc. 2026",
+      "source": "Reuters / AFP / Le Monde",
+      "titleEn": "Former Prime Minister Bernard Cazeneuve endorses Raphaël Glucksmann's presidential bid",
+      "titleFr": "L'ancien Premier ministre Bernard Cazeneuve apporte son soutien à la candidature de Raphaël Glucksmann",
+      "summaryEn": "In a joint press conference in Paris on December 18, 2026, former socialist Prime Minister Bernard Cazeneuve announced his political support for Raphaël Glucksmann, strengthening the moderate pro-European left outside the LFI alliance.",
+      "summaryFr": "Lors d'une conférence de presse conjointe à Paris le 18 décembre 2026, l'ancien Premier ministre socialiste Bernard Cazeneuve a annoncé son soutien politique à Raphaël Glucksmann, renforçant la gauche sociale-démocrate et européenne hors de l'alliance LFI."
+    },
+    {
+      "id": "n_dec18_braun_pivet",
+      "dateEn": "Dec 18, 2026",
+      "dateFr": "18 déc. 2026",
+      "source": "LCP / Association des journalistes parlementaires",
+      "titleEn": "Yaël Braun-Pivet calls for a unified centrist candidate while excluding alliances with David Lisnard or the RN",
+      "titleFr": "Yaël Braun-Pivet plaide pour un candidat unique du centre et exclut toute alliance avec David Lisnard ou le RN",
+      "summaryEn": "Speaking before the Association of Parliamentary Journalists on December 18, 2026, National Assembly President Yaël Braun-Pivet emphasized the necessity of a unified centrist candidate (citing Gabriel Attal and Édouard Philippe) while rejecting David Lisnard and the far right.",
+      "summaryFr": "S'exprimant devant l'Association des journalistes parlementaires le 18 décembre 2026, la présidente de l'Assemblée nationale Yaël Braun-Pivet a insisté sur la nécessité d'un candidat unique du centre (citant Gabriel Attal et Édouard Philippe) tout en rejetant David Lisnard et l'extrême droite."
+    },
+    {
       "id": "n_dec17_melenchon_cassation",
       "dateEn": "Dec 17, 2026",
       "dateFr": "17 déc. 2026",
@@ -871,26 +891,6 @@
       "summaryFr": "Lors de son premier grand meeting de campagne à Eurexpo Lyon le 13 décembre 2026, David Lisnard a réuni 15 000 militants, lançant une charge contre la gauche radicale pour dynamiter le duel annoncé Le Pen-Mélenchon."
     },
     {
-      "id": "n_dec10_proxy_decree",
-      "dateEn": "Dec 10, 2026",
-      "dateFr": "10 déc. 2026",
-      "source": "Ministère de l'Intérieur / Service Public",
-      "titleEn": "Decree sets official proxy voting deadline for 2027 presidential election at Friday before each round",
-      "titleFr": "Un décret fixe la date limite pour établir une procuration au vendredi précédant chaque tour en 2027",
-      "summaryEn": "A decree published in December 2026 formally updates the electoral code, setting the deadline for voters to establish a proxy vote at midnight on the Friday preceding each round of the 2027 presidential election.",
-      "summaryFr": "Un décret publié en décembre 2026 modifie le code électoral et fixe la date limite d'établissement des procurations au vendredi précédant chaque tour du scrutin présidentiel."
-    },
-    {
-      "id": "n_dec9_senate_budget",
-      "dateEn": "Dec 9, 2026",
-      "dateFr": "9 déc. 2026",
-      "source": "Public Sénat / Sénat",
-      "titleEn": "Senate adopts 2027 finance bill after extensive right and center amendments",
-      "titleFr": "Le Sénat adopte le projet de loi de finances pour 2027 après une série de modifications",
-      "summaryEn": "On December 9, 2026, the Senate adopted the 2027 finance bill by 188 votes to 123 following three weeks of debate and amendments pushed by the right- and center-right Senate majority.",
-      "summaryFr": "Le Sénat a adopté le 9 décembre 2026 le projet de loi de finances pour 2027 par 188 voix contre 123, à l'issue de trois semaines de débats et de modifications impulsées par la majorité de droite et du centre."
-    },
-    {
       "id": "n_dec8_odoxa",
       "dateEn": "Dec 8, 2026",
       "dateFr": "8 déc. 2026",
@@ -902,6 +902,16 @@
     }
   ],
   "factChecks": [
+    {
+      "id": "fc_dec18_cazeneuve_support",
+      "dateEn": "Dec 18, 2026",
+      "dateFr": "18 déc. 2026",
+      "verdict": "CONTEXT",
+      "claimEn": "\"Bernard Cazeneuve joining Raphaël Glucksmann's campaign represents a formal merger and full structural integration of the Convention with Place Publique.\"",
+      "claimFr": "\"Le ralliement de Bernard Cazeneuve à la campagne de Raphaël Glucksmann constitue une fusion formelle et une intégration structurelle totale de la Convention avec Place Publique.\"",
+      "analysisEn": "Needs context: Bernard Cazeneuve offered his personal support and political backing without a formal organizational merger or structural integration of his political movement into Glucksmann's campaign team, preserving institutional independence.",
+      "analysisFr": "À nuancer : Bernard Cazeneuve apporte un soutien politique et personnel sans fusion organique ni intégration structurelle de son mouvement au sein de l'équipe de campagne de Raphaël Glucksmann, préservant ainsi son autonomie."
+    },
     {
       "id": "fc_dec17_melenchon_cassation",
       "dateEn": "Dec 17, 2026",
@@ -941,16 +951,6 @@
       "claimFr": "\"Le meeting de David Lisnard à Lyon a rassemblé 15 000 personnes à l'intérieur, constituant le plus grand meeting de la campagne 2027 à ce jour.\"",
       "analysisEn": "Needs context: While campaign organizers and Public Sénat reported 15,000 attendees overall (including crowds outside and registered participants), interior capacities and exact venue counts are subject to standard verification disparities typical of major campaign launches.",
       "analysisFr": "À nuancer : si les organisateurs et Public Sénat font état de 15 000 participants au total (incluant le public massé à l'extérieur et les inscrits), la jauge exacte de la salle et les comptages définitifs font l'objet d'écarts d'appréciation classiques lors des grands meetings de lancement."
-    },
-    {
-      "id": "fc_dec13_ecologistes_vote",
-      "dateEn": "Dec 13, 2026",
-      "dateFr": "13 déc. 2026",
-      "verdict": "CONTEXT",
-      "claimEn": "\"The approval of the LFI-Écologistes agreement automatically guarantees Jean-Luc Mélenchon a spot in the second round.\"",
-      "claimFr": "\"L'approbation de l'accord LFI-Écologistes garantit automatiquement à Jean-Luc Mélenchon une place au second tour.\"",
-      "analysisEn": "Needs context: While the coalition consolidates the radical and ecological left around Mélenchon, polls show him competing tightly with David Lisnard for second place, and voter mobility remains very high across blocs.",
-      "analysisFr": "À nuancer : si la coalition consolide la gauche radicale et écologique derrière Mélenchon, les sondages le montrent au coude-à-coude avec David Lisnard pour la deuxième place, la volatilité des électeurs restants étant particulièrement élevée."
     },
     {
       "id": "fc_dec8_odoxa",
