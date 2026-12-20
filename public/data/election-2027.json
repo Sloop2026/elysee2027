@@ -1,8 +1,8 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-19",
-    "displayDateEn": "December 19, 2026",
-    "displayDateFr": "19 décembre 2026",
+    "lastUpdated": "2026-12-20",
+    "displayDateEn": "December 20, 2026",
+    "displayDateFr": "20 décembre 2026",
     "electionRound1": "2027-04-18",
     "electionRound2": "2027-05-02",
     "sources": [
@@ -653,8 +653,8 @@
       "y": -8,
       "color": "#2563eb",
       "pollAvg": "6.5%",
-      "statusEn": "Center-Right Contender — Acknowledged polling lag on BFMTV (Dec 16)",
-      "statusFr": "Candidat Horizons — A reconnu son retard dans les sondages sur BFMTV (16 déc.)",
+      "statusEn": "Center-Right Contender — Campaigning in northern France (Dec 19)",
+      "statusFr": "Candidat Horizons — En déplacement de campagne dans le Nord (19 déc.)",
       "bioEn": "Former Prime Minister (2017–2020) and Mayor of Le Havre running on fiscal discipline, gradual pension age adjustments, and institutional stability.",
       "bioFr": "Ancien Premier ministre (2017–2020) et maire du Havre misant sur le redressement des comptes publics et la stabilité institutionnelle.",
       "pillarsEn": [
@@ -801,6 +801,16 @@
   ],
   "news": [
     {
+      "id": "n_dec19_philippe_nord",
+      "dateEn": "Dec 19, 2026",
+      "dateFr": "19 déc. 2026",
+      "source": "TV5MONDE / AFP",
+      "titleEn": "Édouard Philippe campaigns in northern France, warning against political upheaval and polarization",
+      "titleFr": "Édouard Philippe en déplacement dans le Nord met en garde contre la tentation de tout casser",
+      "summaryEn": "Visiting northern France on December 19, 2026, Horizons leader Édouard Philippe campaigned against systemic political polarization and cautioned voters against sweeping away institutional stability amid sliding poll numbers.",
+      "summaryFr": "En déplacement dans le Nord le 19 décembre 2026, le leader d'Horizons Édouard Philippe a mis en garde contre la tentation de 'tout casser' et la polarisation politique face à son recul dans les sondages."
+    },
+    {
       "id": "n_dec18_cazeneuve_glucksmann",
       "dateEn": "Dec 18, 2026",
       "dateFr": "18 déc. 2026",
@@ -889,16 +899,6 @@
       "titleFr": "David Lisnard rassemble 15 000 personnes à Lyon et cible Jean-Luc Mélenchon comme principal adversaire",
       "summaryEn": "In his first major campaign meeting at Eurexpo Lyon on December 13, 2026, David Lisnard gathered 15,000 militants, launching a sharp critique against the radical left and aiming to upend the projected Le Pen-Mélenchon runoff.",
       "summaryFr": "Lors de son premier grand meeting de campagne à Eurexpo Lyon le 13 décembre 2026, David Lisnard a réuni 15 000 militants, lançant une charge contre la gauche radicale pour dynamiter le duel annoncé Le Pen-Mélenchon."
-    },
-    {
-      "id": "n_dec8_odoxa",
-      "dateEn": "Dec 8, 2026",
-      "dateFr": "8 déc. 2026",
-      "source": "Odoxa / Public Sénat / Le Nouvel Obs",
-      "titleEn": "Odoxa poll shows David Lisnard defeating Marine Le Pen 53% to 47% in second-round runoff",
-      "titleFr": "Un sondage Odoxa donne David Lisnard vainqueur face à Marine Le Pen au second tour à 53 % contre 47 %",
-      "summaryEn": "Published on December 8, 2026, an Odoxa survey for Public Sénat and regional press gives David Lisnard a 53% to 47% victory over Marine Le Pen in a second-round runoff.",
-      "summaryFr": "Publié le 8 décembre 2026, un sondage Odoxa pour Public Sénat et la presse régionale a donné David Lisnard vainqueur au second tour face à Marine Le Pen (53 % contre 47 %)."
     }
   ],
   "factChecks": [
