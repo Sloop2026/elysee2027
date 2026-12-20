@@ -1,5 +1,3 @@
-- Updated meta fields to December 19, 2026 (`lastUpdated`: "2026-12-19", `displayDateEn`: "December 19, 2026", `displayDateFr`: "19 décembre 2026").
-- Added news item for December 18, 2026: Former Prime Minister Bernard Cazeneuve offers political support to Raphaël Glucksmann to build a moderate left coalition.
-- Added news item for December 18, 2026: National Assembly President Yaël Braun-Pivet calls for a unified centrist candidate while explicitly excluding any alliance with David Lisnard or the National Rally.
-- Added new political fact-check regarding Bernard Cazeneuve's support for Raphaël Glucksmann (`fc_dec18_cazeneuve_support`).
-- Maintained strict 4-column polling matrix (`pollTable`) and Odoxa statutory tracking across institutes, runoffs, and scenarios.
+- Updated observatory metadata to December 20, 2026 (`meta.lastUpdated`, display dates).
+- Added a new news item covering Édouard Philippe's campaign swing in northern France on December 19, 2026, warning against political polarization.
+- Maintained the 10 most recent verified news items, the strict 4-column first-round polling matrix, runoff matchups, scenarios, and statutory institute listings complying with French electoral transparency laws.
