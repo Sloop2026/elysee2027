@@ -1,8 +1,8 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-20",
-    "displayDateEn": "December 20, 2026",
-    "displayDateFr": "20 décembre 2026",
+    "lastUpdated": "2026-12-21",
+    "displayDateEn": "December 21, 2026",
+    "displayDateFr": "21 décembre 2026",
     "electionRound1": "2027-04-18",
     "electionRound2": "2027-05-02",
     "sources": [
@@ -16,10 +16,10 @@
     ]
   },
   "overview": {
-    "headlineEn": "Former PM Bernard Cazeneuve backs Raphaël Glucksmann as centrist divisions persist and Ifop polling confirms tight second-place race",
-    "headlineFr": "L'ancien Premier ministre Bernard Cazeneuve soutient Raphaël Glucksmann tandis que les divisions centristes persistent et que l'Ifop confirme une lutte serrée pour la 2e place",
-    "leadParagraph1En": "Following Bernard Cazeneuve's formal endorsement and political support on December 18, 2026, Raphaël Glucksmann's moderate left candidacy gains momentum as National Assembly President Yaël Braun-Pivet calls for a unified centrist standard-bearer.",
-    "leadParagraph1Fr": "Au lendemain du soutien politique apporté le 18 décembre 2026 par Bernard Cazeneuve, la candidature de la gauche sociale-démocrate de Raphaël Glucksmann prend de l'épaisseur, tandis que la présidente de l'Assemblée nationale Yaël Braun-Pivet plaide pour un rassemblement du centre.",
+    "headlineEn": "Senate report highlights record organization costs as Bernard Cazeneuve backs Raphaël Glucksmann and mid-December polls confirm fierce race for second place",
+    "headlineFr": "Un rapport sénatorial pointe le coût record du scrutin tandis que Bernard Cazeneuve soutient Raphaël Glucksmann et que les sondages confirment une lutte féroce pour la 2e place",
+    "leadParagraph1En": "As a Senate Law Commission report published on December 21, 2026, details the record organization costs of the upcoming ballot, Raphaël Glucksmann's moderate left candidacy consolidates following Bernard Cazeneuve's formal endorsement.",
+    "leadParagraph1Fr": "Alors qu'un rapport de la commission des lois du Sénat publié le 21 décembre 2026 détaille le coût record d'organisation du scrutin, la candidature de la gauche sociale-démocrate portée par Raphaël Glucksmann se consolide au lendemain du soutien de Bernard Cazeneuve.",
     "leadParagraph2En": "Concurrently, mid-December polling confirms Marine Le Pen leading the first round around 31.5%, with Jean-Luc Mélenchon and David Lisnard locked in an intense, highly competitive contest for second place.",
     "leadParagraph2Fr": "Concurremment, les sondages de mi-décembre confirment Marine Le Pen en tête du premier tour autour de 31,5 %, tandis que Jean-Luc Mélenchon et David Lisnard se livrent une bataille serrée pour la deuxième place.",
     "kpis": [
@@ -653,7 +653,7 @@
       "y": -8,
       "color": "#2563eb",
       "pollAvg": "6.5%",
-      "statusEn": "Center-Right Contender — Campaigning in northern France (Dec 19)",
+      "statusEn": "Center-Right Contender — Campaigned in northern France (Dec 19)",
       "statusFr": "Candidat Horizons — En déplacement de campagne dans le Nord (19 déc.)",
       "bioEn": "Former Prime Minister (2017–2020) and Mayor of Le Havre running on fiscal discipline, gradual pension age adjustments, and institutional stability.",
       "bioFr": "Ancien Premier ministre (2017–2020) et maire du Havre misant sur le redressement des comptes publics et la stabilité institutionnelle.",
@@ -801,6 +801,16 @@
   ],
   "news": [
     {
+      "id": "n_dec21_election_cost",
+      "dateEn": "Dec 21, 2026",
+      "dateFr": "21 déc. 2026",
+      "source": "Public Sénat / Commission des lois",
+      "titleEn": "Senate commission report estimates 2027 presidential election will be the most expensive in history",
+      "titleFr": "Un rapport sénatorial évalue l'élection présidentielle de 2027 comme la plus chère de l'histoire",
+      "summaryEn": "Published on December 21, 2026, a Senate Law Commission report by Cécile Cukierman highlights that organizing the 2027 presidential and legislative elections will exceed 505 million euros, with the presidential ballot alone accounting for over 57% of total electoral credits.",
+      "summaryFr": "Publié le 21 décembre 2026, un rapport de la commission des lois du Sénat présenté par Cécile Cukierman relève que l'organisation de l'élection présidentielle et des scrutins associés dépassera les 505 millions d'euros, la présidentielle représentant à elle seule plus de 57 % des crédits."
+    },
+    {
       "id": "n_dec19_philippe_nord",
       "dateEn": "Dec 19, 2026",
       "dateFr": "19 déc. 2026",
@@ -889,19 +899,19 @@
       "titleFr": "Les Écologistes officialisent l'approbation à 67 % par leurs adhérents de l'accord commun avec LFI",
       "summaryEn": "Following the electronic ballot concluded on December 13, 2026, Les Écologistes formally confirmed a 67% vote in favor of the programmatic and legislative pact with Jean-Luc Mélenchon.",
       "summaryFr": "À l'issue du scrutin électronique achevé le 13 décembre 2026, Les Écologistes ont officiellement confirmé un vote à 67 % en faveur du pacte programmatique et législatif avec Jean-Luc Mélenchon."
-    },
-    {
-      "id": "n_dec14_lisnard_lyon_rally",
-      "dateEn": "Dec 14, 2026",
-      "dateFr": "14 déc. 2026",
-      "source": "Public Sénat / LCP",
-      "titleEn": "David Lisnard draws 15,000 supporters to Lyon rally, targeting Jean-Luc Mélenchon as main challenger",
-      "titleFr": "David Lisnard rassemble 15 000 personnes à Lyon et cible Jean-Luc Mélenchon comme principal adversaire",
-      "summaryEn": "In his first major campaign meeting at Eurexpo Lyon on December 13, 2026, David Lisnard gathered 15,000 militants, launching a sharp critique against the radical left and aiming to upend the projected Le Pen-Mélenchon runoff.",
-      "summaryFr": "Lors de son premier grand meeting de campagne à Eurexpo Lyon le 13 décembre 2026, David Lisnard a réuni 15 000 militants, lançant une charge contre la gauche radicale pour dynamiter le duel annoncé Le Pen-Mélenchon."
     }
   ],
   "factChecks": [
+    {
+      "id": "fc_dec21_election_cost",
+      "dateEn": "Dec 21, 2026",
+      "dateFr": "21 déc. 2026",
+      "verdict": "TRUE",
+      "claimEn": "\"Organizing the 2027 presidential and associated elections will exceed 505 million euros, making it the most expensive in French history.\"",
+      "claimFr": "\"L'organisation de l'élection présidentielle et des scrutins associés en 2027 dépassera les 505 millions d'euros, constituant le scrutin le plus cher de l'histoire de France.\"",
+      "analysisEn": "True: According to the Senate Law Commission report presented on December 21, 2026, total credits for organizing elections reach 505.18 million euros—a near 128% increase over previous baseline cycles—with the presidential election taking up over 57% of these credits.",
+      "analysisFr": "Vrai : D'après le rapport de la commission des lois du Sénat présenté le 21 décembre 2026, les crédits consacrés à l'organisation des scrutins atteignent 505,18 millions d'euros — soit une hausse de près de 128 % — la présidentielle représentant à elle seule plus de 57 % de ce montant."
+    },
     {
       "id": "fc_dec18_cazeneuve_support",
       "dateEn": "Dec 18, 2026",
@@ -941,16 +951,6 @@
       "claimFr": "\"Les adhérents des Écologistes ont approuvé à 67 % l'accord de coalition électorale et présidentielle avec Jean-Luc Mélenchon.\"",
       "analysisEn": "True: Official results published following the electronic membership ballot held on December 10–13, 2026 confirmed that 67% of participating members endorsed the joint platform.",
       "analysisFr": "Vrai : Les résultats officiels publiés à l'issue du scrutin électronique organisé du 10 au 13 décembre 2026 ont confirmé que 67 % des adhérents participants ont validé la plateforme commune."
-    },
-    {
-      "id": "fc_dec14_lyon_rally_attendance",
-      "dateEn": "Dec 14, 2026",
-      "dateFr": "14 déc. 2026",
-      "verdict": "CONTEXT",
-      "claimEn": "\"David Lisnard's Lyon rally gathered 15,000 people inside the venue, making it the largest political meeting of the 2027 campaign so far.\"",
-      "claimFr": "\"Le meeting de David Lisnard à Lyon a rassemblé 15 000 personnes à l'intérieur, constituant le plus grand meeting de la campagne 2027 à ce jour.\"",
-      "analysisEn": "Needs context: While campaign organizers and Public Sénat reported 15,000 attendees overall (including crowds outside and registered participants), interior capacities and exact venue counts are subject to standard verification disparities typical of major campaign launches.",
-      "analysisFr": "À nuancer : si les organisateurs et Public Sénat font état de 15 000 participants au total (incluant le public massé à l'extérieur et les inscrits), la jauge exacte de la salle et les comptages définitifs font l'objet d'écarts d'appréciation classiques lors des grands meetings de lancement."
     },
     {
       "id": "fc_dec8_odoxa",
