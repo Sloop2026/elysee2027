@@ -1,3 +1,4 @@
-- Updated observatory metadata to December 20, 2026 (`meta.lastUpdated`, display dates).
-- Added a new news item covering Édouard Philippe's campaign swing in northern France on December 19, 2026, warning against political polarization.
-- Maintained the 10 most recent verified news items, the strict 4-column first-round polling matrix, runoff matchups, scenarios, and statutory institute listings complying with French electoral transparency laws.
+- **News Update**: Added Senate Law Commission report on December 21, 2026, detailing the record organization costs of the 2027 presidential and legislative elections exceeding 505 million euros.
+- **Overview & KPIs**: Updated headline and lead paragraphs to highlight the Senate report alongside Bernard Cazeneuve's formal endorsement of Raphaël Glucksmann and the ongoing tight second-place race between Jean-Luc Mélenchon and David Lisnard.
+- **Fact-Checks**: Added a new verified fact-check (VERDICT: TRUE) regarding the Senate report's figures on the historic organization costs of the 2027 presidential election.
+- **Meta**: Updated `lastUpdated` to `2026-12-21` with corresponding English and French display dates.
