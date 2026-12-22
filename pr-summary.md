@@ -1,4 +1,4 @@
-- **News Update**: Added Senate Law Commission report on December 21, 2026, detailing the record organization costs of the 2027 presidential and legislative elections exceeding 505 million euros.
-- **Overview & KPIs**: Updated headline and lead paragraphs to highlight the Senate report alongside Bernard Cazeneuve's formal endorsement of Raphaël Glucksmann and the ongoing tight second-place race between Jean-Luc Mélenchon and David Lisnard.
-- **Fact-Checks**: Added a new verified fact-check (VERDICT: TRUE) regarding the Senate report's figures on the historic organization costs of the 2027 presidential election.
-- **Meta**: Updated `lastUpdated` to `2026-12-21` with corresponding English and French display dates.
+- Updated meta dates to December 22, 2026 (`lastUpdated`: "2026-12-22", `displayDateEn`: "December 22, 2026", `displayDateFr`: "22 décembre 2026").
+- Updated `institutes` and `pollTable` with the latest Toluna Harris Interactive Wave 12 poll published on December 21, 2026 (fieldwork Dec 15–17, 2026, sample size 2,059).
+- Added a new news item (`n_dec21_harris_poll`) covering the Harris Wave 12 poll results and maintained the 10 most recent news items.
+- Synchronized overview headlines and lead paragraphs to incorporate the latest December 21 polling data.
