@@ -1,4 +1,4 @@
-- Updated meta dates to December 22, 2026 (`lastUpdated`: "2026-12-22", `displayDateEn`: "December 22, 2026", `displayDateFr`: "22 décembre 2026").
-- Updated `institutes` and `pollTable` with the latest Toluna Harris Interactive Wave 12 poll published on December 21, 2026 (fieldwork Dec 15–17, 2026, sample size 2,059).
-- Added a new news item (`n_dec21_harris_poll`) covering the Harris Wave 12 poll results and maintained the 10 most recent news items.
-- Synchronized overview headlines and lead paragraphs to incorporate the latest December 21 polling data.
+- Added news item covering government statements on finalizing definitive 2027 presidential election dates (Dec 22, 2026).
+- Added fact-check verifying the legal status of election scheduling prior to decree publication.
+- Updated observatory metadata to December 23, 2026 (`2026-12-23`).
+- Ensured full cross-section consistency across polling tables, institutes, runoffs, and scenarios.
