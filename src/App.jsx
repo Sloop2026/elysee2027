@@ -529,7 +529,7 @@ export default function App() {
                   </p>
                 </div>
                 <span className="text-xs bg-slate-100 text-slate-600 px-2.5 py-1 rounded-md font-medium">
-                  {isEn ? '1st round: April 18, 2027' : '1er Tour : 18 avril 2027'}
+                  {isEn ? '1st round: April 11, 2027' : '1er Tour : 11 avril 2027'}
                 </span>
               </div>
 
