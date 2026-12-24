@@ -1,10 +1,10 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-23",
-    "displayDateEn": "December 23, 2026",
-    "displayDateFr": "23 décembre 2026",
-    "electionRound1": "2027-04-18",
-    "electionRound2": "2027-05-02",
+    "lastUpdated": "2026-12-24",
+    "displayDateEn": "December 24, 2026",
+    "displayDateFr": "24 décembre 2026",
+    "electionRound1": "2027-04-11",
+    "electionRound2": "2027-04-25",
     "sources": [
       "Ifop-Fiducial",
       "OpinionWay",
@@ -16,12 +16,12 @@
     ]
   },
   "overview": {
-    "headlineEn": "Toluna Harris Interactive poll confirms fierce second-place battle as Senate report highlights record election costs and Bernard Cazeneuve backs Raphaël Glucksmann",
-    "headlineFr": "Un sondage Toluna Harris Interactive confirme la lutte serrée pour la 2e place tandis qu'un rapport sénatorial pointe le coût record du scrutin et que Bernard Cazeneuve soutient Raphaël Glucksmann",
-    "leadParagraph1En": "As a Senate Law Commission report details record organization costs for the upcoming ballot, December 2026 polling confirms a tightening contest between Jean-Luc Mélenchon and David Lisnard for second place.",
-    "leadParagraph1Fr": "Alors qu'un rapport de la commission des lois du Sénat détaille le coût record d'organisation du scrutin, les enquêtes de décembre 2026 confirment une lutte serrée entre Jean-Luc Mélenchon et David Lisnard pour la deuxième place.",
-    "leadParagraph2En": "The latest Toluna Harris Interactive survey published on December 21, 2026, places Marine Le Pen leading the first round at 31–32%, with Jean-Luc Mélenchon at 18–19% and David Lisnard at 17–18%.",
-    "leadParagraph2Fr": "Le dernier sondage Toluna Harris Interactive publié le 21 décembre 2026 place Marine Le Pen en tête du premier tour à 31–32 %, avec Jean-Luc Mélenchon à 18–19 % et David Lisnard à 17–18 %.",
+    "headlineEn": "Presidential election officially brought forward to April 11 and 25, 2027, as Toluna Harris poll confirms tight second-place race and Bruno Le Maire signals support for David Lisnard",
+    "headlineFr": "L'élection présidentielle officiellement avancée aux 11 et 25 avril 2027, tandis que le sondage Toluna Harris confirme une lutte serrée pour la 2e place et que Bruno Le Maire entrouvre la porte à David Lisnard",
+    "leadParagraph1En": "Following weeks of debate over calendar clashes with May Day, the Élysée confirmed on December 23, 2026, that the 2027 presidential election will take place on April 11 and April 25, moving the ballot forward by a week.",
+    "leadParagraph1Fr": "Après des semaines de débats sur la coïncidence du calendrier avec le 1er-Mai, l'Élysée a confirmé le 23 décembre 2026 que l'élection présidentielle de 2027 se tiendra les 11 et 25 avril, avançant le scrutin d'une semaine.",
+    "leadParagraph2En": "Against the backdrop of shifting campaign logistics and Bruno Le Maire's decision not to run, mid-December polling confirms Marine Le Pen leading the first round at 31–32%, with Jean-Luc Mélenchon (18–19%) and David Lisnard (17–18%) locked in a fierce battle for second place.",
+    "leadParagraph2Fr": "Dans ce contexte de réorganisation logistique et du renoncement de Bruno Le Maire, les enquêtes de mi-décembre confirment Marine Le Pen en tête du premier tour à 31–32 %, tandis que Jean-Luc Mélenchon (18–19 %) et David Lisnard (17–18 %) se disputent âprement la deuxième place.",
     "kpis": [
       {
         "labelEn": "1st-round frontrunner (Marine Le Pen)",
@@ -601,8 +601,8 @@
       "y": 38,
       "color": "#0284c7",
       "pollAvg": "17.5% (23% unified)",
-      "statusEn": "Surging Challenger — Drew 15,000 to Lyon rally (Dec 13)",
-      "statusFr": "Dynamique en forte hausse — Réunit 15 000 personnes à Lyon (13 déc.)",
+      "statusEn": "Surging Challenger — Benefiting from Bruno Le Maire's backing signals (Dec 23)",
+      "statusFr": "Dynamique en forte hausse — Bénéficie des signaux de soutien de Bruno Le Maire (23 déc.)",
       "bioEn": "Mayor of Cannes and head of Nouvelle Énergie combining aggressive economic liberalism (€200B spending cuts) with firm stances on security and border control.",
       "bioFr": "Maire de Cannes et président de Nouvelle Énergie alliant libéralisme économique assumé (200 Md€ d'économies) et fermeté régalienne.",
       "pillarsEn": [
@@ -653,8 +653,8 @@
       "y": -8,
       "color": "#2563eb",
       "pollAvg": "6.5%",
-      "statusEn": "Center-Right Contender — Campaigned in northern France (Dec 19)",
-      "statusFr": "Candidat Horizons — En déplacement de campagne dans le Nord (19 déc.)",
+      "statusEn": "Center-Right Contender — Advocates primary debates",
+      "statusFr": "Candidat Horizons — Plaide pour des débats de primaires",
       "bioEn": "Former Prime Minister (2017–2020) and Mayor of Le Havre running on fiscal discipline, gradual pension age adjustments, and institutional stability.",
       "bioFr": "Ancien Premier ministre (2017–2020) et maire du Havre misant sur le redressement des comptes publics et la stabilité institutionnelle.",
       "pillarsEn": [
@@ -679,8 +679,8 @@
       "y": -18,
       "color": "#f59e0b",
       "pollAvg": "3.2%",
-      "statusEn": "Renaissance Leader — Confirmed maintenance of candidacy (Dec 16)",
-      "statusFr": "Chef de file Renaissance — A confirmé le maintien de sa candidature (16 déc.)",
+      "statusEn": "Renaissance Leader — Confirmed maintenance of candidacy",
+      "statusFr": "Chef de file Renaissance — A confirmé le maintien de sa candidature",
       "bioEn": "Former Prime Minister and Renaissance secretary-general focusing on work incentives, youth authority in schools, and pro-business continuity.",
       "bioFr": "Ancien Premier ministre et secrétaire général de Renaissance axant son discours sur la valeur travail, l'autorité à l'école et l'attractivité économique.",
       "pillarsEn": [
@@ -801,14 +801,34 @@
   ],
   "news": [
     {
-      "id": "n_dec22_election_dates",
-      "dateEn": "Dec 22, 2026",
-      "dateFr": "22 déc. 2026",
-      "source": "LCP / FranceInfo / Government Spokesman",
-      "titleEn": "Government spokesman announces definitive 2027 presidential election dates will be finalized in the coming days",
-      "titleFr": "Le gouvernement annonce que les dates définitives de l'élection présidentielle de 2027 seront connues dans les prochains jours",
-      "summaryEn": "Speaking on December 22, 2026, government spokesman Mathieu Lefèvre confirmed that final dates for the 2027 presidential election will be announced soon, following debates over whether the second round on May 2 conflicts with May Day labor rallies.",
-      "summaryFr": "S'exprimant le 22 décembre 2026, le porte-parole du gouvernement Mathieu Lefèvre a confirmé que les dates définitives de l'élection présidentielle de 2027 seront officialisées prochainement, sur fond de débats concernant la coïncidence du second tour le 2 mai avec les mobilisations du 1er-Mai."
+      "id": "n_dec23_election_dates_official",
+      "dateEn": "Dec 23, 2026",
+      "dateFr": "23 déc. 2026",
+      "source": "Élysée / AFP / Reuters",
+      "titleEn": "France officially brings forward 2027 presidential election to April 11 and 25",
+      "titleFr": "La France avance officiellement l'élection présidentielle de 2027 aux 11 et 25 avril",
+      "summaryEn": "Announced by the Élysée on December 23, 2026, the presidential election dates are moved forward by one week (Round 1 on April 11, Round 2 on April 25) to prevent holding the runoff immediately after the May 1 Labor Day demonstrations.",
+      "summaryFr": "Annoncé par l'Élysée le 23 décembre 2026, le scrutin présidentiel est avancé d'une semaine (1er tour le 11 avril, 2nd tour le 25 avril) afin d'éviter de tenir le second tour au lendemain des mobilisations du 1er-Mai."
+    },
+    {
+      "id": "n_dec23_le_maire_lisnard",
+      "dateEn": "Dec 23, 2026",
+      "dateFr": "23 déc. 2026",
+      "source": "Le Figaro / LCI / TIME France",
+      "titleEn": "Bruno Le Maire renounces 2027 presidential bid and signals openness toward David Lisnard",
+      "titleFr": "Bruno Le Maire renonce à la présidentielle 2027 et multiplie les signaux en direction de David Lisnard",
+      "summaryEn": "In interviews published on December 21–23, 2026, former Economy Minister Bruno Le Maire confirmed he will not run for the presidency, praising David Lisnard's economic diagnosis while stopping short of a formal endorsement.",
+      "summaryFr": "Dans des entretiens publiés les 21 et 23 décembre 2026, l'ancien ministre de l'Économie Bruno Le Maire a confirmé qu'il ne briguerait pas l'Élysée, saluant le diagnostic économique de David Lisnard sans pour autant formaliser de ralliement."
+    },
+    {
+      "id": "n_dec23_philippe_lisnard_debates",
+      "dateEn": "Dec 23, 2026",
+      "dateFr": "23 déc. 2026",
+      "source": "FranceInfo / Gilles Boyer",
+      "titleEn": "Center-right division grows as Édouard Philippe favors primary debates while David Lisnard demands binding votes",
+      "titleFr": "Tensions au centre-droit : Édouard Philippe favorable à des débats de primaires tandis que David Lisnard exige un vote contraignant",
+      "summaryEn": "On December 23, 2026, camp representatives clashed over center-right primary rules, as Édouard Philippe accepted debate formats while David Lisnard rejected confrontations unaccompanied by a binding nominating vote.",
+      "summaryFr": "Le 23 décembre 2026, les divergences sur les règles de départage au centre-droit se sont accentuées, Édouard Philippe soutenant l'idée de débats tandis que David Lisnard refuse toute confrontation non suivie d'un vote désignant un candidat unique."
     },
     {
       "id": "n_dec21_harris_poll",
@@ -879,38 +899,28 @@
       "titleFr": "L'Ifop-Fiducial publie la 9e vague de son baromètre présidentiel plaçant Marine Le Pen à 31,5 % et Jean-Luc Mélenchon à 19 %",
       "summaryEn": "Published on December 16, 2026, the 9th wave of the Ifop-Fiducial barometer (fieldwork Dec 14–16, sample 1,605) shows Marine Le Pen leading at 31.5% in the primary configuration, with Jean-Luc Mélenchon rising to 19% and David Lisnard holding strong at 17%.",
       "summaryFr": "Publié le 16 décembre 2026, la 9e vague du baromètre Ifop-Fiducial (terrain du 14 au 16 déc., échantillon 1 605) place Marine Le Pen en tête à 31,5 % dans la configuration de référence, tandis que Jean-Luc Mélenchon progresse à 19 % et David Lisnard se maintient à 17 %."
-    },
-    {
-      "id": "n_dec16_cassation_qpc",
-      "dateEn": "Dec 16, 2026",
-      "dateFr": "16 déc. 2026",
-      "source": "AFP / Le Monde",
-      "titleEn": "Cour de cassation examines priority constitutional questions raised by Marine Le Pen's defense",
-      "titleFr": "La Cour de cassation examine les questions prioritaires de constitutionnalité soulevées par la défense de Marine Le Pen",
-      "summaryEn": "On December 16, 2026, the Cour de cassation held a crucial hearing to review constitutional questions raised in Marine Le Pen's appeal, setting the final appeal examination for March 4, 2027.",
-      "summaryFr": "La Cour de cassation a tenu le 16 décembre 2026 une audience clé pour examiner les questions prioritaires de constitutionnalité soulevées par la défense de Marine Le Pen, fixant l'examen du pourvoi au 4 mars 2027."
-    },
-    {
-      "id": "n_dec16_philippe_attal",
-      "dateEn": "Dec 16, 2026",
-      "dateFr": "16 déc. 2026",
-      "source": "BFMTV / Anadolu Ajansı",
-      "titleEn": "Édouard Philippe acknowledges polling lag while Gabriel Attal confirms independent campaign continuation",
-      "titleFr": "Édouard Philippe reconnaît son retard dans les sondages tandis que Gabriel Attal confirme le maintien de sa campagne",
-      "summaryEn": "Speaking on December 16, 2026, Édouard Philippe acknowledged lagging behind in recent polling while maintaining his presidential run, as Gabriel Attal formally confirmed his candidacy following the collapse of a joint center-right primary.",
-      "summaryFr": "S'exprimant le 16 décembre 2026, Édouard Philippe a reconnu son recul dans les enquêtes d'opinion tout en maintenant sa course, tandis que Gabriel Attal a confirmé le maintien de sa candidature après l'échec d'une primaire commune."
     }
   ],
   "factChecks": [
     {
-      "id": "fc_dec22_election_dates",
-      "dateEn": "Dec 22, 2026",
-      "dateFr": "22 déc. 2026",
+      "id": "fc_dec23_election_dates",
+      "dateEn": "Dec 23, 2026",
+      "dateFr": "23 déc. 2026",
       "verdict": "TRUE",
-      "claimEn": "\"The official decree setting the 2027 presidential election dates has not yet been finalized, and adjustments remain legally possible.\"",
-      "claimFr": "\"Le décret de convocation fixant les dates de l'élection présidentielle de 2027 n'a pas encore été publié et des modifications restent juridiquement possibles.\"",
-      "analysisEn": "True: Government confirmation on December 22, 2026 verified that since the formal presidential election decree has not yet been issued, political discussions regarding potential date adjustments (such as moving away from May Day weekend) remain open.",
-      "analysisFr": "Vrai : La confirmation du gouvernement le 22 décembre 2026 a rappelé que, le décret officiel de convocation n'ayant pas encore été publié, les discussions politiques sur d'éventuels ajustements de calendrier restent ouvertes."
+      "claimEn": "\"The Élysée officially decided to move the 2027 presidential election dates to April 11 and 25 to avoid a runoff coinciding with May Day weekend.\"",
+      "claimFr": "\"L'Élysée a officiellement décidé d'avancer les dates de l'élection présidentielle de 2027 aux 11 et 25 avril pour éviter qu'un second tour ne coïncide avec le week-end du 1er-Mai.\"",
+      "analysisEn": "True: Official confirmation on December 23, 2026 verified that the executive shifted the ballot dates forward by one week following consultations with political parties to prevent clashes with labor holiday demonstrations.",
+      "analysisFr": "Vrai : La confirmation officielle du 23 décembre 2026 a acté l'avancement du scrutin d'une semaine à la suite des consultations menées auprès des forces politiques pour éviter toute interférence avec les manifestations du 1er-Mai."
+    },
+    {
+      "id": "fc_dec23_le_maire_support",
+      "dateEn": "Dec 23, 2026",
+      "dateFr": "23 déc. 2026",
+      "verdict": "CONTEXT",
+      "claimEn": "\"Bruno Le Maire dropping out of the presidential race and praising David Lisnard constitutes a formal political alliance and structural merger.\"",
+      "claimFr": "\"Le renoncement de Bruno Le Maire à la présidentielle et ses éloges envers David Lisnard constituent une alliance politique formelle et une fusion structurelle.\"",
+      "analysisEn": "Needs context: While Bruno Le Maire expressed intellectual agreement with David Lisnard's reform agenda, he did not issue a formal endorsement or merge his political network into Lisnard's campaign.",
+      "analysisFr": "À nuancer : si Bruno Le Maire a exprimé sa convergence intellectuelle avec les thèses de David Lisnard, il n'a officialisé aucun ralliement organique ni fusion de structures politiques."
     },
     {
       "id": "fc_dec21_election_cost",
@@ -941,16 +951,6 @@
       "claimFr": "\"Le calendrier de la Cour de cassation fixant l'audience de Marine Le Pen au 4 mars crée une interférence injuste pour l'élection présidentielle.\"",
       "analysisEn": "Needs context: While the March 4 appeal hearing date places the final verdict just weeks before the first round, penal procedures follow standard legal timelines and procedural rules independent of electoral schedules.",
       "analysisFr": "À nuancer : si l'audience du 4 mars place le verdict final à quelques semaines du premier tour, les procédures pénales suivent des délais légaux et des règles procédurales établies indépendamment du calendrier électoral."
-    },
-    {
-      "id": "fc_dec16_cassation",
-      "dateEn": "Dec 16, 2026",
-      "dateFr": "16 déc. 2026",
-      "verdict": "CONTEXT",
-      "claimEn": "\"The Cour de cassation hearing on December 16, 2026 automatically grants Marine Le Pen immunity from her trial before the presidential election.\"",
-      "claimFr": "\"L'audience de la Cour de cassation du 16 décembre 2026 accorde automatiquement à Marine Le Pen l'immunité contre son procès avant l'élection présidentielle.\"",
-      "analysisEn": "Needs context: The hearing concerned priority constitutional questions (QPC). Since transmission was rejected, the appeal ruling will be examined on March 4, 2027, with a final verdict before the first round.",
-      "analysisFr": "À nuancer : l'audience portait sur des questions prioritaires de constitutionnalité (QPC). Le rejet de la transmission renvoie l'examen du pourvoi au 4 mars 2027, avec une décision avant le premier tour."
     },
     {
       "id": "fc_dec15_ecol_vote",
