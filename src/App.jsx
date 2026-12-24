@@ -340,8 +340,8 @@ export default function App() {
                 </span>
                 <span className="text-xs text-slate-400">
                   {isEn
-                    ? `Data as of ${data.meta.displayDateEn} • Round 1: April 18, 2027`
-                    : `Données au ${data.meta.displayDateFr} • 1er tour : 18 avril 2027`}
+                    ? `Data as of ${data.meta.displayDateEn} • Round 1: April 11, 2027`
+                    : `Données au ${data.meta.displayDateFr} • 1er tour : 11 avril 2027`}
                 </span>
               </div>
 
