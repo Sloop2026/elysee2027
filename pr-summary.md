@@ -1,4 +1,3 @@
-- Updated election dates in metadata to April 11 (Round 1) and April 25, 2027 (Round 2) following the official Élysée announcement on December 23, 2026.
-- Added breaking news coverage on December 23 regarding Bruno Le Maire's decision not to run and his signals toward David Lisnard, as well as the center-right debate disputes between Édouard Philippe and David Lisnard.
-- Refreshed overview headlines, lead paragraphs, and KPIs to incorporate the calendar shift and the ongoing second-place battle between Jean-Luc Mélenchon and David Lisnard.
-- Updated news and fact-check collections with verified developments up to December 24, 2026.
+- Updated meta.lastUpdated to December 25, 2026, reflecting the current observatory date.
+- Added a new news item (id: `n_dec24_deadlines_shifted`) detailing the administrative timeline adjustments (bringing candidate sponsorship and voter registration deadlines forward to March 5, 2027) following the Élysée's decision to shift the presidential election dates.
+- Maintained strict cross-section consistency across polling tables (`pollTable`), institute tracking (`institutes`), runoffs (`runoffs`), and scenario configurations (`scenarios`), upholding mid-December survey benchmarks (Ifop, Harris, OpinionWay, and Odoxa).
