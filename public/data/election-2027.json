@@ -1,8 +1,8 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-24",
-    "displayDateEn": "December 24, 2026",
-    "displayDateFr": "24 décembre 2026",
+    "lastUpdated": "2026-12-25",
+    "displayDateEn": "December 25, 2026",
+    "displayDateFr": "25 décembre 2026",
     "electionRound1": "2027-04-11",
     "electionRound2": "2027-04-25",
     "sources": [
@@ -801,6 +801,16 @@
   ],
   "news": [
     {
+      "id": "n_dec24_deadlines_shifted",
+      "dateEn": "Dec 24, 2026",
+      "dateFr": "24 déc. 2026",
+      "source": "AFP / Ministère de l'Intérieur",
+      "titleEn": "Shift in 2027 election dates brings sponsorship and registration deadlines forward to March 5",
+      "titleFr": "L'avancement des dates de 2027 rapproche la clôture des parrainages et des inscriptions au 5 mars",
+      "summaryEn": "Following the Élysée's decision to move the presidential ballot to April 11 and 25, administrative deadlines including electoral list registrations and candidate sponsorship filings are officially brought forward to March 5, 2027.",
+      "summaryFr": "Suite à la décision de l'Élysée d'avancer le scrutin aux 11 et 25 avril, les délais administratifs, dont l'inscription sur les listes électorales et le dépôt des parrainages, sont officiellement avancés au 5 mars 2027."
+    },
+    {
       "id": "n_dec23_election_dates_official",
       "dateEn": "Dec 23, 2026",
       "dateFr": "23 déc. 2026",
@@ -889,16 +899,6 @@
       "titleFr": "Jean-Luc Mélenchon critique le calendrier de la Cour de cassation après le rejet de la QPC de Marine Le Pen",
       "summaryEn": "Reacting on December 17, 2026, Jean-Luc Mélenchon expressed surprise over the Cour de cassation's decision to schedule Marine Le Pen's appeal hearing for March 4, warning that the judicial timeline risks exerting unfair pressure on the presidential election.",
       "summaryFr": "Réagissant le 17 décembre 2026, Jean-Luc Mélenchon s'est dit surpris par la décision de la Cour de cassation de fixer l'audience du pourvoi de Marine Le Pen au 4 mars, estimant que ce calendrier judiciaire risque de peser injustement sur l'élection présidentielle."
-    },
-    {
-      "id": "n_dec16_ifop_wave9",
-      "dateEn": "Dec 16, 2026",
-      "dateFr": "16 déc. 2026",
-      "source": "Ifop-Fiducial / LCI / Le Figaro / Sud Radio",
-      "titleEn": "Ifop-Fiducial publishes Wave 9 presidential barometer placing Marine Le Pen at 31.5% and Jean-Luc Mélenchon at 19%",
-      "titleFr": "L'Ifop-Fiducial publie la 9e vague de son baromètre présidentiel plaçant Marine Le Pen à 31,5 % et Jean-Luc Mélenchon à 19 %",
-      "summaryEn": "Published on December 16, 2026, the 9th wave of the Ifop-Fiducial barometer (fieldwork Dec 14–16, sample 1,605) shows Marine Le Pen leading at 31.5% in the primary configuration, with Jean-Luc Mélenchon rising to 19% and David Lisnard holding strong at 17%.",
-      "summaryFr": "Publié le 16 décembre 2026, la 9e vague du baromètre Ifop-Fiducial (terrain du 14 au 16 déc., échantillon 1 605) place Marine Le Pen en tête à 31,5 % dans la configuration de référence, tandis que Jean-Luc Mélenchon progresse à 19 % et David Lisnard se maintient à 17 %."
     }
   ],
   "factChecks": [
