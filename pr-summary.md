@@ -1,3 +1,4 @@
-- Updated meta.lastUpdated to December 25, 2026, reflecting the current observatory date.
-- Added a new news item (id: `n_dec24_deadlines_shifted`) detailing the administrative timeline adjustments (bringing candidate sponsorship and voter registration deadlines forward to March 5, 2027) following the Élysée's decision to shift the presidential election dates.
-- Maintained strict cross-section consistency across polling tables (`pollTable`), institute tracking (`institutes`), runoffs (`runoffs`), and scenario configurations (`scenarios`), upholding mid-December survey benchmarks (Ifop, Harris, OpinionWay, and Odoxa).
+- Updated metadata to December 26, 2026, reflecting the confirmed electoral calendar (Round 1 on April 11, Round 2 on April 25, 2027).
+- Added new news coverage regarding year-end campaign pauses and the accelerated March 5, 2027 administrative deadline for electoral list registrations and sponsorship filings.
+- Synchronized all institute metadata, sample sizes, and fieldwork dates across overview, scenarios, pollTable, and runoffs to ensure full cross-section consistency with Toluna Harris Interactive (Dec 15–17, 2026), Ifop-Fiducial (Dec 14–16, 2026), OpinionWay (Dec 14–15, 2026), Cluster17 (Nov 24–26, 2026), and Odoxa (Dec 2–3, 2026).
+- Preserved the strict 4-column polling matrix and Odoxa statutory tracking compliance under the French Law of 19 July 1977.

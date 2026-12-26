@@ -1,8 +1,8 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-25",
-    "displayDateEn": "December 25, 2026",
-    "displayDateFr": "25 décembre 2026",
+    "lastUpdated": "2026-12-26",
+    "displayDateEn": "December 26, 2026",
+    "displayDateFr": "26 décembre 2026",
     "electionRound1": "2027-04-11",
     "electionRound2": "2027-04-25",
     "sources": [
@@ -16,12 +16,12 @@
     ]
   },
   "overview": {
-    "headlineEn": "Presidential election officially brought forward to April 11 and 25, 2027, as Toluna Harris poll confirms tight second-place race and Bruno Le Maire signals support for David Lisnard",
-    "headlineFr": "L'élection présidentielle officiellement avancée aux 11 et 25 avril 2027, tandis que le sondage Toluna Harris confirme une lutte serrée pour la 2e place et que Bruno Le Maire entrouvre la porte à David Lisnard",
-    "leadParagraph1En": "Following weeks of debate over calendar clashes with May Day, the Élysée confirmed on December 23, 2026, that the 2027 presidential election will take place on April 11 and April 25, moving the ballot forward by a week.",
-    "leadParagraph1Fr": "Après des semaines de débats sur la coïncidence du calendrier avec le 1er-Mai, l'Élysée a confirmé le 23 décembre 2026 que l'élection présidentielle de 2027 se tiendra les 11 et 25 avril, avançant le scrutin d'une semaine.",
-    "leadParagraph2En": "Against the backdrop of shifting campaign logistics and Bruno Le Maire's decision not to run, mid-December polling confirms Marine Le Pen leading the first round at 31–32%, with Jean-Luc Mélenchon (18–19%) and David Lisnard (17–18%) locked in a fierce battle for second place.",
-    "leadParagraph2Fr": "Dans ce contexte de réorganisation logistique et du renoncement de Bruno Le Maire, les enquêtes de mi-décembre confirment Marine Le Pen en tête du premier tour à 31–32 %, tandis que Jean-Luc Mélenchon (18–19 %) et David Lisnard (17–18 %) se disputent âprement la deuxième place.",
+    "headlineEn": "Presidential election officially brought forward to April 11 and 25, 2027, as year-end campaign pauses highlight tight second-place race and March 5 administrative deadlines",
+    "headlineFr": "L'élection présidentielle officiellement avancée aux 11 et 25 avril 2027, tandis que la trêve des confiseurs met en lumière l'âpre lutte pour la 2e place et l'échéance du 5 mars",
+    "leadParagraph1En": "Following formal confirmation that the 2027 presidential election will take place on April 11 and April 25, candidates have entered the year-end holiday pause while adjusting logistics to the accelerated March 5 deadline for sponsorships and voter registrations.",
+    "leadParagraph1Fr": "Après la confirmation officielle que l'élection présidentielle de 2027 se tiendra les 11 et 25 avril, les candidats marquent une pause pour les fêtes de fin d'année tout en s'adaptant à l'échéance avancée du 5 mars pour les parrainages et inscriptions.",
+    "leadParagraph2En": "Mid-December polling confirms Marine Le Pen leading the first round at 31–32%, with Jean-Luc Mélenchon (18–19%) and David Lisnard (17–18%) locked in a fierce qualification battle for second place ahead of the campaign's formal kickoff.",
+    "leadParagraph2Fr": "Les enquêtes de mi-décembre confirment Marine Le Pen en tête du premier tour à 31–32 %, tandis que Jean-Luc Mélenchon (18–19 %) et David Lisnard (17–18 %) se disputent âprement la deuxième place à l'approche de l'ouverture officielle de la campagne.",
     "kpis": [
       {
         "labelEn": "1st-round frontrunner (Marine Le Pen)",
@@ -801,6 +801,16 @@
   ],
   "news": [
     {
+      "id": "n_dec25_holiday_pause",
+      "dateEn": "Dec 25, 2026",
+      "dateFr": "25 déc. 2026",
+      "source": "Le Parisien / AFP",
+      "titleEn": "Candidates observe year-end holiday campaign pause as electoral logistics adjust to March 5 deadlines",
+      "titleFr": "Les candidats marquent une pause de fin d'année tandis que la logistique électorale s'adapte au 5 mars",
+      "summaryEn": "As major contenders like Marine Le Pen pause public events for the holiday season, institutional observers note that shifting the election dates to April 11 and 25 accelerates vital administrative deadlines—such as sponsorship filings and voter registrations—to March 5, 2027.",
+      "summaryFr": "Alors que les principaux prétendants comme Marine Le Pen marquent une pause publique pendant les fêtes, les observateurs rappellent que l'avancement du scrutin aux 11 et 25 avril rapproche les démarches administratives, comme les parrainages, au 5 mars 2027."
+    },
+    {
       "id": "n_dec24_deadlines_shifted",
       "dateEn": "Dec 24, 2026",
       "dateFr": "24 déc. 2026",
@@ -889,16 +899,6 @@
       "titleFr": "Yaël Braun-Pivet plaide pour un candidat unique du centre et exclut toute alliance avec David Lisnard ou le RN",
       "summaryEn": "Speaking before the Association of Parliamentary Journalists on December 18, 2026, National Assembly President Yaël Braun-Pivet emphasized the necessity of a unified centrist candidate (citing Gabriel Attal and Édouard Philippe) while rejecting David Lisnard and the far right.",
       "summaryFr": "S'exprimant devant l'Association des journalistes parlementaires le 18 décembre 2026, la présidente de l'Assemblée nationale Yaël Braun-Pivet a insisté sur la nécessité d'un candidat unique du centre (citant Gabriel Attal et Édouard Philippe) tout en rejetant David Lisnard et l'extrême droite."
-    },
-    {
-      "id": "n_dec17_melenchon_cassation",
-      "dateEn": "Dec 17, 2026",
-      "dateFr": "17 déc. 2026",
-      "source": "LCP / Guadeloupe La 1ère",
-      "titleEn": "Jean-Luc Mélenchon criticizes Cour de cassation timeline after Marine Le Pen's QPC rejection",
-      "titleFr": "Jean-Luc Mélenchon critique le calendrier de la Cour de cassation après le rejet de la QPC de Marine Le Pen",
-      "summaryEn": "Reacting on December 17, 2026, Jean-Luc Mélenchon expressed surprise over the Cour de cassation's decision to schedule Marine Le Pen's appeal hearing for March 4, warning that the judicial timeline risks exerting unfair pressure on the presidential election.",
-      "summaryFr": "Réagissant le 17 décembre 2026, Jean-Luc Mélenchon s'est dit surpris par la décision de la Cour de cassation de fixer l'audience du pourvoi de Marine Le Pen au 4 mars, estimant que ce calendrier judiciaire risque de peser injustement sur l'élection présidentielle."
     }
   ],
   "factChecks": [
