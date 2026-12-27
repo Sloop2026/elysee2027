@@ -1,8 +1,8 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-26",
-    "displayDateEn": "December 26, 2026",
-    "displayDateFr": "26 décembre 2026",
+    "lastUpdated": "2026-12-27",
+    "displayDateEn": "December 27, 2026",
+    "displayDateFr": "27 décembre 2026",
     "electionRound1": "2027-04-11",
     "electionRound2": "2027-04-25",
     "sources": [
@@ -16,12 +16,12 @@
     ]
   },
   "overview": {
-    "headlineEn": "Presidential election officially brought forward to April 11 and 25, 2027, as year-end campaign pauses highlight tight second-place race and March 5 administrative deadlines",
-    "headlineFr": "L'élection présidentielle officiellement avancée aux 11 et 25 avril 2027, tandis que la trêve des confiseurs met en lumière l'âpre lutte pour la 2e place et l'échéance du 5 mars",
+    "headlineEn": "Presidential election officially set for April 11 and 25, 2027, as year-end pause highlights right-wing consolidation talks around David Lisnard and accelerated March 5 deadlines",
+    "headlineFr": "L'élection présidentielle officiellement fixée aux 11 et 25 avril 2027, tandis que la trêve met en lumière les pourparlers de rassemblement à droite autour de David Lisnard et l'échéance du 5 mars",
     "leadParagraph1En": "Following formal confirmation that the 2027 presidential election will take place on April 11 and April 25, candidates have entered the year-end holiday pause while adjusting logistics to the accelerated March 5 deadline for sponsorships and voter registrations.",
     "leadParagraph1Fr": "Après la confirmation officielle que l'élection présidentielle de 2027 se tiendra les 11 et 25 avril, les candidats marquent une pause pour les fêtes de fin d'année tout en s'adaptant à l'échéance avancée du 5 mars pour les parrainages et inscriptions.",
-    "leadParagraph2En": "Mid-December polling confirms Marine Le Pen leading the first round at 31–32%, with Jean-Luc Mélenchon (18–19%) and David Lisnard (17–18%) locked in a fierce qualification battle for second place ahead of the campaign's formal kickoff.",
-    "leadParagraph2Fr": "Les enquêtes de mi-décembre confirment Marine Le Pen en tête du premier tour à 31–32 %, tandis que Jean-Luc Mélenchon (18–19 %) et David Lisnard (17–18 %) se disputent âprement la deuxième place à l'approche de l'ouverture officielle de la campagne.",
+    "leadParagraph2En": "Mid-December polling confirms Marine Le Pen leading the first round at 31–32%, with Jean-Luc Mélenchon (18–19%) and David Lisnard (17–18%) locked in a fierce qualification battle for second place amid unfolding right-wing consolidation discussions.",
+    "leadParagraph2Fr": "Les enquêtes de mi-décembre confirment Marine Le Pen en tête du premier tour à 31–32 %, tandis que Jean-Luc Mélenchon (18–19 %) et David Lisnard (17–18 %) se disputent âprement la deuxième place sur fond de discussions de rassemblement à droite.",
     "kpis": [
       {
         "labelEn": "1st-round frontrunner (Marine Le Pen)",
@@ -601,8 +601,8 @@
       "y": 38,
       "color": "#0284c7",
       "pollAvg": "17.5% (23% unified)",
-      "statusEn": "Surging Challenger — Benefiting from Bruno Le Maire's backing signals (Dec 23)",
-      "statusFr": "Dynamique en forte hausse — Bénéficie des signaux de soutien de Bruno Le Maire (23 déc.)",
+      "statusEn": "Surging Challenger — Benefiting from Bruno Le Maire's backing signals & Retailleau convergence talks (Dec 26)",
+      "statusFr": "Dynamique en forte hausse — Bénéficie des signaux de Bruno Le Maire et des pourparlers de convergence avec Retailleau (26 déc.)",
       "bioEn": "Mayor of Cannes and head of Nouvelle Énergie combining aggressive economic liberalism (€200B spending cuts) with firm stances on security and border control.",
       "bioFr": "Maire de Cannes et président de Nouvelle Énergie alliant libéralisme économique assumé (200 Md€ d'économies) et fermeté régalienne.",
       "pillarsEn": [
@@ -705,8 +705,8 @@
       "y": 55,
       "color": "#1d4ed8",
       "pollAvg": "2.8%",
-      "statusEn": "LR Standard-Bearer",
-      "statusFr": "Représentant Les Républicains",
+      "statusEn": "LR Standard-Bearer — Weighing potential consolidation behind David Lisnard",
+      "statusFr": "Représentant Les Républicains — Étudie un ralliement potentiel derrière David Lisnard",
       "bioEn": "Conservative figure emphasizing law-and-order enforcement, border sovereignty, and traditional family values.",
       "bioFr": "Figure conservatrice mettant en avant l'autorité de l'État, la fermeté migratoire et la défense de la ruralité.",
       "pillarsEn": [
@@ -801,6 +801,16 @@
   ],
   "news": [
     {
+      "id": "n_dec26_retailleau_lisnard",
+      "dateEn": "Dec 26, 2026",
+      "dateFr": "26 déc. 2026",
+      "source": "FranceInfo / Le Figaro",
+      "titleEn": "Bruno Retailleau signals potential withdrawal in favor of David Lisnard as right-wing consolidation talks advance",
+      "titleFr": "Bruno Retailleau évoque un possible ralliement à David Lisnard alors que les discussions de rassemblement à droite progressent",
+      "summaryEn": "Indicating he will not be 'the man of division,' Les Républicains leader Bruno Retailleau signaled in late December interviews that he is weighing a withdrawal to back David Lisnard ahead of the accelerated March sponsorship deadline.",
+      "summaryFr": "Affirmant qu'il ne sera pas « l'homme de la division », le leader des Républicains Bruno Retailleau a laissé entendre fin décembre qu'il étudiait un retrait au profit de David Lisnard en vue de l'échéance de mars."
+    },
+    {
       "id": "n_dec25_holiday_pause",
       "dateEn": "Dec 25, 2026",
       "dateFr": "25 déc. 2026",
@@ -889,16 +899,6 @@
       "titleFr": "L'ancien Premier ministre Bernard Cazeneuve apporte son soutien à la candidature de Raphaël Glucksmann",
       "summaryEn": "In a joint press conference in Paris on December 18, 2026, former socialist Prime Minister Bernard Cazeneuve announced his political support for Raphaël Glucksmann, strengthening the moderate pro-European left outside the LFI alliance.",
       "summaryFr": "Lors d'une conférence de presse conjointe à Paris le 18 décembre 2026, l'ancien Premier ministre socialiste Bernard Cazeneuve a annoncé son soutien politique à Raphaël Glucksmann, renforçant la gauche sociale-démocrate et européenne hors de l'alliance LFI."
-    },
-    {
-      "id": "n_dec18_braun_pivet",
-      "dateEn": "Dec 18, 2026",
-      "dateFr": "18 déc. 2026",
-      "source": "LCP / Association des journalistes parlementaires",
-      "titleEn": "Yaël Braun-Pivet calls for a unified centrist candidate while excluding alliances with David Lisnard or the RN",
-      "titleFr": "Yaël Braun-Pivet plaide pour un candidat unique du centre et exclut toute alliance avec David Lisnard ou le RN",
-      "summaryEn": "Speaking before the Association of Parliamentary Journalists on December 18, 2026, National Assembly President Yaël Braun-Pivet emphasized the necessity of a unified centrist candidate (citing Gabriel Attal and Édouard Philippe) while rejecting David Lisnard and the far right.",
-      "summaryFr": "S'exprimant devant l'Association des journalistes parlementaires le 18 décembre 2026, la présidente de l'Assemblée nationale Yaël Braun-Pivet a insisté sur la nécessité d'un candidat unique du centre (citant Gabriel Attal et Édouard Philippe) tout en rejetant David Lisnard et l'extrême droite."
     }
   ],
   "factChecks": [

@@ -1,4 +1,3 @@
-- Updated metadata to December 26, 2026, reflecting the confirmed electoral calendar (Round 1 on April 11, Round 2 on April 25, 2027).
-- Added new news coverage regarding year-end campaign pauses and the accelerated March 5, 2027 administrative deadline for electoral list registrations and sponsorship filings.
-- Synchronized all institute metadata, sample sizes, and fieldwork dates across overview, scenarios, pollTable, and runoffs to ensure full cross-section consistency with Toluna Harris Interactive (Dec 15–17, 2026), Ifop-Fiducial (Dec 14–16, 2026), OpinionWay (Dec 14–15, 2026), Cluster17 (Nov 24–26, 2026), and Odoxa (Dec 2–3, 2026).
-- Preserved the strict 4-column polling matrix and Odoxa statutory tracking compliance under the French Law of 19 July 1977.
+- Updated observatory timestamp and display dates to December 27, 2026.
+- Added verified news coverage regarding Bruno Retailleau signaling a potential withdrawal and ongoing right-wing consolidation talks in favor of David Lisnard.
+- Refined candidate statuses and overview headlines to reflect center-right realignment during the holiday campaign pause and accelerated March 5 administrative deadlines.
