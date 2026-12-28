@@ -1,4 +1,4 @@
-- Updated news feed to include verified developments through December 28, 2026, including Raphaël Glucksmann's warnings on Russian security and the socialist militants' op-ed challenging his LFI strategy.
-- Synchronized all metadata, timestamps, and display dates to December 28, 2026.
-- Maintained the strict 4-column first-round polling matrix (Ifop-Fiducial, OpinionWay, Cluster17, Toluna Harris Interactive) alongside Odoxa statutory tracking for runoff and scenario analysis.
-- Preserved all candidate profiles, right-wing consolidation dynamics, and campaign pause logistics leading into the March 5 sponsorship deadline.
+- Added breaking news item regarding David Lisnard's proposal for a seven-year presidential term renewable once (Dec 28, 2026).
+- Updated editorial overview and headlines to reflect institutional proposals and right-wing consolidation dynamics around David Lisnard.
+- Maintained strict cross-section consistency across polling tables, runoff matchups, scenarios, and candidate profiles.
+- Updated meta dates to December 28, 2026.

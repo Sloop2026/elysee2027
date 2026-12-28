@@ -16,12 +16,12 @@
     ]
   },
   "overview": {
-    "headlineEn": "Presidential election officially set for April 11 and 25, 2027, as year-end pause highlights right-wing consolidation talks around David Lisnard and accelerated March 5 deadlines",
-    "headlineFr": "L'élection présidentielle officiellement fixée aux 11 et 25 avril 2027, tandis que la trêve met en lumière les pourparlers de rassemblement à droite autour de David Lisnard et l'échéance du 5 mars",
+    "headlineEn": "David Lisnard proposes seven-year presidential term as year-end pause highlights right-wing consolidation talks and accelerated March 5 deadlines",
+    "headlineFr": "David Lisnard propose un septennat présidentiel tandis que la trêve met en lumière les pourparlers de rassemblement à droite et l'échéance du 5 mars",
     "leadParagraph1En": "Following formal confirmation that the 2027 presidential election will take place on April 11 and April 25, candidates have entered the year-end holiday pause while adjusting logistics to the accelerated March 5 deadline for sponsorships and voter registrations.",
     "leadParagraph1Fr": "Après la confirmation officielle que l'élection présidentielle de 2027 se tiendra les 11 et 25 avril, les candidats marquent une pause pour les fêtes de fin d'année tout en s'adaptant à l'échéance avancée du 5 mars pour les parrainages et inscriptions.",
-    "leadParagraph2En": "Mid-December polling confirms Marine Le Pen leading the first round at 31–32%, with Jean-Luc Mélenchon (18–19%) and David Lisnard (17–18%) locked in a fierce qualification battle for second place amid unfolding right-wing consolidation discussions.",
-    "leadParagraph2Fr": "Les enquêtes de mi-décembre confirment Marine Le Pen en tête du premier tour à 31–32 %, tandis que Jean-Luc Mélenchon (18–19 %) et David Lisnard (17–18 %) se disputent âprement la deuxième place sur fond de discussions de rassemblement à droite.",
+    "leadParagraph2En": "Mid-December polling confirms Marine Le Pen leading the first round at 31–32%, with Jean-Luc Mélenchon (18–19%) and David Lisnard (17–18%) locked in a fierce qualification battle for second place amid unfolding right-wing consolidation discussions and institutional proposals.",
+    "leadParagraph2Fr": "Les enquêtes de mi-décembre confirment Marine Le Pen en tête du premier tour à 31–32 %, tandis que Jean-Luc Mélenchon (18–19 %) et David Lisnard (17–18 %) se disputent âprement la deuxième place sur fond de discussions de rassemblement à droite et de propositions institutionnelles.",
     "kpis": [
       {
         "labelEn": "1st-round frontrunner (Marine Le Pen)",
@@ -601,18 +601,18 @@
       "y": 38,
       "color": "#0284c7",
       "pollAvg": "17.5% (23% unified)",
-      "statusEn": "Surging Challenger — Benefiting from Bruno Le Maire's backing signals & Retailleau convergence talks (Dec 26)",
-      "statusFr": "Dynamique en forte hausse — Bénéficie des signaux de Bruno Le Maire et des pourparlers de convergence avec Retailleau (26 déc.)",
-      "bioEn": "Mayor of Cannes and head of Nouvelle Énergie combining aggressive economic liberalism (€200B spending cuts) with firm stances on security and border control.",
-      "bioFr": "Maire de Cannes et président de Nouvelle Énergie alliant libéralisme économique assumé (200 Md€ d'économies) et fermeté régalienne.",
+      "statusEn": "Surging Challenger — Proposes 7-year term & benefiting from Retailleau convergence talks (Dec 26–28)",
+      "statusFr": "Dynamique en forte hausse — Propose un septennat et bénéficie des pourparlers de convergence avec Retailleau (26–28 déc.)",
+      "bioEn": "Mayor of Cannes and head of Nouvelle Énergie combining economic liberalism (€200B spending cuts) with institutional proposals such as a single seven-year presidential term.",
+      "bioFr": "Maire de Cannes et président de Nouvelle Énergie alliant libéralisme économique (200 Md€ d'économies) et propositions institutionnelles dont le retour au septennat.",
       "pillarsEn": [
+        "Single seven-year presidential term renewable once",
         "€200B annual public spending cut & 400,000 fewer civil servants",
-        "Capitalization pension pillar & flat-tax simplification",
         "Strict migration quotas & judicial sentence enforcement"
       ],
       "pillarsFr": [
+        "Mandat présidentiel unique de sept ans renouvelable une fois",
         "200 Md€ d'économies annuelles et réduction de 400 000 postes publics",
-        "Dose de retraite par capitalisation et baisse des impôts de production",
         "Quotas migratoires stricts et exécution intégrale des peines"
       ]
     },
@@ -801,14 +801,24 @@
   ],
   "news": [
     {
+      "id": "n_dec28_lisnard_septennat",
+      "dateEn": "Dec 28, 2026",
+      "dateFr": "28 déc. 2026",
+      "source": "Polradar / Le Grand Continent / BFMTV",
+      "titleEn": "David Lisnard proposes a seven-year presidential term renewable once",
+      "titleFr": "David Lisnard propose un mandat présidentiel de sept ans renouvelable une fois",
+      "summaryEn": "Proposing a major institutional shift, right-wing challenger David Lisnard advocated returning to a single seven-year presidential term (septennat) renewable once during late December policy statements.",
+      "summaryFr": "Proposant une évolution institutionnelle majeure, le challenger de droite David Lisnard a plaidé pour le retour au septennat renouvelable une fois lors de ses interventions de fin décembre."
+    },
+    {
       "id": "n_dec27_glucksmann_russia",
       "dateEn": "Dec 27, 2026",
       "dateFr": "27 déc. 2026",
       "source": "TV5MONDE / AFP",
       "titleEn": "Raphaël Glucksmann warns against candidates leaning toward Russian appeasement following Finland airspace violations",
       "titleFr": "Menaces russes en Finlande : Glucksmann met en garde contre les candidats qui veulent soumettre la France à Poutine",
-      "summaryEn": "Commenting on recent security tensions and airspace violations in Finland, center-left candidate Raphaël Glucksmann warned voters against supporting candidates who display complacency or alignment toward Vladimir Putin's regime.",
-      "summaryFr": "Réagissant aux récentes tensions de sécurité en Finlande, le candidat de la gauche sociale-démocrate Raphaël Glucksmann a mis en garde contre les prétendants affichant de la complaisance envers le régime de Vladimir Poutine."
+      "summaryEn": "Commenting on security tensions in Finland, center-left candidate Raphaël Glucksmann warned voters against supporting candidates who display complacency toward Vladimir Putin's regime.",
+      "summaryFr": "Réagissant aux tensions de sécurité en Finlande, le candidat de la gauche sociale-démocrate Raphaël Glucksmann a mis en garde contre les prétendants affichant de la complaisance envers le régime de Vladimir Poutine."
     },
     {
       "id": "n_dec26_socialist_militants",
@@ -817,8 +827,8 @@
       "source": "Libération / Le Parisien",
       "titleEn": "140 socialist militants publish an op-ed challenging Raphaël Glucksmann's political line regarding LFI",
       "titleFr": "140 militants socialistes contestent la ligne de Raphaël Glucksmann sur LFI dans une tribune",
-      "summaryEn": "Published in late December, an open letter signed by 140 socialist militants expressed disagreement with Raphaël Glucksmann's campaign rhetoric equating the radical left with the far right during his December 6 rally in Paris.",
-      "summaryFr": "Une tribune publiée fin décembre et signée par 140 militants socialistes conteste les propos de Raphaël Glucksmann lors de son meeting du 6 décembre, estimant qu'il ne faut pas mettre dos à dos la gauche radicale et l'extrême droite."
+      "summaryEn": "An open letter signed by 140 socialist militants expressed disagreement with Raphaël Glucksmann's campaign rhetoric equating the radical left with the far right during his December 6 rally in Paris.",
+      "summaryFr": "Une tribune signée par 140 militants socialistes conteste les propos de Raphaël Glucksmann lors de son meeting du 6 décembre, estimant qu'il ne faut pas mettre dos à dos la gauche radicale et l'extrême droite."
     },
     {
       "id": "n_dec26_retailleau_lisnard",
@@ -827,8 +837,8 @@
       "source": "FranceInfo / Le Figaro",
       "titleEn": "Bruno Retailleau signals potential withdrawal in favor of David Lisnard as right-wing consolidation talks advance",
       "titleFr": "Bruno Retailleau évoque un possible ralliement à David Lisnard alors que les discussions de rassemblement à droite progressent",
-      "summaryEn": "Indicating he will not be 'the man of division,' Les Républicains leader Bruno Retailleau signaled in late December interviews that he is weighing a withdrawal to back David Lisnard ahead of the accelerated March sponsorship deadline.",
-      "summaryFr": "Affirmant qu'il ne sera pas « l'homme de la division », le leader des Républicains Bruno Retailleau a laissé entendre fin décembre qu'il étudiait un retrait au profit de David Lisnard en vue de l'échéance de mars."
+      "summaryEn": "Indicating he will not be 'the man of division,' Les Républicains leader Bruno Retailleau signaled he is weighing a withdrawal to back David Lisnard ahead of the accelerated March sponsorship deadline.",
+      "summaryFr": "Affirmant qu'il ne sera pas « l'homme de la division », le leader des Républicains Bruno Retailleau a laissé entendre qu'il étudiait un retrait au profit de David Lisnard en vue de l'échéance de mars."
     },
     {
       "id": "n_dec25_holiday_pause",
@@ -837,8 +847,8 @@
       "source": "Le Parisien / AFP",
       "titleEn": "Candidates observe year-end holiday campaign pause as electoral logistics adjust to March 5 deadlines",
       "titleFr": "Les candidats marquent une pause de fin d'année tandis que la logistique électorale s'adapte au 5 mars",
-      "summaryEn": "As major contenders like Marine Le Pen pause public events for the holiday season, institutional observers note that shifting the election dates to April 11 and 25 accelerates vital administrative deadlines—such as sponsorship filings and voter registrations—to March 5, 2027.",
-      "summaryFr": "Alors que les principaux prétendants comme Marine Le Pen marquent une pause publique pendant les fêtes, les observateurs rappellent que l'avancement du scrutin aux 11 et 25 avril rapproche les démarches administratives, comme les parrainages, au 5 mars 2027."
+      "summaryEn": "As major contenders pause public events for the holiday season, institutional observers note that shifting the election dates to April 11 and 25 accelerates vital administrative deadlines to March 5, 2027.",
+      "summaryFr": "Alors que les principaux prétendants marquent une pause publique pendant les fêtes, les observateurs rappellent que l'avancement du scrutin aux 11 et 25 avril rapproche les démarches administratives au 5 mars 2027."
     },
     {
       "id": "n_dec24_deadlines_shifted",
@@ -848,7 +858,7 @@
       "titleEn": "Shift in 2027 election dates brings sponsorship and registration deadlines forward to March 5",
       "titleFr": "L'avancement des dates de 2027 rapproche la clôture des parrainages et des inscriptions au 5 mars",
       "summaryEn": "Following the Élysée's decision to move the presidential ballot to April 11 and 25, administrative deadlines including electoral list registrations and candidate sponsorship filings are officially brought forward to March 5, 2027.",
-      "summaryFr": "Suite à la décision de l'Élysée d'avancer le scrutin aux 11 et 25 avril, les délais administratifs, dont l'inscription sur les listes électorales et le dépôt des parrainages, sont officiellement avancés au 5 mars 2027."
+      "summaryFr": "Suite à la décision de l'Élysée d'avancer le scrutin aux 11 et 25 avril, les délais administratifs, dont l'inscription sur les listes et le dépôt des parrainages, sont officiellement avancés au 5 mars 2027."
     },
     {
       "id": "n_dec23_election_dates_official",
@@ -857,8 +867,8 @@
       "source": "Élysée / AFP / Reuters",
       "titleEn": "France officially brings forward 2027 presidential election to April 11 and 25",
       "titleFr": "La France avance officiellement l'élection présidentielle de 2027 aux 11 et 25 avril",
-      "summaryEn": "Announced by the Élysée on December 23, 2026, the presidential election dates are moved forward by one week (Round 1 on April 11, Round 2 on April 25) to prevent holding the runoff immediately after the May 1 Labor Day demonstrations.",
-      "summaryFr": "Annoncé par l'Élysée le 23 décembre 2026, le scrutin présidentiel est avancé d'une semaine (1er tour le 11 avril, 2nd tour le 25 avril) afin d'éviter de tenir le second tour au lendemain des mobilisations du 1er-Mai."
+      "summaryEn": "Announced by the Élysée on December 23, 2026, the presidential election dates are moved forward by one week to prevent holding the runoff immediately after the May 1 Labor Day demonstrations.",
+      "summaryFr": "Annoncé par l'Élysée le 23 décembre 2026, le scrutin présidentiel est avancé d'une semaine afin d'éviter de tenir le second tour au lendemain des mobilisations du 1er-Mai."
     },
     {
       "id": "n_dec23_le_maire_lisnard",
@@ -867,8 +877,8 @@
       "source": "Le Figaro / LCI / TIME France",
       "titleEn": "Bruno Le Maire renounces 2027 presidential bid and signals openness toward David Lisnard",
       "titleFr": "Bruno Le Maire renonce à la présidentielle 2027 et multiplie les signaux en direction de David Lisnard",
-      "summaryEn": "In interviews published on December 21–23, 2026, former Economy Minister Bruno Le Maire confirmed he will not run for the presidency, praising David Lisnard's economic diagnosis while stopping short of a formal endorsement.",
-      "summaryFr": "Dans des entretiens publiés les 21 et 23 décembre 2026, l'ancien ministre de l'Économie Bruno Le Maire a confirmé qu'il ne briguerait pas l'Élysée, saluant le diagnostic économique de David Lisnard sans pour autant formaliser de ralliement."
+      "summaryEn": "Former Economy Minister Bruno Le Maire confirmed he will not run for the presidency, praising David Lisnard's economic diagnosis while stopping short of a formal endorsement.",
+      "summaryFr": "L'ancien ministre de l'Économie Bruno Le Maire a confirmé qu'il ne briguerait pas l'Élysée, saluant le diagnostic économique de David Lisnard sans formaliser de ralliement."
     },
     {
       "id": "n_dec23_philippe_lisnard_debates",
@@ -877,8 +887,8 @@
       "source": "FranceInfo / Gilles Boyer",
       "titleEn": "Center-right division grows as Édouard Philippe favors primary debates while David Lisnard demands binding votes",
       "titleFr": "Tensions au centre-droit : Édouard Philippe favorable à des débats de primaires tandis que David Lisnard exige un vote contraignant",
-      "summaryEn": "On December 23, 2026, camp representatives clashed over center-right primary rules, as Édouard Philippe accepted debate formats while David Lisnard rejected confrontations unaccompanied by a binding nominating vote.",
-      "summaryFr": "Le 23 décembre 2026, les divergences sur les règles de départage au centre-droit se sont accentuées, Édouard Philippe soutenant l'idée de débats tandis que David Lisnard refuse toute confrontation non suivie d'un vote désignant un candidat unique."
+      "summaryEn": "Camp representatives clashed over center-right primary rules, as Édouard Philippe accepted debate formats while David Lisnard rejected confrontations unaccompanied by a binding nominating vote.",
+      "summaryFr": "Les divergences sur les règles de départage au centre-droit se sont accentuées, Édouard Philippe soutenant les débats tandis que David Lisnard refuse toute confrontation sans vote désignant un candidat unique."
     },
     {
       "id": "n_dec21_harris_poll",
@@ -887,18 +897,8 @@
       "source": "Toluna Harris Interactive / M6 / RTL / L'Express",
       "titleEn": "Toluna Harris Interactive Wave 12 poll confirms tight race between Jean-Luc Mélenchon and David Lisnard for second place",
       "titleFr": "La 12e vague du baromètre Toluna Harris Interactive confirme la lutte serrée entre Jean-Luc Mélenchon et David Lisnard pour la 2e place",
-      "summaryEn": "Published on December 21, 2026, the Toluna Harris Interactive survey (fieldwork Dec 15–17, sample 2,059) places Marine Le Pen in the lead at 31–32%, with Jean-Luc Mélenchon (18–19%) and David Lisnard (17–18%) locked in a close battle for second place.",
-      "summaryFr": "Publié le 21 décembre 2026, le sondage Toluna Harris Interactive (terrain 15–17 déc., échantillon 2 059) place Marine Le Pen en tête à 31–32 %, tandis que Jean-Luc Mélenchon (18–19 %) et David Lisnard (17–18 %) se livrent un duel serré pour la deuxième place."
-    },
-    {
-      "id": "n_dec21_election_cost",
-      "dateEn": "Dec 21, 2026",
-      "dateFr": "21 déc. 2026",
-      "source": "Public Sénat / Commission des lois",
-      "titleEn": "Senate commission report estimates 2027 presidential election will be the most expensive in history",
-      "titleFr": "Un rapport sénatorial évalue l'élection présidentielle de 2027 comme la plus chère de l'histoire",
-      "summaryEn": "Published on December 21, 2026, a Senate Law Commission report by Cécile Cukierman highlights that organizing the 2027 presidential and legislative elections will exceed 505 million euros, with the presidential ballot alone accounting for over 57% of total electoral credits.",
-      "summaryFr": "Publié le 21 décembre 2026, un rapport de la commission des lois du Sénat présenté par Cécile Cukierman relève que l'organisation de l'élection présidentielle et des scrutins associés dépassera les 505 millions d'euros, la présidentielle représentant à elle seule plus de 57 % des crédits."
+      "summaryEn": "Published on December 21, 2026, the Toluna Harris Interactive survey places Marine Le Pen in the lead at 31–32%, with Jean-Luc Mélenchon (18–19%) and David Lisnard (17–18%) locked in a close battle for second place.",
+      "summaryFr": "Publié le 21 décembre 2026, le sondage Toluna Harris Interactive place Marine Le Pen en tête à 31–32 %, tandis que Jean-Luc Mélenchon (18–19 %) et David Lisnard (17–18 %) se livrent un duel serré pour la deuxième place."
     }
   ],
   "factChecks": [
