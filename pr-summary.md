@@ -1,3 +1,4 @@
-- Updated observatory timestamp and display dates to December 27, 2026.
-- Added verified news coverage regarding Bruno Retailleau signaling a potential withdrawal and ongoing right-wing consolidation talks in favor of David Lisnard.
-- Refined candidate statuses and overview headlines to reflect center-right realignment during the holiday campaign pause and accelerated March 5 administrative deadlines.
+- Updated news feed to include verified developments through December 28, 2026, including Raphaël Glucksmann's warnings on Russian security and the socialist militants' op-ed challenging his LFI strategy.
+- Synchronized all metadata, timestamps, and display dates to December 28, 2026.
+- Maintained the strict 4-column first-round polling matrix (Ifop-Fiducial, OpinionWay, Cluster17, Toluna Harris Interactive) alongside Odoxa statutory tracking for runoff and scenario analysis.
+- Preserved all candidate profiles, right-wing consolidation dynamics, and campaign pause logistics leading into the March 5 sponsorship deadline.
