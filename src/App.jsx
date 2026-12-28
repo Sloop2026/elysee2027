@@ -945,18 +945,25 @@ export default function App() {
           </div>
         )}
 
-        {/* TAB 3: POLICY COMPARATOR */}
+                {/* TAB 3: POLICY COMPARATOR */}
         {activeTab === 'comparator' && (
           <div className="bg-white rounded-xl border border-slate-200 p-5 shadow-sm space-y-4">
-            <div>
-              <h2 className="text-lg font-bold">
-                {isEn ? 'Side-by-side policy comparator' : 'Comparateur de Programmes Côte à Côte'}
-              </h2>
-              <p className="text-xs text-slate-500">
+            <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2">
+              <div>
+                <h2 className="text-lg font-bold">
+                  {isEn ? 'Side-by-side policy comparator' : 'Comparateur de Programmes Côte à Côte'}
+                </h2>
+                <p className="text-xs text-slate-500">
+                  {isEn
+                    ? 'Select 2 to 4 candidates to compare their platform priorities, coalition agreements, and detailed policy dossiers.'
+                    : 'Sélectionnez de 2 à 4 candidats pour comparer leurs priorités, accords de coalition et fiches thématiques détaillées.'}
+                </p>
+              </div>
+              <span className="text-[11px] font-mono text-slate-500">
                 {isEn
-                  ? 'Select 2 to 4 candidates to compare their platform priorities and coalition agreements.'
-                  : 'Sélectionnez de 2 à 4 candidats pour comparer leurs priorités et accords de coalition.'}
-              </p>
+                  ? `${Math.min(compareIds.length, 4)} / 4 selected`
+                  : `${Math.min(compareIds.length, 4)} / 4 sélectionnés`}
+              </span>
             </div>
 
             <div className="flex flex-wrap gap-2">
@@ -965,6 +972,7 @@ export default function App() {
                 return (
                   <button
                     key={c.id}
+                    type="button"
                     onClick={() => toggleCompare(c.id)}
                     className={`px-3 py-1.5 rounded-lg text-xs font-semibold border transition ${
                       active
@@ -980,20 +988,71 @@ export default function App() {
               })}
             </div>
 
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 pt-2">
-              {compareIds.map((id) => {
+            {compareIds.length < 2 && (
+              <div className="text-xs text-amber-900 bg-amber-50 border border-amber-200 rounded-lg px-3 py-2">
+                {isEn
+                  ? 'Select at least 2 candidates (up to 4) for a side-by-side comparison.'
+                  : 'Sélectionnez au moins 2 candidats (jusqu’à 4) pour une comparaison côte à côte.'}
+              </div>
+            )}
+
+            <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-4 pt-2">
+              {compareIds.slice(0, 4).map((id) => {
                 const c = data.candidates.find((x) => x.id === id);
                 if (!c) return null;
+
+                const dossier = (isEn ? c.dossierEn : c.dossierFr) || {};
+                const sections = [
+                  {
+                    key: 'coalition',
+                    title: isEn ? 'Platform Priorities & Coalition Agreements' : 'Priorités & Accords de Coalition',
+                    body:
+                      dossier.coalition ||
+                      (isEn ? c.coalitionEn : c.coalitionFr) ||
+                      (c.pillarsEn || c.pillarsFr || []).join(' • ')
+                  },
+                  {
+                    key: 'economy',
+                    title: isEn ? 'Economy & Pensions' : 'Économie & Retraites',
+                    body: dossier.economy || (isEn ? c.economyEn : c.economyFr)
+                  },
+                  {
+                    key: 'foreignEu',
+                    title: isEn ? 'Foreign Policy & European Union' : 'Politique Étrangère & Union Européenne',
+                    body: dossier.foreignEu || (isEn ? c.foreignEuEn : c.foreignEuFr)
+                  },
+                  {
+                    key: 'defense',
+                    title: isEn ? 'Defence' : 'Défense',
+                    body: dossier.defense || (isEn ? c.defenseEn : c.defenseFr)
+                  },
+                  {
+                    key: 'education',
+                    title: isEn ? 'Education' : 'Éducation',
+                    body: dossier.education || (isEn ? c.educationEn : c.educationFr)
+                  },
+                  {
+                    key: 'immigration',
+                    title: isEn ? 'Immigration' : 'Immigration',
+                    body: dossier.immigration || (isEn ? c.immigrationEn : c.immigrationFr)
+                  },
+                  {
+                    key: 'constitutional',
+                    title: isEn ? 'Proposed Constitutional Changes' : 'Réformes Constitutionnelles Proposées',
+                    body: dossier.constitutional || (isEn ? c.constitutionalEn : c.constitutionalFr)
+                  }
+                ];
+
                 return (
                   <div
                     key={c.id}
-                    className={`rounded-xl border p-4 space-y-3 ${
+                    className={`rounded-xl border p-4 flex flex-col space-y-3 ${
                       c.withdrawn
                         ? 'border-amber-300 bg-amber-50/40'
                         : 'border-slate-200 bg-slate-50/60'
                     }`}
                   >
-                    <div>
+                    <div className="pb-2 border-b border-slate-200/80">
                       <div className="flex flex-wrap items-center gap-1.5">
                         <span
                           className="text-[11px] font-bold text-white px-2 py-0.5 rounded"
@@ -1010,13 +1069,25 @@ export default function App() {
                       <h3 className="text-base font-bold mt-1.5">{c.name}</h3>
                       <div className="text-xs font-mono text-slate-500">{c.pollAvg}</div>
                     </div>
-                    <ul className="space-y-2 text-xs text-slate-700">
-                      {(isEn ? c.pillarsEn : c.pillarsFr).map((pillar, i) => (
-                        <li key={i} className="p-2 bg-white rounded border border-slate-200">
-                          {pillar}
-                        </li>
+
+                    <div className="space-y-2.5 text-xs text-slate-700 leading-relaxed">
+                      {sections.map((sec) => (
+                        <section
+                          key={sec.key}
+                          className="p-2.5 bg-white rounded-lg border border-slate-200 space-y-1"
+                        >
+                          <h4 className="text-[11px] font-bold uppercase tracking-wide text-slate-900">
+                            {sec.title}
+                          </h4>
+                          <p className="text-slate-700 whitespace-pre-line">
+                            {sec.body ||
+                              (isEn
+                                ? 'Policy dossier pending confirmation for this candidate.'
+                                : 'Fiche programmatique en attente de confirmation pour ce candidat.')}
+                          </p>
+                        </section>
                       ))}
-                    </ul>
+                    </div>
                   </div>
                 );
               })}
