@@ -1119,196 +1119,218 @@ export default function App() {
           </div>
         )}
 
-        {/* TAB 3: POLICY COMPARATOR */}
+                {/* TAB 3: POLICY COMPARATOR */}
         {activeTab === 'comparator' && (
-          <div className="bg-white rounded-xl border border-slate-200 p-5 shadow-sm space-y-4">
-            <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2">
-              <div>
-                <h2 className="text-lg font-bold">
-                  {isEn ? 'Side-by-side policy comparator' : 'Comparateur de Programmes Côte à Côte'}
-                </h2>
-                <p className="text-xs text-slate-500">
+          <div className="space-y-4">
+            {/* Editorial / Data Completeness Note */}
+            <div className="bg-slate-100/90 rounded-xl border border-slate-200 p-4 sm:p-5 shadow-xs space-y-2.5 text-xs sm:text-sm text-slate-700 leading-relaxed">
+              <p>
+                {isEn
+                  ? 'At this early stage in the campaign parties may publish budget notes, livrets thématiques, or partial manifestos, while secondary themes often stay incomplete. As of late December 2026, trackers such as data.gouv.fr and PoliGraph show a mix of published programs, partial proposals, and contenders with no full manifesto yet.'
+                  : 'À ce stade précoce de la campagne, les partis peuvent publier des notes budgétaires, des livrets thématiques ou des programmes partiels, tandis que les thèmes secondaires restent souvent incomplets. Fin décembre 2026, des suivis comme data.gouv.fr et PoliGraph font apparaître un mélange de programmes publiés, de propositions partielles et de prétendants sans programme complet à ce stade.'}
+              </p>
+              <p>
+                {isEn
+                  ? 'Campaigns will release their final consolidated platforms, coalition endorsements, and official ballot statements in late March or early April ahead of Round 1.'
+                  : 'Les campagnes publieront leurs programmes consolidés définitifs, leurs soutiens de coalition et leurs professions de foi officielles fin mars ou début avril, avant le premier tour.'}
+              </p>
+              <p className="font-medium text-slate-800">
+                {isEn
+                  ? 'Positions described below are noted as ‘confirmed’, ‘reported’ or ‘pending’.'
+                  : 'Les positions décrites ci-dessous sont indiquées comme « confirmé », « rapporté » ou « en attente ».'}
+              </p>
+            </div>
+
+            {/* Side-by-Side Policy Comparator Box */}
+            <div className="bg-white rounded-xl border border-slate-200 p-5 shadow-sm space-y-4">
+              <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2">
+                <div>
+                  <h2 className="text-lg font-bold">
+                    {isEn ? 'Side-by-side policy comparator' : 'Comparateur de Programmes Côte à Côte'}
+                  </h2>
+                  <p className="text-xs text-slate-500">
+                    {isEn
+                      ? 'Select 2 to 4 candidates to compare their platform priorities, coalition agreements, and detailed policy dossiers.'
+                      : 'Sélectionnez de 2 à 4 candidats pour comparer leurs priorités, accords de coalition et fiches thématiques détaillées.'}
+                  </p>
+                </div>
+                <span className="text-[11px] font-mono text-slate-500">
                   {isEn
-                    ? 'Select 2 to 4 candidates to compare their platform priorities, coalition agreements, and detailed policy dossiers.'
-                    : 'Sélectionnez de 2 à 4 candidats pour comparer leurs priorités, accords de coalition et fiches thématiques détaillées.'}
-                </p>
+                    ? `${Math.min(compareIds.length, 4)} / 4 selected`
+                    : `${Math.min(compareIds.length, 4)} / 4 sélectionnés`}
+                </span>
               </div>
-              <span className="text-[11px] font-mono text-slate-500">
-                {isEn
-                  ? `${Math.min(compareIds.length, 4)} / 4 selected`
-                  : `${Math.min(compareIds.length, 4)} / 4 sélectionnés`}
-              </span>
-            </div>
 
-            <div className="flex flex-wrap gap-2">
-              {data.candidates.map((c) => {
-                const active = compareIds.includes(c.id);
-                return (
-                  <button
-                    key={c.id}
-                    type="button"
-                    onClick={() => toggleCompare(c.id)}
-                    className={`px-3 py-1.5 rounded-lg text-xs font-semibold border transition ${
-                      active
-                        ? 'bg-blue-600 text-white border-blue-600'
-                        : c.withdrawn
-                        ? 'bg-amber-50/70 text-amber-900 border-amber-200 hover:bg-amber-100/70'
-                        : 'bg-white text-slate-700 border-slate-200 hover:bg-slate-50'
-                    }`}
-                  >
-                    {c.name} {c.withdrawn ? (isEn ? '(Withdrawn)' : '(Retrait)') : ''}
-                  </button>
-                );
-              })}
-            </div>
-
-            {compareIds.length < 2 && (
-              <div className="text-xs text-amber-900 bg-amber-50 border border-amber-200 rounded-lg px-3 py-2">
-                {isEn
-                  ? 'Select at least 2 candidates (up to 4) for a side-by-side comparison.'
-                  : 'Sélectionnez au moins 2 candidats (jusqu’à 4) pour une comparaison côte à côte.'}
+              <div className="flex flex-wrap gap-2">
+                {data.candidates.map((c) => {
+                  const active = compareIds.includes(c.id);
+                  return (
+                    <button
+                      key={c.id}
+                      type="button"
+                      onClick={() => toggleCompare(c.id)}
+                      className={`px-3 py-1.5 rounded-lg text-xs font-semibold border transition ${
+                        active
+                          ? 'bg-blue-600 text-white border-blue-600'
+                          : c.withdrawn
+                          ? 'bg-amber-50/70 text-amber-900 border-amber-200 hover:bg-amber-100/70'
+                          : 'bg-white text-slate-700 border-slate-200 hover:bg-slate-50'
+                      }`}
+                    >
+                      {c.name} {c.withdrawn ? (isEn ? '(Withdrawn)' : '(Retrait)') : ''}
+                    </button>
+                  );
+                })}
               </div>
-            )}
 
-            <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-4 pt-2">
-              {compareIds.slice(0, 4).map((id) => {
-                const c = data.candidates.find((x) => x.id === id);
-                if (!c) return null;
+              {compareIds.length < 2 && (
+                <div className="text-xs text-amber-900 bg-amber-50 border border-amber-200 rounded-lg px-3 py-2">
+                  {isEn
+                    ? 'Select at least 2 candidates (up to 4) for a side-by-side comparison.'
+                    : 'Sélectionnez au moins 2 candidats (jusqu’à 4) pour une comparaison côte à côte.'}
+                </div>
+              )}
 
-                const dossier = getCandidateDossier(c, isEn);
-                const badgeStyles = {
-                  confirmed: 'bg-emerald-50 text-emerald-800 border-emerald-200',
-                  reported: 'bg-sky-50 text-sky-800 border-sky-200',
-                  pending: 'bg-slate-100 text-slate-600 border-slate-200',
-                };
-                const badgeLabels = {
-                  confirmed: isEn ? 'Confirmed' : 'Confirmé',
-                  reported: isEn ? 'Reported' : 'Rapporté',
-                  pending: isEn ? 'Pending' : 'En attente',
-                };
+              <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-4 pt-2">
+                {compareIds.slice(0, 4).map((id) => {
+                  const c = data.candidates.find((x) => x.id === id);
+                  if (!c) return null;
 
-                const pillarFallback = (isEn ? c.pillarsEn : c.pillarsFr || []).join(' • ');
-                const pendingText = isEn
-                  ? 'Policy dossier pending confirmation for this candidate.'
-                  : 'Fiche programmatique en attente de confirmation pour ce candidat.';
+                  const dossier = getCandidateDossier(c, isEn);
+                  const badgeStyles = {
+                    confirmed: 'bg-emerald-50 text-emerald-800 border-emerald-200',
+                    reported: 'bg-sky-50 text-sky-800 border-sky-200',
+                    pending: 'bg-slate-100 text-slate-600 border-slate-200',
+                  };
+                  const badgeLabels = {
+                    confirmed: isEn ? 'Confirmed' : 'Confirmé',
+                    reported: isEn ? 'Reported' : 'Rapporté',
+                    pending: isEn ? 'Pending' : 'En attente',
+                  };
 
-                const sections = [
-                  {
-                    key: 'coalition',
-                    title: isEn ? 'Platform Priorities & Coalition Agreements' : 'Priorités & Accords de Coalition',
-                    entry: normalizeDossierEntry(
-                      dossier.coalition || (isEn ? c.coalitionEn : c.coalitionFr),
-                      pillarFallback || pendingText,
-                      pillarFallback ? 'reported' : 'pending'
-                    ),
-                  },
-                  {
-                    key: 'economy',
-                    title: isEn ? 'Economy & Pensions' : 'Économie & Retraites',
-                    entry: normalizeDossierEntry(
-                      dossier.economy || (isEn ? c.economyEn : c.economyFr),
-                      pendingText
-                    ),
-                  },
-                  {
-                    key: 'foreignEu',
-                    title: isEn ? 'Foreign Policy & European Union' : 'Politique Étrangère & Union Européenne',
-                    entry: normalizeDossierEntry(
-                      dossier.foreignEu || (isEn ? c.foreignEuEn : c.foreignEuFr),
-                      pendingText
-                    ),
-                  },
-                  {
-                    key: 'defense',
-                    title: isEn ? 'Defence' : 'Défense',
-                    entry: normalizeDossierEntry(
-                      dossier.defense || (isEn ? c.defenseEn : c.defenseFr),
-                      pendingText
-                    ),
-                  },
-                  {
-                    key: 'education',
-                    title: isEn ? 'Education' : 'Éducation',
-                    entry: normalizeDossierEntry(
-                      dossier.education || (isEn ? c.educationEn : c.educationFr),
-                      pendingText
-                    ),
-                  },
-                  {
-                    key: 'immigration',
-                    title: isEn ? 'Immigration' : 'Immigration',
-                    entry: normalizeDossierEntry(
-                      dossier.immigration || (isEn ? c.immigrationEn : c.immigrationFr),
-                      pendingText
-                    ),
-                  },
-                  {
-                    key: 'constitutional',
-                    title: isEn ? 'Proposed Constitutional Changes' : 'Réformes Constitutionnelles Proposées',
-                    entry: normalizeDossierEntry(
-                      dossier.constitutional || (isEn ? c.constitutionalEn : c.constitutionalFr),
-                      pendingText
-                    ),
-                  },
-                ];
+                  const pillarFallback = (isEn ? c.pillarsEn : c.pillarsFr || []).join(' • ');
+                  const pendingText = isEn
+                    ? 'Policy dossier pending confirmation for this candidate.'
+                    : 'Fiche programmatique en attente de confirmation pour ce candidat.';
 
-                return (
-                  <div
-                    key={c.id}
-                    className={`rounded-xl border p-4 flex flex-col space-y-3 ${
-                      c.withdrawn
-                        ? 'border-amber-300 bg-amber-50/40'
-                        : 'border-slate-200 bg-slate-50/60'
-                    }`}
-                  >
-                    <div className="pb-2 border-b border-slate-200/80">
-                      <div className="flex flex-wrap items-center gap-1.5">
-                        <span
-                          className="text-[11px] font-bold text-white px-2 py-0.5 rounded"
-                          style={{ backgroundColor: c.color }}
-                        >
-                          {c.party}
-                        </span>
-                        {c.withdrawn && (
-                          <span className="text-[10px] font-extrabold uppercase bg-amber-100 text-amber-900 border border-amber-300 px-1.5 py-0.5 rounded">
-                            {isEn ? 'Withdrawn' : 'Retrait'}
+                  const sections = [
+                    {
+                      key: 'coalition',
+                      title: isEn ? 'Platform Priorities & Coalition Agreements' : 'Priorités & Accords de Coalition',
+                      entry: normalizeDossierEntry(
+                        dossier.coalition || (isEn ? c.coalitionEn : c.coalitionFr),
+                        pillarFallback || pendingText,
+                        pillarFallback ? 'reported' : 'pending'
+                      ),
+                    },
+                    {
+                      key: 'economy',
+                      title: isEn ? 'Economy & Pensions' : 'Économie & Retraites',
+                      entry: normalizeDossierEntry(
+                        dossier.economy || (isEn ? c.economyEn : c.economyFr),
+                        pendingText
+                      ),
+                    },
+                    {
+                      key: 'foreignEu',
+                      title: isEn ? 'Foreign Policy & European Union' : 'Politique Étrangère & Union Européenne',
+                      entry: normalizeDossierEntry(
+                        dossier.foreignEu || (isEn ? c.foreignEuEn : c.foreignEuFr),
+                        pendingText
+                      ),
+                    },
+                    {
+                      key: 'defense',
+                      title: isEn ? 'Defence' : 'Défense',
+                      entry: normalizeDossierEntry(
+                        dossier.defense || (isEn ? c.defenseEn : c.defenseFr),
+                        pendingText
+                      ),
+                    },
+                    {
+                      key: 'education',
+                      title: isEn ? 'Education' : 'Éducation',
+                      entry: normalizeDossierEntry(
+                        dossier.education || (isEn ? c.educationEn : c.educationFr),
+                        pendingText
+                      ),
+                    },
+                    {
+                      key: 'immigration',
+                      title: isEn ? 'Immigration' : 'Immigration',
+                      entry: normalizeDossierEntry(
+                        dossier.immigration || (isEn ? c.immigrationEn : c.immigrationFr),
+                        pendingText
+                      ),
+                    },
+                    {
+                      key: 'constitutional',
+                      title: isEn ? 'Proposed Constitutional Changes' : 'Réformes Constitutionnelles Proposées',
+                      entry: normalizeDossierEntry(
+                        dossier.constitutional || (isEn ? c.constitutionalEn : c.constitutionalFr),
+                        pendingText
+                      ),
+                    },
+                  ];
+
+                  return (
+                    <div
+                      key={c.id}
+                      className={`rounded-xl border p-4 flex flex-col space-y-3 ${
+                        c.withdrawn
+                          ? 'border-amber-300 bg-amber-50/40'
+                          : 'border-slate-200 bg-slate-50/60'
+                      }`}
+                    >
+                      <div className="pb-2 border-b border-slate-200/80">
+                        <div className="flex flex-wrap items-center gap-1.5">
+                          <span
+                            className="text-[11px] font-bold text-white px-2 py-0.5 rounded"
+                            style={{ backgroundColor: c.color }}
+                          >
+                            {c.party}
                           </span>
-                        )}
-                      </div>
-                      <h3 className="text-base font-bold mt-1.5">{c.name}</h3>
-                      <div className="text-xs font-mono text-slate-500">{c.pollAvg}</div>
-                    </div>
-
-                    <div className="space-y-2.5 text-xs text-slate-700 leading-relaxed">
-                      {sections.map((sec) => (
-                        <section
-                          key={sec.key}
-                          className="p-2.5 bg-white rounded-lg border border-slate-200 space-y-1.5"
-                        >
-                          <div className="flex items-start justify-between gap-2">
-                            <h4 className="text-[11px] font-bold uppercase tracking-wide text-slate-900">
-                              {sec.title}
-                            </h4>
-                            <span
-                              className={`shrink-0 text-[10px] font-semibold px-1.5 py-0.5 rounded border ${
-                                badgeStyles[sec.entry.status] || badgeStyles.pending
-                              }`}
-                            >
-                              {badgeLabels[sec.entry.status] || badgeLabels.pending}
+                          {c.withdrawn && (
+                            <span className="text-[10px] font-extrabold uppercase bg-amber-100 text-amber-900 border border-amber-300 px-1.5 py-0.5 rounded">
+                              {isEn ? 'Withdrawn' : 'Retrait'}
                             </span>
-                          </div>
-                          <p className="text-slate-700 whitespace-pre-line">{sec.entry.text}</p>
-                          {sec.entry.source && (
-                            <div className="text-[10px] text-slate-500">
-                              {isEn ? 'Source:' : 'Source :'} {sec.entry.source}
-                            </div>
                           )}
-                        </section>
-                      ))}
+                        </div>
+                        <h3 className="text-base font-bold mt-1.5">{c.name}</h3>
+                        <div className="text-xs font-mono text-slate-500">{c.pollAvg}</div>
+                      </div>
+
+                      <div className="space-y-2.5 text-xs text-slate-700 leading-relaxed">
+                        {sections.map((sec) => (
+                          <section
+                            key={sec.key}
+                            className="p-2.5 bg-white rounded-lg border border-slate-200 space-y-1.5"
+                          >
+                            <div className="flex items-start justify-between gap-2">
+                              <h4 className="text-[11px] font-bold uppercase tracking-wide text-slate-900">
+                                {sec.title}
+                              </h4>
+                              <span
+                                className={`shrink-0 text-[10px] font-semibold px-1.5 py-0.5 rounded border ${
+                                  badgeStyles[sec.entry.status] || badgeStyles.pending
+                                }`}
+                              >
+                                {badgeLabels[sec.entry.status] || badgeLabels.pending}
+                              </span>
+                            </div>
+                            <p className="text-slate-700 whitespace-pre-line">{sec.entry.text}</p>
+                            {sec.entry.source && (
+                              <div className="text-[10px] text-slate-500">
+                                {isEn ? 'Source:' : 'Source :'} {sec.entry.source}
+                              </div>
+                            )}
+                          </section>
+                        ))}
+                      </div>
                     </div>
-                  </div>
-                );
-              })}
+                  );
+                })}
+              </div>
             </div>
           </div>
         )}
