@@ -537,7 +537,7 @@
       "noteFr": "Soutenu par Marine Tondelier (ratifié le 15 déc.), mais souffre du taux de rejet le plus élevé chez les électeurs du centre et de la droite."
     }
   ],
-  "candidates": [
+    "candidates": [
     {
       "id": "lepen",
       "initials": "MLP",
@@ -562,7 +562,25 @@
         "Référendum constitutionnel sur l'immigration et la priorité nationale",
         "Baisse de la TVA sur l'énergie et les produits de première nécessité",
         "Protectionnisme industriel et relance du nucléaire"
-      ]
+      ],
+      "dossierEn": {
+        "coalition": { "status": "reported", "text": "Constitutional referendum on immigration & national priority; VAT cuts on energy/essentials; industrial reshoring & nuclear expansion.", "source": "RN / press coverage (Oct–Dec 2026)" },
+        "economy": { "status": "reported", "text": "Targets €100B–€140B in savings toward 2032, lower retirement age to 62 (60 for long careers), and exempting social charges past statutory retirement age.", "source": "Public Sénat / MonVote2027 (2026)" },
+        "foreignEu": { "status": "pending", "text": "Pending consolidated 2027 EU/diplomacy dossier." },
+        "defense": { "status": "pending", "text": "Pending updated 2027 defence & NATO command text." },
+        "education": { "status": "reported", "text": "Prioritizes classroom authority, school uniforms in primary/middle school, and sanctions for truancy/disruption.", "source": "RN proposals / MonVote2027" },
+        "immigration": { "status": "reported", "text": "Restricts family reunification, restores irregular-stay offenses, and prioritizes French workers.", "source": "Repère 2027 / MonVote2027" },
+        "constitutional": { "status": "reported", "text": "Referendum-backed revision to enshrine national priority, curtail birthright citizenship (jus soli), and add a fiscal golden rule.", "source": "TrouveTonCandidat / LCP (2026)" }
+      },
+      "dossierFr": {
+        "coalition": { "status": "reported", "text": "Référendum constitutionnel sur l'immigration et la priorité nationale ; baisses de TVA sur l'énergie et produits essentiels ; relocalisations et nucléaire.", "source": "RN / presse (oct.–déc. 2026)" },
+        "economy": { "status": "reported", "text": "Cible 100 à 140 Md€ d'économies d'ici 2032, retraite à 62 ans (60 ans carrières longues) et exonération de cotisations après l'âge légal.", "source": "Public Sénat / MonVote2027 (2026)" },
+        "foreignEu": { "status": "pending", "text": "Fiche UE / diplomatie 2027 consolidée en attente." },
+        "defense": { "status": "pending", "text": "Fiche défense et commandement OTAN 2027 en attente." },
+        "education": { "status": "reported", "text": "Autorité en classe, uniforme à l'école et au collège, sanctions contre l'absentéisme et les perturbations.", "source": "Propositions RN / MonVote2027" },
+        "immigration": { "status": "reported", "text": "Restriction du regroupement familial, rétablissement du délit de séjour irrégulier et priorité aux salariés français.", "source": "Repère 2027 / MonVote2027" },
+        "constitutional": { "status": "reported", "text": "Révision par référendum inscrivant la priorité nationale, encadrant le droit du sol et ajoutant une règle d'or budgétaire.", "source": "TrouveTonCandidat / LCP (2026)" }
+      }
     },
     {
       "id": "melenchon",
@@ -588,7 +606,25 @@
         "Assemblée constituante pour une VIe République et accord législatif LFI–Écologistes",
         "Retraite à 60 ans et SMIC à 1 600 € net",
         "Planification écologique, sortie des énergies fossiles et rétablissement de l'ISF"
-      ]
+      ],
+      "dossierEn": {
+        "coalition": { "status": "reported", "text": "Sixth Republic constituent assembly, joint LFI–Les Écologistes legislative pact (ratified Dec 15), retirement at 60, €1,600 net minimum wage, and wealth-tax restoration.", "source": "L'Avenir en commun 2027" },
+        "economy": { "status": "reported", "text": "Repeals 64-year reform for full pension at 60 (40 contribution years), 35-hour baseline (32h for arduous/night work), 14-bracket income tax, and ISF.", "source": "Repère 2027 (Nov 2026)" },
+        "foreignEu": { "status": "pending", "text": "Pending updated 2027 EU treaty-disobedience & foreign-policy text." },
+        "defense": { "status": "pending", "text": "Pending consolidated 2027 defence & alliance dossier." },
+        "education": { "status": "pending", "text": "Pending 2027 school/university dossier confirmation." },
+        "immigration": { "status": "pending", "text": "Pending full 2027 residence-permit & asylum dossier." },
+        "constitutional": { "status": "reported", "text": "Convokes a constituent assembly to draft a Sixth Republic constitution.", "source": "L'Avenir en commun 2027" }
+      },
+      "dossierFr": {
+        "coalition": { "status": "reported", "text": "Assemblée constituante pour une VIe République, accord législatif LFI–Écologistes (ratifié le 15 déc.), retraite à 60 ans, SMIC à 1 600 € net et ISF.", "source": "L'Avenir en commun 2027" },
+        "economy": { "status": "reported", "text": "Abrogation de la réforme des 64 ans, 35 heures (32 h travaux pénibles), impôt sur le revenu à 14 tranches et rétablissement de l'ISF.", "source": "Repère 2027 (nov. 2026)" },
+        "foreignEu": { "status": "pending", "text": "Texte 2027 sur les traités européens et la diplomatie en attente." },
+        "defense": { "status": "pending", "text": "Fiche défense et alliances 2027 en attente." },
+        "education": { "status": "pending", "text": "Confirmation du dossier scolaire et universitaire 2027 en attente." },
+        "immigration": { "status": "pending", "text": "Dossier complet sur les titres de séjour et l'asile en attente." },
+        "constitutional": { "status": "reported", "text": "Convocation d'une assemblée constituante pour rédiger la constitution de la VIe République.", "source": "L'Avenir en commun 2027" }
+      }
     },
     {
       "id": "lisnard",
@@ -614,7 +650,25 @@
         "Mandat présidentiel unique de sept ans renouvelable une fois",
         "200 Md€ d'économies annuelles et réduction de 400 000 postes publics",
         "Quotas migratoires stricts et exécution intégrale des peines"
-      ]
+      ],
+      "dossierEn": {
+        "coalition": { "status": "reported", "text": "€200B annual spending-cut target, 400,000 fewer civil servants, capitalization pension pillar, and right-wing consolidation talks with Bruno Retailleau (Dec 26–28).", "source": "Nouvelle Énergie / PoliGraph (Dec 2026)" },
+        "economy": { "status": "reported", "text": "65-year pay-as-you-go baseline, halving production taxes (C3S/CVAE), single employment contract, and temporary partial de-indexation above €2,200.", "source": "France 2 / NousSommesVivants (Dec 2026)" },
+        "foreignEu": { "status": "pending", "text": "Pending full 2027 EU treaties & diplomacy summary." },
+        "defense": { "status": "pending", "text": "Pending consolidated 2027 defence dossier." },
+        "education": { "status": "reported", "text": "Phases out school catchment limits (carte scolaire) over three years, expands apprenticeships, and gives principals hiring/evaluation autonomy.", "source": "Civiqo / Nouvelle Énergie (2026)" },
+        "immigration": { "status": "reported", "text": "Parliamentary migration quotas and tighter residency/enforcement rules across 36 tracked immigration measures.", "source": "PoliGraph (Dec 2026)" },
+        "constitutional": { "status": "reported", "text": "Single seven-year presidential term renewable once (septennat); replaces departments/regions with 40–50 provinces holding local regulatory power.", "source": "Polradar / BFMTV (Dec 28, 2026)" }
+      },
+      "dossierFr": {
+        "coalition": { "status": "reported", "text": "Objectif de 200 Md€ d'économies annuelles, 400 000 postes publics en moins, pilier par capitalisation et discussions de convergence avec Bruno Retailleau (26–28 déc.).", "source": "Nouvelle Énergie / PoliGraph (déc. 2026)" },
+        "economy": { "status": "reported", "text": "Socle par répartition à 65 ans, division par deux des impôts de production, contrat de travail unique et désindexation partielle au-dessus de 2 200 €.", "source": "France 2 / NousSommesVivants (déc. 2026)" },
+        "foreignEu": { "status": "pending", "text": "Synthèse UE et diplomatie 2027 en attente." },
+        "defense": { "status": "pending", "text": "Fiche défense 2027 consolidée en attente." },
+        "education": { "status": "reported", "text": "Suppression progressive de la carte scolaire en trois ans, apprentissage et autonomie des chefs d'établissement.", "source": "Civiqo / Nouvelle Énergie (2026)" },
+        "immigration": { "status": "reported", "text": "Quotas migratoires votés par le Parlement et durcissement du contrôle des titres de séjour.", "source": "PoliGraph (déc. 2026)" },
+        "constitutional": { "status": "reported", "text": "Mandat présidentiel unique de sept ans renouvelable une fois (septennat) ; remplacement des départements/régions par 40 à 50 provinces.", "source": "Polradar / BFMTV (28 déc. 2026)" }
+      }
     },
     {
       "id": "glucksmann",
@@ -640,7 +694,25 @@
         "Défense européenne et emprunt industriel commun",
         "Abrogation de la réforme des retraites et fiscalité progressive",
         "Investissement massif dans l'école publique et la transition verte"
-      ]
+      ],
+      "dossierEn": {
+        "coalition": { "status": "reported", "text": "Place Publique independent social-democratic run (backed by Bernard Cazeneuve, Dec 18) focused on industrial sovereignty, green investment, and progressive taxation.", "source": "WikiGlucksmann / Place Publique (Dec 2026)" },
+        "economy": { "status": "reported", "text": "Repeal 2023 pension reform (back to 62 without capitalization), €200B public climate investment over 5 years, one-off wealth contribution, and clawbacks.", "source": "WikiGlucksmann (Nov–Dec 2026)" },
+        "foreignEu": { "status": "reported", "text": "European 'Buy European Act' in public procurement, common industrial debt, mirror trade standards, and firm deterrence against Russian aggression.", "source": "TV5MONDE / Place Publique (Dec 2026)" },
+        "defense": { "status": "pending", "text": "Pending consolidated 2027 defence & deterrence dossier." },
+        "education": { "status": "pending", "text": "Pending full 2027 schooling & university dossier." },
+        "immigration": { "status": "pending", "text": "Pending consolidated 2027 asylum & residency-permit dossier." },
+        "constitutional": { "status": "pending", "text": "Pending confirmation of any 2027 constitutional-amendment proposals." }
+      },
+      "dossierFr": {
+        "coalition": { "status": "reported", "text": "Candidature sociale-démocrate autonome de Place Publique (soutien de Bernard Cazeneuve, 18 déc.) axée sur la souveraineté industrielle et la transition verte.", "source": "WikiGlucksmann / Place Publique (déc. 2026)" },
+        "economy": { "status": "reported", "text": "Abrogation de la réforme des retraites de 2023, 200 Md€ d'investissement climatique sur 5 ans et fiscalité progressive.", "source": "WikiGlucksmann (nov.–déc. 2026)" },
+        "foreignEu": { "status": "reported", "text": "« Buy European Act », emprunt industriel commun, clauses miroirs et fermeté face à la Russie.", "source": "TV5MONDE / Place Publique (déc. 2026)" },
+        "defense": { "status": "pending", "text": "Fiche défense et dissuasion 2027 en attente." },
+        "education": { "status": "pending", "text": "Synthèse scolaire et universitaire 2027 en attente." },
+        "immigration": { "status": "pending", "text": "Dossier asile et titres de séjour 2027 en attente." },
+        "constitutional": { "status": "pending", "text": "Confirmation des propositions de révision constitutionnelle 2027 en attente." }
+      }
     },
     {
       "id": "philippe",
@@ -666,7 +738,25 @@
         "Retour du déficit sous 3 % du PIB sans hausse d'impôts",
         "Allongement progressif de la durée de cotisation",
         "Acte majeur de décentralisation"
-      ]
+      ],
+      "dossierEn": {
+        "coalition": { "status": "confirmed", "text": "Published 2027 programme pillars ('Avec Édouard 2027') pairing fiscal consolidation, industrial/nuclear push, and debate-based primary calls.", "source": "edouardphilippe.fr (Dec 2026)" },
+        "economy": { "status": "confirmed", "text": "65-year statutory retirement with 45 contribution years plus collective capitalization; €50B production-tax cut; deficit target below 3% / 2.5% of GDP.", "source": "edouardphilippe.fr / Repère 2027" },
+        "foreignEu": { "status": "reported", "text": "Backs European digital/AI pact, zero gold-plating of EU rules, and firm support for Ukraine.", "source": "edouardphilippe.fr (Dec 2026)" },
+        "defense": { "status": "confirmed", "text": "Force-massification law, reintroduction of mandatory universal national service, and expanded naval presence in the Indo-Pacific.", "source": "edouardphilippe.fr (Dec 2026)" },
+        "education": { "status": "confirmed", "text": "+20% teacher pay, autonomous public-school status, smaller kindergarten classes, and background checks for extracurricular staff.", "source": "edouardphilippe.fr (Dec 2026)" },
+        "immigration": { "status": "confirmed", "text": "Halving legal immigration, moratorium on family reunification, denouncing the 1968 Franco-Algerian agreement, and Mayotte immigration moratorium.", "source": "edouardphilippe.fr (Dec 2026)" },
+        "constitutional": { "status": "reported", "text": "Referendum-backed fiscal golden rule and major decentralization act.", "source": "Repère 2027 (Nov 2026)" }
+      },
+      "dossierFr": {
+        "coalition": { "status": "confirmed", "text": "Piliers programmatiques « Avec Édouard 2027 » associant redressement budgétaire, nucléaire et appel à des débats de primaires.", "source": "edouardphilippe.fr (déc. 2026)" },
+        "economy": { "status": "confirmed", "text": "Retraite à 65 ans (45 annuités) avec capitalisation collective, 50 Md€ de baisse des impôts de production et retour sous les 3 % / 2,5 % du PIB.", "source": "edouardphilippe.fr / Repère 2027" },
+        "foreignEu": { "status": "reported", "text": "Pacte numérique/IA européen, zéro surtransposition et soutien ferme à l'Ukraine.", "source": "edouardphilippe.fr (déc. 2026)" },
+        "defense": { "status": "confirmed", "text": "Loi de massification des forces, service national universel et présence navale renforcée dans l'Indopacifique.", "source": "edouardphilippe.fr (déc. 2026)" },
+        "education": { "status": "confirmed", "text": "+20 % de rémunération enseignante, autonomie des établissements publics et classes dédoublées.", "source": "edouardphilippe.fr (déc. 2026)" },
+        "immigration": { "status": "confirmed", "text": "Division par deux de l'immigration légale, moratoire sur le regroupement familial et dénonciation de l'accord de 1968.", "source": "edouardphilippe.fr (déc. 2026)" },
+        "constitutional": { "status": "reported", "text": "Règle d'or budgétaire par référendum et acte majeur de décentralisation.", "source": "Repère 2027 (nov. 2026)" }
+      }
     },
     {
       "id": "attal",
@@ -718,7 +808,25 @@
         "Tolérance zéro et peines planchers",
         "Suppression du droit du sol automatique",
         "Défense de l'agriculture française et du nucléaire"
-      ]
+      ],
+      "dossierEn": {
+        "coalition": { "status": "reported", "text": "LR-aligned right-wing platform (150 sourced measures); weighing consolidation behind David Lisnard ahead of March 5 deadlines (Dec 26).", "source": "FranceInfo / Votons-2027 (Dec 2026)" },
+        "economy": { "status": "reported", "text": "Targets ~€197B in savings, €30B/yr social-charge cuts, zero-charge threshold above 1,623 annual hours, and family income unification.", "source": "MonVote2027 / Votons-2027" },
+        "foreignEu": { "status": "reported", "text": "Systematic reciprocity clauses in trade deals, nuclear-neutrality coalition in Brussels, and stricter import controls.", "source": "Votons-2027 (2026)" },
+        "defense": { "status": "pending", "text": "Pending consolidated 2027 defence-budget & force-structure dossier." },
+        "education": { "status": "pending", "text": "Pending full 2027 school & higher-education summary." },
+        "immigration": { "status": "reported", "text": "Ending automatic jus soli, 5-year waiting period for non-contributory benefits, tighter family reunification, and restricting AME to emergency care.", "source": "MonVote2027 (2026)" },
+        "constitutional": { "status": "reported", "text": "Enshrine a constitutional right to security, allow derogations from EU/treaty primacy on migration, and add a democratic override on Constitutional Council rulings.", "source": "MonVote2027 / Votons-2027" }
+      },
+      "dossierFr": {
+        "coalition": { "status": "reported", "text": "Programme LR (150 mesures) ; étudie un ralliement à David Lisnard avant l'échéance du 5 mars (26 déc.).", "source": "FranceInfo / Votons-2027 (déc. 2026)" },
+        "economy": { "status": "reported", "text": "Environ 197 Md€ d'économies, 30 Md€/an d'allègements de charges et quotient familial élargi.", "source": "MonVote2027 / Votons-2027" },
+        "foreignEu": { "status": "reported", "text": "Clauses de réciprocité commerciale, coalition nucléaire à Bruxelles et contrôles renforcés.", "source": "Votons-2027 (2026)" },
+        "defense": { "status": "pending", "text": "Fiche budget et format des armées 2027 en attente." },
+        "education": { "status": "pending", "text": "Synthèse scolaire et universitaire 2027 en attente." },
+        "immigration": { "status": "reported", "text": "Fin du droit du sol automatique, délai de carence de 5 ans et encadrement strict de l'AME.", "source": "MonVote2027 (2026)" },
+        "constitutional": { "status": "reported", "text": "Droit constitutionnel à la sécurité, dérogations aux traités sur l'immigration et dernier mot démocratique.", "source": "MonVote2027 / Votons-2027" }
+      }
     },
     {
       "id": "zemmour",
@@ -798,7 +906,8 @@
         "100 % d'énergies renouvelables, sécurité sociale de l'alimentation et sortie des pesticides"
       ]
     }
-  ],
+  ]
+,
   "news": [
     {
       "id": "n_dec28_lisnard_septennat",
