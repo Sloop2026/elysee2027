@@ -13,195 +13,9 @@ import {
 const CONTACT_EMAIL = 'contact@elysee2027.eu';
 const FEEDBACK_ENDPOINT = ''; // e.g. 'https://formspree.io/f/yourFormId'
 
-// Fallback dossiers keyed by candidate id from /data/election-2027.json.
-// Any dossierEn / dossierFr present on the JSON candidate object overrides this.
-const CANDIDATE_DOSSIERS = {
-  lepen: {
-    coalition: {
-      status: 'reported',
-      text: 'Constitutional referendum on immigration & national priority; VAT cuts on energy/essentials; industrial reshoring & nuclear expansion.',
-      source: 'RN / press coverage (Oct–Dec 2026)',
-    },
-    economy: {
-      status: 'reported',
-      text: 'Targets €100B–€140B in savings toward 2032, lower retirement age to 62 (60 for long careers), and exempting social charges past statutory retirement age.',
-      source: 'Public Sénat / MonVote2027 (2026)',
-    },
-    foreignEu: { status: 'pending', text: 'Pending consolidated 2027 EU/diplomacy dossier.' },
-    defense: { status: 'pending', text: 'Pending updated 2027 defence & NATO command text.' },
-    education: {
-      status: 'reported',
-      text: 'Prioritizes classroom authority, school uniforms in primary/middle school, and sanctions for truancy/disruption.',
-      source: 'RN proposals / MonVote2027',
-    },
-    immigration: {
-      status: 'reported',
-      text: 'Restricts family reunification, restores irregular-stay offenses, and prioritizes French workers.',
-      source: 'Repère 2027 / MonVote2027',
-    },
-    constitutional: {
-      status: 'reported',
-      text: 'Referendum-backed revision to enshrine national priority, curtail birthright citizenship (jus soli), and add a fiscal golden rule.',
-      source: 'TrouveTonCandidat / LCP (2026)',
-    },
-  },
-  lisnard: {
-    coalition: {
-      status: 'reported',
-      text: '€200B annual spending-cut target, 400,000 fewer civil servants, capitalization pension pillar, and strict migration quotas.',
-      source: 'Nouvelle Énergie / PoliGraph (Dec 2026)',
-    },
-    economy: {
-      status: 'reported',
-      text: '65-year pay-as-you-go baseline, halving production taxes (C3S/CVAE), single employment contract, and temporary partial de-indexation above €2,200.',
-      source: 'France 2 / NousSommesVivants (Dec 2026)',
-    },
-    foreignEu: { status: 'pending', text: 'Pending full 2027 EU treaties & diplomacy summary.' },
-    defense: { status: 'pending', text: 'Pending consolidated 2027 defence dossier.' },
-    education: {
-      status: 'reported',
-      text: 'Phases out school catchment limits (carte scolaire) over three years, expands apprenticeships, and gives principals hiring/evaluation autonomy.',
-      source: 'Civiqo / Nouvelle Énergie (2026)',
-    },
-    immigration: {
-      status: 'reported',
-      text: 'Parliamentary migration quotas and tighter residency/enforcement rules across 36 tracked immigration measures.',
-      source: 'PoliGraph (Dec 2026)',
-    },
-    constitutional: {
-      status: 'reported',
-      text: 'Replaces departments/regions with 40–50 provinces holding local regulatory power.',
-      source: 'PoliGraph / NousSommesVivants (2026)',
-    },
-  },
-  melenchon: {
-    coalition: {
-      status: 'reported',
-      text: 'Sixth Republic constituent assembly, LFI–Green legislative pact, retirement at 60, €1,600 net minimum wage, and wealth-tax restoration.',
-      source: 'L’Avenir en commun 2027',
-    },
-    economy: {
-      status: 'reported',
-      text: 'Repeals 64-year reform for full pension at 60 (40 contribution years), 35-hour baseline (32h for arduous/night work), 14-bracket income tax, and ISF.',
-      source: 'Repère 2027 (Nov 2026)',
-    },
-    foreignEu: { status: 'pending', text: 'Pending updated 2027 EU treaty-disobedience & foreign-policy text.' },
-    defense: { status: 'pending', text: 'Pending consolidated 2027 defence & alliance dossier.' },
-    education: { status: 'pending', text: 'Pending 2027 school/university dossier confirmation.' },
-    immigration: { status: 'pending', text: 'Pending full 2027 residence-permit & asylum dossier.' },
-    constitutional: {
-      status: 'reported',
-      text: 'Convokes a constituent assembly to draft a Sixth Republic constitution.',
-      source: 'L’Avenir en commun 2027',
-    },
-  },
-  philippe: {
-    coalition: {
-      status: 'confirmed',
-      text: 'Published 2027 programme pillars ("Avec Édouard 2027") pairing fiscal consolidation, industrial/nuclear push, and law-and-order measures.',
-      source: 'edouardphilippe.fr (Dec 2026)',
-    },
-    economy: {
-      status: 'confirmed',
-      text: '65-year statutory retirement with 45 contribution years plus collective capitalization; €50B production-tax cut; deficit target under 2.5% of GDP with referendum fiscal rule.',
-      source: 'edouardphilippe.fr / Repère 2027',
-    },
-    foreignEu: {
-      status: 'reported',
-      text: 'Backs European digital/AI pact, zero gold-plating of EU rules, and firm support for Ukraine.',
-      source: 'edouardphilippe.fr (Dec 2026)',
-    },
-    defense: {
-      status: 'confirmed',
-      text: 'Force-massification law, reintroduction of mandatory universal national service, and expanded naval presence in the Indo-Pacific.',
-      source: 'edouardphilippe.fr (Dec 2026)',
-    },
-    education: {
-      status: 'confirmed',
-      text: '+20% teacher pay, autonomous public-school status, smaller kindergarten classes, and background checks for extracurricular staff.',
-      source: 'edouardphilippe.fr (Dec 2026)',
-    },
-    immigration: {
-      status: 'confirmed',
-      text: 'Halving legal immigration, moratorium on family reunification, denouncing the 1968 Franco-Algerian agreement, and Mayotte immigration moratorium.',
-      source: 'edouardphilippe.fr (Dec 2026)',
-    },
-    constitutional: {
-      status: 'reported',
-      text: 'Referendum-backed fiscal golden rule in the Constitution.',
-      source: 'Repère 2027 (Nov 2026)',
-    },
-  },
-  retailleau: {
-    coalition: {
-      status: 'reported',
-      text: 'LR-aligned right-wing platform (150 sourced measures) emphasizing public-spending cuts, judicial/prison firmness, and referendum politics.',
-      source: 'Votons-2027 / Repère 2027 (Dec 2026)',
-    },
-    economy: {
-      status: 'reported',
-      text: 'Targets ~€197B in savings, €30B/yr social-charge cuts, zero-charge threshold above 1,623 annual hours, and family income unification.',
-      source: 'MonVote2027 / Votons-2027',
-    },
-    foreignEu: {
-      status: 'reported',
-      text: 'Systematic reciprocity clauses in trade deals, nuclear-neutrality coalition in Brussels, and stricter import controls.',
-      source: 'Votons-2027 (2026)',
-    },
-    defense: { status: 'pending', text: 'Pending consolidated 2027 defence-budget & force-structure dossier.' },
-    education: { status: 'pending', text: 'Pending full 2027 school & higher-education summary.' },
-    immigration: {
-      status: 'reported',
-      text: 'Ending automatic jus soli, 5-year waiting period for non-contributory benefits, tighter family reunification, and restricting AME to emergency care.',
-      source: 'MonVote2027 (2026)',
-    },
-    constitutional: {
-      status: 'reported',
-      text: 'Enshrine a constitutional right to security, allow derogations from EU/treaty primacy on migration, and add a "democratic last word" override on Constitutional Council rulings.',
-      source: 'MonVote2027 / Votons-2027',
-    },
-  },
-  glucksmann: {
-    coalition: {
-      status: 'reported',
-      text: 'Place Publique / "Nous avons encore envie" & "Révolution écologique" booklets focusing on industrial sovereignty, green investment, and progressive taxation.',
-      source: 'WikiGlucksmann / Place Publique (Nov–Dec 2026)',
-    },
-    economy: {
-      status: 'reported',
-      text: 'Repeal 2023 pension reform (back to 62 without capitalization), €200B public climate investment over 5 years, one-off wealth contribution, and "Florange 2" clawbacks.',
-      source: 'WikiGlucksmann (Nov–Dec 2026)',
-    },
-    foreignEu: {
-      status: 'reported',
-      text: 'European "Buy European Act" in public procurement, mirror trade standards, and anti-dumping enforcement.',
-      source: 'WikiGlucksmann (2026)',
-    },
-    defense: { status: 'pending', text: 'Pending consolidated 2027 defence & deterrence dossier.' },
-    education: { status: 'pending', text: 'Pending full 2027 schooling & university dossier.' },
-    immigration: { status: 'pending', text: 'Pending consolidated 2027 asylum & residency-permit dossier.' },
-    constitutional: { status: 'pending', text: 'Pending confirmation of any 2027 constitutional-amendment proposals.' },
-  },
-  attal: {},
-  zemmour: {},
-};
-
-const DOSSIER_ALIASES = {
-  'marine-le-pen': 'lepen',
-  'david-lisnard': 'lisnard',
-  'jean-luc-melenchon': 'melenchon',
-  'edouard-philippe': 'philippe',
-  'bruno-retailleau': 'retailleau',
-  'raphael-glucksmann': 'glucksmann',
-  'gabriel-attal': 'attal',
-  'eric-zemmour': 'zemmour',
-};
-
 function getCandidateDossier(candidate, isEn) {
   const jsonDossier = isEn ? candidate.dossierEn : candidate.dossierFr;
-  if (jsonDossier && Object.keys(jsonDossier).length > 0) return jsonDossier;
-  const key = DOSSIER_ALIASES[candidate.id] || candidate.id;
-  return CANDIDATE_DOSSIERS[key] || {};
+  return jsonDossier && Object.keys(jsonDossier).length > 0 ? jsonDossier : {};
 }
 
 function normalizeDossierEntry(entry, fallbackText, fallbackStatus = 'pending') {
@@ -1119,7 +933,7 @@ export default function App() {
           </div>
         )}
 
-                {/* TAB 3: POLICY COMPARATOR */}
+        {/* TAB 3: POLICY COMPARATOR */}
         {activeTab === 'comparator' && (
           <div className="space-y-4">
             {/* Editorial / Data Completeness Note */}
@@ -1154,11 +968,18 @@ export default function App() {
                       : 'Sélectionnez de 2 à 4 candidats pour comparer leurs priorités, accords de coalition et fiches thématiques détaillées.'}
                   </p>
                 </div>
-                <span className="text-[11px] font-mono text-slate-500">
-                  {isEn
-                    ? `${Math.min(compareIds.length, 4)} / 4 selected`
-                    : `${Math.min(compareIds.length, 4)} / 4 sélectionnés`}
-                </span>
+                <div className="text-right space-y-0.5">
+                  <span className="block text-[11px] font-mono text-slate-500">
+                    {isEn
+                      ? `${Math.min(compareIds.length, 4)} / 4 selected`
+                      : `${Math.min(compareIds.length, 4)} / 4 sélectionnés`}
+                  </span>
+                  <span className="block text-[11px] text-slate-400">
+                    {isEn
+                      ? `Updated: ${data.meta.displayDateEn}`
+                      : `Mis à jour : ${data.meta.displayDateFr}`}
+                  </span>
+                </div>
               </div>
 
               <div className="flex flex-wrap gap-2">
