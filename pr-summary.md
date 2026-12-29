@@ -1,5 +1,5 @@
-- Updated metadata to December 29, 2026, reflecting current year-end holiday pause dynamics and campaign adjustments.
-- Incorporated latest policy announcements from David Lisnard proposing a single seven-year presidential term (septennat).
-- Tracked right-wing consolidation discussions following Bruno Retailleau's signals regarding potential convergence behind David Lisnard.
-- Confirmed administrative adjustments for candidate sponsorships and voter registrations accelerated to March 5, 2027, following the executive decree moving the ballot to April 11 and 25.
-- Verified all polling tables, runoff matchups (including Odoxa statutory data), and candidate profiles for complete cross-section consistency.
+- Updated observatory metadata and timestamps to December 29, 2026.
+- Added comprehensive news entries covering late December 2026 developments up to December 28, including David Lisnard's proposal for a seven-year presidential term (septennat), Raphaël Glucksmann's warning on security and Russian appeasement, socialist militants' open letter challenging Glucksmann's political line, and Bruno Retailleau's signals regarding right-wing consolidation.
+- Reaffirmed official presidential election decree dates (April 11 and 25, 2027) and the resulting accelerated March 5 sponsorship and registration deadlines.
+- Synchronized polling data across pollTable, institutes, runoffs, and scenarios incorporating Ifop-Fiducial, OpinionWay, Cluster17, Toluna Harris Interactive, and Odoxa statutory tracking.
+- Refreshed overview KPIs, candidate dossiers, and fact-checks reflecting the year-end holiday campaign pause and the ongoing second-place battle between Jean-Luc Mélenchon and David Lisnard.
