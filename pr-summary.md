@@ -1,4 +1,5 @@
-- Added breaking news item regarding David Lisnard's proposal for a seven-year presidential term renewable once (Dec 28, 2026).
-- Updated editorial overview and headlines to reflect institutional proposals and right-wing consolidation dynamics around David Lisnard.
-- Maintained strict cross-section consistency across polling tables, runoff matchups, scenarios, and candidate profiles.
-- Updated meta dates to December 28, 2026.
+- Updated metadata to December 29, 2026, reflecting current year-end holiday pause dynamics and campaign adjustments.
+- Incorporated latest policy announcements from David Lisnard proposing a single seven-year presidential term (septennat).
+- Tracked right-wing consolidation discussions following Bruno Retailleau's signals regarding potential convergence behind David Lisnard.
+- Confirmed administrative adjustments for candidate sponsorships and voter registrations accelerated to March 5, 2027, following the executive decree moving the ballot to April 11 and 25.
+- Verified all polling tables, runoff matchups (including Odoxa statutory data), and candidate profiles for complete cross-section consistency.
