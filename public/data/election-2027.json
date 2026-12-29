@@ -1,8 +1,8 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-28",
-    "displayDateEn": "December 28, 2026",
-    "displayDateFr": "28 décembre 2026",
+    "lastUpdated": "2026-12-29",
+    "displayDateEn": "December 29, 2026",
+    "displayDateFr": "29 décembre 2026",
     "electionRound1": "2027-04-11",
     "electionRound2": "2027-04-25",
     "sources": [
@@ -20,8 +20,8 @@
     "headlineFr": "David Lisnard propose un septennat présidentiel tandis que la trêve met en lumière les pourparlers de rassemblement à droite et l'échéance du 5 mars",
     "leadParagraph1En": "Following formal confirmation that the 2027 presidential election will take place on April 11 and April 25, candidates have entered the year-end holiday pause while adjusting logistics to the accelerated March 5 deadline for sponsorships and voter registrations.",
     "leadParagraph1Fr": "Après la confirmation officielle que l'élection présidentielle de 2027 se tiendra les 11 et 25 avril, les candidats marquent une pause pour les fêtes de fin d'année tout en s'adaptant à l'échéance avancée du 5 mars pour les parrainages et inscriptions.",
-    "leadParagraph2En": "Mid-December polling confirms Marine Le Pen leading the first round at 31–32%, with Jean-Luc Mélenchon (18–19%) and David Lisnard (17–18%) locked in a fierce qualification battle for second place amid unfolding right-wing consolidation discussions and institutional proposals.",
-    "leadParagraph2Fr": "Les enquêtes de mi-décembre confirment Marine Le Pen en tête du premier tour à 31–32 %, tandis que Jean-Luc Mélenchon (18–19 %) et David Lisnard (17–18 %) se disputent âprement la deuxième place sur fond de discussions de rassemblement à droite et de propositions institutionnelles.",
+    "leadParagraph2En": "Late December developments highlight right-wing consolidation talks involving Bruno Retailleau and David Lisnard's institutional proposals, while Marine Le Pen leads the first round at 31–32% ahead of Jean-Luc Mélenchon (18–19%) and David Lisnard (17–18%).",
+    "leadParagraph2Fr": "Les développements de fin décembre mettent en lumière les pourparlers de rassemblement à droite autour de Bruno Retailleau et les propositions institutionnelles de David Lisnard, tandis que Marine Le Pen domine le premier tour à 31–32 % devant Jean-Luc Mélenchon (18–19 %) et David Lisnard (17–18 %).",
     "kpis": [
       {
         "labelEn": "1st-round frontrunner (Marine Le Pen)",
