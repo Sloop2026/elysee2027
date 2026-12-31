@@ -1,4 +1,6 @@
-- Updated meta publication date and display strings to December 30, 2026.
-- Added late-December news developments: David Lisnard's proposal for a seven-year presidential term (Dec 28), Raphaël Glucksmann's warning against Russian appeasement (Dec 27), an open letter by 140 socialist militants challenging Glucksmann's political line on LFI (Dec 26), and Bruno Retailleau signaling potential convergence behind David Lisnard (Dec 26).
-- Refined overview headline and lead paragraphs to highlight year-end right-wing consolidation talks, institutional platform updates, and administrative adjustments toward the March 5 sponsorship deadline.
-- Maintained strict cross-section synchronization across institute metadata, poll tables, runoffs, and scenarios using verified December polling waves (Ifop, Toluna Harris Interactive, OpinionWay, Cluster17, and Odoxa).
+- Updated meta lastUpdated to December 31, 2026 (`2026-12-31`), with corresponding English and French display dates.
+- Added new news items covering late December developments: Jean-Louis Thiériot's call for right-wing convergence between David Lisnard and Bruno Retailleau (Dec 30), David Lisnard's proposal for a single seven-year presidential term (Dec 28), and the French political class's condemnation of US airstrikes on Cuba (Dec 28).
+- Maintained 10 most recent verified news items spanning December 21 to December 30, 2026.
+- Refreshed overview headline, lead, and KPIs to reflect year-end right-wing consolidation talks and institutional proposals.
+- Retained strict 4-column polling matrix (`pollTable`) alongside Odoxa statutory tracking compliance in `institutes`, `runoffs`, and `scenarios`.
+- Added new fact-check regarding right-wing convergence calls ahead of the accelerated March 5 sponsorship deadline.
