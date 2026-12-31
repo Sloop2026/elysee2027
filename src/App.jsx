@@ -400,8 +400,8 @@ export default function App() {
                   </h3>
                   <p className="text-xs text-slate-500 mt-0.5">
                     {isEn
-                      ? 'Structural forces shaping head-to-head runoff projections ahead of May 2, 2027'
-                      : 'Les ressorts électoraux qui structurent les projections de second tour avant le 2 mai 2027'}
+                      ? 'Structural forces shaping head-to-head runoff projections ahead of April 25, 2027'
+                      : 'Les ressorts électoraux qui structurent les projections de second tour avant le 25 avril 2027'}
                   </p>
                 </div>
                 <button
