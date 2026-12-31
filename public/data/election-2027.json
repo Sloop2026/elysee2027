@@ -1,8 +1,8 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-30",
-    "displayDateEn": "December 30, 2026",
-    "displayDateFr": "30 décembre 2026",
+    "lastUpdated": "2026-12-31",
+    "displayDateEn": "December 31, 2026",
+    "displayDateFr": "31 décembre 2026",
     "electionRound1": "2027-04-11",
     "electionRound2": "2027-04-25",
     "sources": [
@@ -20,8 +20,8 @@
     "headlineFr": "David Lisnard propose un septennat présidentiel tandis que la trêve met en lumière les pourparlers de rassemblement à droite et l'échéance du 5 mars",
     "leadParagraph1En": "Following formal confirmation that the 2027 presidential election will take place on April 11 and April 25, candidates have entered the year-end holiday pause while adjusting logistics to the accelerated March 5 deadline for sponsorships and voter registrations.",
     "leadParagraph1Fr": "Après la confirmation officielle que l'élection présidentielle de 2027 se tiendra les 11 et 25 avril, les candidats marquent une pause pour les fêtes de fin d'année tout en s'adaptant à l'échéance avancée du 5 mars pour les parrainages et inscriptions.",
-    "leadParagraph2En": "Late December developments highlight right-wing consolidation talks involving Bruno Retailleau and David Lisnard's institutional proposals, while Marine Le Pen leads the first round at 31–32% ahead of Jean-Luc Mélenchon (18–19%) and David Lisnard (17–18%).",
-    "leadParagraph2Fr": "Les développements de fin décembre mettent en lumière les pourparlers de rassemblement à droite autour de Bruno Retailleau et les propositions institutionnelles de David Lisnard, tandis que Marine Le Pen domine le premier tour à 31–32 % devant Jean-Luc Mélenchon (18–19 %) et David Lisnard (17–18 %).",
+    "leadParagraph2En": "Late December developments highlight right-wing consolidation talks involving Bruno Retailleau, Jean-Louis Thiériot's convergence appeals, and David Lisnard's institutional proposals, while Marine Le Pen leads the first round at 31–32% ahead of Jean-Luc Mélenchon (18–19%) and David Lisnard (17–18%).",
+    "leadParagraph2Fr": "Les développements de fin décembre mettent en lumière les pourparlers de rassemblement à droite autour de Bruno Retailleau, les appels à la convergence de Jean-Louis Thiériot et les propositions institutionnelles de David Lisnard, tandis que Marine Le Pen domine le premier tour à 31–32 % devant Jean-Luc Mélenchon (18–19 %) et David Lisnard (17–18 %).",
     "kpis": [
       {
         "labelEn": "1st-round frontrunner (Marine Le Pen)",
@@ -737,8 +737,8 @@
       "y": 38,
       "color": "#0284c7",
       "pollAvg": "17.5% (23% unified)",
-      "statusEn": "Surging Challenger — Proposes 7-year term & benefiting from Retailleau convergence talks (Dec 26–28)",
-      "statusFr": "Dynamique en forte hausse — Propose un septennat et bénéficie des pourparlers de convergence avec Retailleau (26–28 déc.)",
+      "statusEn": "Surging Challenger — Proposes 7-year term & benefiting from Retailleau/Thiériot convergence talks",
+      "statusFr": "Dynamique en forte hausse — Propose un septennat et bénéficie des pourparlers de convergence (Retailleau, Thiériot)",
       "bioEn": "Mayor of Cannes and head of Nouvelle Énergie combining economic liberalism (€200B spending cuts) with institutional proposals such as a single seven-year presidential term.",
       "bioFr": "Maire de Cannes et président de Nouvelle Énergie alliant libéralisme économique (200 Md€ d'économies) et propositions institutionnelles dont le retour au septennat.",
       "pillarsEn": [
@@ -754,7 +754,7 @@
       "dossierEn": {
         "coalition": {
           "status": "reported",
-          "text": "€200B annual spending-cut target, 400,000 fewer civil servants, capitalization pension pillar, and right-wing consolidation talks with Bruno Retailleau (Dec 26–28).",
+          "text": "€200B annual spending-cut target, 400,000 fewer civil servants, capitalization pension pillar, and right-wing consolidation talks with Bruno Retailleau (Dec 26–30).",
           "source": "Nouvelle Énergie / PoliGraph (Dec 2026)"
         },
         "economy": {
@@ -789,7 +789,7 @@
       "dossierFr": {
         "coalition": {
           "status": "reported",
-          "text": "Objectif de 200 Md€ d'économies annuelles, 400 000 postes publics en moins, pilier par capitalisation et discussions de convergence avec Bruno Retailleau (26–28 déc.).",
+          "text": "Objectif de 200 Md€ d'économies annuelles, 400 000 postes publics en moins, pilier par capitalisation et discussions de convergence avec Bruno Retailleau (26–30 déc.).",
           "source": "Nouvelle Énergie / PoliGraph (déc. 2026)"
         },
         "economy": {
@@ -1068,7 +1068,7 @@
       "dossierEn": {
         "coalition": {
           "status": "reported",
-          "text": "LR-aligned right-wing platform (150 sourced measures); weighing consolidation behind David Lisnard ahead of March 5 deadlines (Dec 26).",
+          "text": "LR-aligned right-wing platform (150 sourced measures); weighing consolidation behind David Lisnard ahead of March 5 deadlines (Dec 26–30).",
           "source": "FranceInfo / Votons-2027 (Dec 2026)"
         },
         "economy": {
@@ -1103,7 +1103,7 @@
       "dossierFr": {
         "coalition": {
           "status": "reported",
-          "text": "Programme LR (150 mesures) ; étudie un ralliement à David Lisnard avant l'échéance du 5 mars (26 déc.).",
+          "text": "Programme LR (150 mesures) ; étudie un ralliement à David Lisnard avant l'échéance du 5 mars (26–30 déc.).",
           "source": "FranceInfo / Votons-2027 (déc. 2026)"
         },
         "economy": {
@@ -1217,6 +1217,16 @@
   ],
   "news": [
     {
+      "id": "n_dec30_thieriot_rapprochement",
+      "dateEn": "Dec 30, 2026",
+      "dateFr": "30 déc. 2026",
+      "source": "Polradar / Sud Radio",
+      "titleEn": "Jean-Louis Thiériot calls for David Lisnard and Bruno Retailleau to unite behind a single right-wing candidacy",
+      "titleFr": "Jean-Louis Thiériot appelle David Lisnard et Bruno Retailleau à se rapprocher pour une candidature unique à droite",
+      "summaryEn": "Appearing on Sud Radio, LR deputy Jean-Louis Thiériot urged David Lisnard and Bruno Retailleau to consolidate their political platforms and present a single candidate for the presidential election.",
+      "summaryFr": "Interrogé sur Sud Radio, le député LR Jean-Louis Thiériot a appelé David Lisnard et Bruno Retailleau à rapprocher leurs propositions pour porter une candidature unique à l'élection présidentielle."
+    },
+    {
       "id": "n_dec28_lisnard_septennat",
       "dateEn": "Dec 28, 2026",
       "dateFr": "28 déc. 2026",
@@ -1225,6 +1235,16 @@
       "titleFr": "David Lisnard propose un mandat présidentiel de sept ans renouvelable une fois",
       "summaryEn": "Proposing a major institutional shift, right-wing challenger David Lisnard advocated returning to a single seven-year presidential term (septennat) renewable once during late December policy statements.",
       "summaryFr": "Proposant une évolution institutionnelle majeure, le challenger de droite David Lisnard a plaidé pour le retour au septennat renouvelable une fois lors de ses interventions de fin décembre."
+    },
+    {
+      "id": "n_dec28_cuba_strikes",
+      "dateEn": "Dec 28, 2026",
+      "dateFr": "28 déc. 2026",
+      "source": "LCP / AFP",
+      "titleEn": "French political class firmly condemns US airstrikes against Cuba",
+      "titleFr": "Frappes américaines sur Cuba : la classe politique française condamne fermement l'action de Washington",
+      "summaryEn": "Leading French presidential contenders across the political spectrum—including Raphaël Glucksmann, Jean-Luc Mélenchon, Marine Le Pen, and Édouard Philippe—unanimously condemned the unilateral US military strikes against Cuba.",
+      "summaryFr": "Les principaux prétendants à l'Élysée — dont Raphaël Glucksmann, Jean-Luc Mélenchon, Marine Le Pen et Édouard Philippe — ont condamné à l'unanimité les frappes militaires unilatérales des États-Unis contre Cuba."
     },
     {
       "id": "n_dec27_glucksmann_russia",
@@ -1287,26 +1307,6 @@
       "summaryFr": "Annoncé par l'Élysée le 23 décembre 2026, le scrutin présidentiel est avancé d'une semaine afin d'éviter de tenir le second tour au lendemain des mobilisations du 1er-Mai."
     },
     {
-      "id": "n_dec23_le_maire_lisnard",
-      "dateEn": "Dec 23, 2026",
-      "dateFr": "23 déc. 2026",
-      "source": "Le Figaro / LCI / TIME France",
-      "titleEn": "Bruno Le Maire renounces 2027 presidential bid and signals openness toward David Lisnard",
-      "titleFr": "Bruno Le Maire renonce à la présidentielle 2027 et multiplie les signaux en direction de David Lisnard",
-      "summaryEn": "Former Economy Minister Bruno Le Maire confirmed he will not run for the presidency, praising David Lisnard's economic diagnosis while stopping short of a formal endorsement.",
-      "summaryFr": "L'ancien ministre de l'Économie Bruno Le Maire a confirmé qu'il ne briguerait pas l'Élysée, saluant le diagnostic économique de David Lisnard sans formaliser de ralliement."
-    },
-    {
-      "id": "n_dec23_philippe_lisnard_debates",
-      "dateEn": "Dec 23, 2026",
-      "dateFr": "23 déc. 2026",
-      "source": "FranceInfo / Gilles Boyer",
-      "titleEn": "Center-right division grows as Édouard Philippe favors primary debates while David Lisnard demands binding votes",
-      "titleFr": "Tensions au centre-droit : Édouard Philippe favorable à des débats de primaires tandis que David Lisnard exige un vote contraignant",
-      "summaryEn": "Camp representatives clashed over center-right primary rules, as Édouard Philippe accepted debate formats while David Lisnard rejected confrontations unaccompanied by a binding nominating vote.",
-      "summaryFr": "Les divergences sur les règles de départage au centre-droit se sont accentuées, Édouard Philippe soutenant les débats tandis que David Lisnard refuse toute confrontation sans vote désignant un candidat unique."
-    },
-    {
       "id": "n_dec21_harris_poll",
       "dateEn": "Dec 21, 2026",
       "dateFr": "21 déc. 2026",
@@ -1318,6 +1318,16 @@
     }
   ],
   "factChecks": [
+    {
+      "id": "fc_dec30_thieriot_rapprochement",
+      "dateEn": "Dec 30, 2026",
+      "dateFr": "30 déc. 2026",
+      "verdict": "CONTEXT",
+      "claimEn": "\"Jean-Louis Thiériot calling for David Lisnard and Bruno Retailleau to unite guarantees an immediate merger of right-wing campaigns before March 5.\"",
+      "claimFr": "\"L'appel de Jean-Louis Thiériot à l'union entre David Lisnard et Bruno Retailleau garantit une fusion immédiate des campagnes de droite avant le 5 mars.\"",
+      "analysisEn": "Needs context: While conservative parliamentarians are stepping up calls for convergence ahead of the March 5 sponsorship deadline, neither Lisnard nor Retailleau has finalized an institutional merger.",
+      "analysisFr": "À nuancer : si les parlementaires conservateurs multiplient les appels à la convergence avant la clôture des parrainages du 5 mars, ni David Lisnard ni Bruno Retailleau n'ont officialisé de fusion institutionnelle."
+    },
     {
       "id": "fc_dec23_election_dates",
       "dateEn": "Dec 23, 2026",
@@ -1357,16 +1367,6 @@
       "claimFr": "\"Le ralliement de Bernard Cazeneuve à la campagne de Raphaël Glucksmann constitue une fusion formelle et une intégration structurelle totale de la Convention avec Place Publique.\"",
       "analysisEn": "Needs context: Bernard Cazeneuve offered his personal support and political backing without a formal organizational merger or structural integration of his political movement into Glucksmann's campaign team, preserving institutional independence.",
       "analysisFr": "À nuancer : Bernard Cazeneuve apporte un soutien politique et personnel sans fusion organique ni intégration structurelle de son mouvement au sein de l'équipe de campagne de Raphaël Glucksmann, préservant ainsi son autonomie."
-    },
-    {
-      "id": "fc_dec17_melenchon_cassation",
-      "dateEn": "Dec 17, 2026",
-      "dateFr": "17 déc. 2026",
-      "verdict": "CONTEXT",
-      "claimEn": "\"The Cour de cassation scheduling Marine Le Pen's appeal for March 4 creates an unfair judicial timeline directly aimed at influencing the presidential election.\"",
-      "claimFr": "\"Le calendrier de la Cour de cassation fixant l'audience de Marine Le Pen au 4 mars crée une interférence injuste pour l'élection présidentielle.\"",
-      "analysisEn": "Needs context: While the March 4 appeal hearing date places the final verdict just weeks before the first round, penal procedures follow standard legal timelines and procedural rules independent of electoral schedules.",
-      "analysisFr": "À nuancer : si l'audience du 4 mars place le verdict final à quelques semaines du premier tour, les procédures pénales suivent des délais légaux et des règles procédurales établies indépendamment du calendrier électoral."
     },
     {
       "id": "fc_dec15_ecol_vote",
