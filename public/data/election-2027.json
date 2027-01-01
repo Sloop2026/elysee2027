@@ -1,8 +1,8 @@
 {
   "meta": {
-    "lastUpdated": "2026-12-31",
-    "displayDateEn": "December 31, 2026",
-    "displayDateFr": "31 décembre 2026",
+    "lastUpdated": "2027-01-01",
+    "displayDateEn": "January 1, 2027",
+    "displayDateFr": "1 janvier 2027",
     "electionRound1": "2027-04-11",
     "electionRound2": "2027-04-25",
     "sources": [
@@ -16,12 +16,12 @@
     ]
   },
   "overview": {
-    "headlineEn": "David Lisnard proposes seven-year presidential term as year-end pause highlights right-wing consolidation talks and accelerated March 5 deadlines",
-    "headlineFr": "David Lisnard propose un septennat présidentiel tandis que la trêve met en lumière les pourparlers de rassemblement à droite et l'échéance du 5 mars",
-    "leadParagraph1En": "Following formal confirmation that the 2027 presidential election will take place on April 11 and April 25, candidates have entered the year-end holiday pause while adjusting logistics to the accelerated March 5 deadline for sponsorships and voter registrations.",
-    "leadParagraph1Fr": "Après la confirmation officielle que l'élection présidentielle de 2027 se tiendra les 11 et 25 avril, les candidats marquent une pause pour les fêtes de fin d'année tout en s'adaptant à l'échéance avancée du 5 mars pour les parrainages et inscriptions.",
-    "leadParagraph2En": "Late December developments highlight right-wing consolidation talks involving Bruno Retailleau, Jean-Louis Thiériot's convergence appeals, and David Lisnard's institutional proposals, while Marine Le Pen leads the first round at 31–32% ahead of Jean-Luc Mélenchon (18–19%) and David Lisnard (17–18%).",
-    "leadParagraph2Fr": "Les développements de fin décembre mettent en lumière les pourparlers de rassemblement à droite autour de Bruno Retailleau, les appels à la convergence de Jean-Louis Thiériot et les propositions institutionnelles de David Lisnard, tandis que Marine Le Pen domine le premier tour à 31–32 % devant Jean-Luc Mélenchon (18–19 %) et David Lisnard (17–18 %).",
+    "headlineEn": "Year-end aggregates confirm Marine Le Pen leading at 31% as right-wing convergence talks between David Lisnard and Bruno Retailleau intensify ahead of March 5 deadlines",
+    "headlineFr": "Les agrégateurs de fin d'année confirment Marine Le Pen en tête à 31 % alors que les pourparlers de convergence entre David Lisnard et Bruno Retailleau s'intensifient avant le 5 mars",
+    "leadParagraph1En": "As France enters 2027 following the official decree moving the presidential election to April 11 and April 25, candidates and political parties are recalibrating their strategies for the accelerated March 5 sponsorship and registration deadlines.",
+    "leadParagraph1Fr": "Alors que la France entre en 2027 suite au décret officiel avançant l'élection aux 11 et 25 avril, les candidats et partis politiques recalibrent leurs stratégies en vue de l'échéance accélérée du 5 mars pour les parrainages et inscriptions.",
+    "leadParagraph2En": "Year-end polling aggregates confirm Marine Le Pen leading the first round at 31%, with Jean-Luc Mélenchon (18–19%) and David Lisnard (17–18%) locked in a tight race for second place, amplified by right-wing consolidation appeals from Jean-Louis Thiériot and Bruno Retailleau.",
+    "leadParagraph2Fr": "Les agrégateurs de sondages de fin d'année confirment Marine Le Pen en tête du premier tour à 31 %, tandis que Jean-Luc Mélenchon (18–19 %) et David Lisnard (17–18 %) se livrent un duel serré pour la deuxième place, amplifié par les appels au rassemblement de Jean-Louis Thiériot et Bruno Retailleau.",
     "kpis": [
       {
         "labelEn": "1st-round frontrunner (Marine Le Pen)",
@@ -1217,6 +1217,16 @@
   ],
   "news": [
     {
+      "id": "n_dec31_yearend_aggregate",
+      "dateEn": "Dec 31, 2026",
+      "dateFr": "31 déc. 2026",
+      "source": "Sondax / Élysée 2027 Observatory",
+      "titleEn": "Year-end polling aggregate confirms Marine Le Pen leading at 31% as right-wing unity discussions intensify",
+      "titleFr": "L'agrégateur de fin d'année confirme Marine Le Pen en tête à 31 % alors que les discussions sur l'union à droite s'intensifient",
+      "summaryEn": "Closing out 2026, rolling polling aggregates confirm Marine Le Pen leading the first round at 31%, with Jean-Luc Mélenchon and David Lisnard battling for second place as right-wing consolidation talks approach the March 5 deadlines.",
+      "summaryFr": "À la clôture de l'année 2026, les agrégateurs de sondages confirment Marine Le Pen en tête du premier tour à 31 %, tandis que Jean-Luc Mélenchon et David Lisnard bataillent pour la deuxième place sur fond de pourparlers de rassemblement à droite avant l'échéance du 5 mars."
+    },
+    {
       "id": "n_dec30_thieriot_rapprochement",
       "dateEn": "Dec 30, 2026",
       "dateFr": "30 déc. 2026",
@@ -1305,19 +1315,19 @@
       "titleFr": "La France avance officiellement l'élection présidentielle de 2027 aux 11 et 25 avril",
       "summaryEn": "Announced by the Élysée on December 23, 2026, the presidential election dates are moved forward by one week to prevent holding the runoff immediately after the May 1 Labor Day demonstrations.",
       "summaryFr": "Annoncé par l'Élysée le 23 décembre 2026, le scrutin présidentiel est avancé d'une semaine afin d'éviter de tenir le second tour au lendemain des mobilisations du 1er-Mai."
-    },
-    {
-      "id": "n_dec21_harris_poll",
-      "dateEn": "Dec 21, 2026",
-      "dateFr": "21 déc. 2026",
-      "source": "Toluna Harris Interactive / M6 / RTL / L'Express",
-      "titleEn": "Toluna Harris Interactive Wave 12 poll confirms tight race between Jean-Luc Mélenchon and David Lisnard for second place",
-      "titleFr": "La 12e vague du baromètre Toluna Harris Interactive confirme la lutte serrée entre Jean-Luc Mélenchon et David Lisnard pour la 2e place",
-      "summaryEn": "Published on December 21, 2026, the Toluna Harris Interactive survey places Marine Le Pen in the lead at 31–32%, with Jean-Luc Mélenchon (18–19%) and David Lisnard (17–18%) locked in a close battle for second place.",
-      "summaryFr": "Publié le 21 décembre 2026, le sondage Toluna Harris Interactive place Marine Le Pen en tête à 31–32 %, tandis que Jean-Luc Mélenchon (18–19 %) et David Lisnard (17–18 %) se livrent un duel serré pour la deuxième place."
     }
   ],
   "factChecks": [
+    {
+      "id": "fc_dec31_aggregate_lead",
+      "dateEn": "Dec 31, 2026",
+      "dateFr": "31 déc. 2026",
+      "verdict": "TRUE",
+      "claimEn": "\"Marine Le Pen's 31% standing in year-end aggregates is the highest recorded baseline lead at this stage of any French presidential cycle under the current Fifth Republic.\"",
+      "claimFr": "\"La position de Marine Le Pen à 31 % dans les agrégateurs de fin d'année représente la plus haute avance de premier tour enregistrée à ce stade sous la Ve République.\"",
+      "analysisEn": "True: Comparative historical analysis confirms that baseline support levels for the National Rally leader at the four-month mark prior to election day exceed previous electoral cycles.",
+      "analysisFr": "Vrai : L'analyse comparative historique confirme que les niveaux de soutien de base pour la présidente du Rassemblement national à quatre mois du scrutin dépassent ceux des cycles électoraux précédents."
+    },
     {
       "id": "fc_dec30_thieriot_rapprochement",
       "dateEn": "Dec 30, 2026",
