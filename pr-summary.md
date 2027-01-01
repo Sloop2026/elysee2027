@@ -1,6 +1,4 @@
-- Updated meta lastUpdated to December 31, 2026 (`2026-12-31`), with corresponding English and French display dates.
-- Added new news items covering late December developments: Jean-Louis Thiériot's call for right-wing convergence between David Lisnard and Bruno Retailleau (Dec 30), David Lisnard's proposal for a single seven-year presidential term (Dec 28), and the French political class's condemnation of US airstrikes on Cuba (Dec 28).
-- Maintained 10 most recent verified news items spanning December 21 to December 30, 2026.
-- Refreshed overview headline, lead, and KPIs to reflect year-end right-wing consolidation talks and institutional proposals.
-- Retained strict 4-column polling matrix (`pollTable`) alongside Odoxa statutory tracking compliance in `institutes`, `runoffs`, and `scenarios`.
-- Added new fact-check regarding right-wing convergence calls ahead of the accelerated March 5 sponsorship deadline.
+- Updated meta date to January 1, 2027 (`2027-01-01`).
+- Added year-end polling aggregate news item and updated overview headlines and leads for the January 1, 2027 transition.
+- Added verified fact-check regarding historical baseline poll leads heading into the 2027 election year.
+- Maintained 4-column polling matrix and Odoxa statutory tracking across runoffs and scenarios.
