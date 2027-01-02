@@ -13,6 +13,43 @@ import {
 const CONTACT_EMAIL = 'contact@elysee2027.eu';
 const FEEDBACK_ENDPOINT = ''; // e.g. 'https://formspree.io/f/yourFormId'
 
+// Default Oct 2026 – Jan 2027 series (overridden by data.pollingDynamics or
+// data.overview.dynamicsSeries in /data/election-2027.json; add Feb/Mar points there).
+const DEFAULT_DYNAMICS_SERIES = [
+  {
+    key: '2026-10',
+    labelEn: 'Oct 2026',
+    labelFr: 'Oct. 2026',
+    values: { lepen: 30.0, melenchon: 17.5, lisnard: 9.0, glucksmann: 11.5, philippe: 11.0 },
+  },
+  {
+    key: '2026-11',
+    labelEn: 'Nov 2026',
+    labelFr: 'Nov. 2026',
+    values: { lepen: 29.5, melenchon: 20.0, lisnard: 11.5, glucksmann: 10.5, philippe: 8.0 },
+  },
+  {
+    key: '2026-12',
+    labelEn: 'Dec 2026',
+    labelFr: 'Déc. 2026',
+    values: { lepen: 31.5, melenchon: 18.5, lisnard: 17.5, glucksmann: 11.2, philippe: 6.5 },
+  },
+  {
+    key: '2027-01',
+    labelEn: 'Jan 2027',
+    labelFr: 'Janv. 2027',
+    values: { lepen: 31.5, melenchon: 18.5, lisnard: 17.8, glucksmann: 11.2, philippe: 6.5 },
+  },
+];
+
+const DYNAMICS_LINES = [
+  { id: 'lepen', label: 'Marine Le Pen', color: '#1e3a8a' },
+  { id: 'melenchon', label: 'Jean-Luc Mélenchon', color: '#dc2626' },
+  { id: 'lisnard', label: 'David Lisnard', color: '#0284c7' },
+  { id: 'glucksmann', label: 'Raphaël Glucksmann', color: '#e11d48' },
+  { id: 'philippe', label: 'Édouard Philippe', color: '#2563eb' },
+];
+
 function getCandidateDossier(candidate, isEn) {
   const jsonDossier = isEn ? candidate.dossierEn : candidate.dossierFr;
   return jsonDossier && Object.keys(jsonDossier).length > 0 ? jsonDossier : {};
@@ -30,6 +67,235 @@ function normalizeDossierEntry(entry, fallbackText, fallbackStatus = 'pending') 
     text: entry.text || fallbackText,
     source: entry.source || '',
   };
+}
+
+function OverviewDynamicsChart({ series, isEn, onOpenEvolution }) {
+  const [visibleIds, setVisibleIds] = useState(DYNAMICS_LINES.map((l) => l.id));
+  const [activeIndex, setActiveIndex] = useState(Math.max(0, series.length - 1));
+
+  useEffect(() => {
+    setActiveIndex(Math.max(0, series.length - 1));
+  }, [series.length]);
+
+  const toggleLine = (id) => {
+    setVisibleIds((prev) => {
+      if (prev.includes(id)) {
+        return prev.length > 1 ? prev.filter((x) => x !== id) : prev;
+      }
+      return [...prev, id];
+    });
+  };
+
+  const width = 760;
+  const height = 240;
+  const padLeft = 44;
+  const padRight = 20;
+  const padTop = 18;
+  const padBottom = 34;
+  const plotW = width - padLeft - padRight;
+  const plotH = height - padTop - padBottom;
+
+  const activeLines = DYNAMICS_LINES.filter((l) => visibleIds.includes(l.id));
+  const allVals = series.flatMap((pt) =>
+    activeLines.map((l) => Number(pt.values?.[l.id])).filter((v) => !Number.isNaN(v))
+  );
+  const maxVal = Math.max(36, Math.ceil((Math.max(...(allVals.length ? allVals : [35])) + 2) / 5) * 5);
+  const minVal = 0;
+
+  const getX = (idx) =>
+    series.length === 1 ? padLeft + plotW / 2 : padLeft + (idx / (series.length - 1)) * plotW;
+  const getY = (val) => padTop + (1 - (val - minVal) / (maxVal - minVal)) * plotH;
+
+  const yTicks = [0, 10, 20, 30, maxVal].filter((v, i, arr) => v <= maxVal && arr.indexOf(v) === i);
+  const currentPoint = series[activeIndex] || series[series.length - 1];
+  const firstLabel = currentPoint ? (isEn ? series[0].labelEn : series[0].labelFr) : 'Oct 2026';
+  const lastLabel = currentPoint
+    ? (isEn ? series[series.length - 1].labelEn : series[series.length - 1].labelFr)
+    : 'Jan 2027';
+
+  return (
+    <section className="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm space-y-4">
+      <div className="flex flex-wrap items-start justify-between gap-3 border-b border-slate-100 pb-4">
+        <div>
+          <h3 className="text-xl font-extrabold text-slate-900">
+            {isEn
+              ? '2027 presidential race — recent dynamics'
+              : 'Présidentielle 2027 — Dynamiques récentes'}
+          </h3>
+          <p className="text-xs text-slate-500 mt-0.5">
+            {isEn
+              ? `Monthly first-round polling trajectory (${firstLabel} – ${lastLabel}; extends automatically as Feb & Mar waves are added).`
+              : `Trajectoire mensuelle du 1er tour (${firstLabel} – ${lastLabel} ; s’étend automatiquement aux vagues de fév. et mars).`}
+          </p>
+        </div>
+        <button
+          type="button"
+          onClick={onOpenEvolution}
+          className="inline-flex items-center gap-1.5 text-xs font-semibold text-blue-700 hover:text-blue-900 bg-blue-50 hover:bg-blue-100 border border-blue-200 px-3 py-1.5 rounded-lg transition cursor-pointer"
+        >
+          {isEn ? 'Full 2027 vs 2022 trends' : 'Voir Évolution 2027 vs 2022'}
+          <ArrowRight className="w-3.5 h-3.5" />
+        </button>
+      </div>
+
+      {/* Candidate toggles */}
+      <div className="flex flex-wrap items-center gap-2">
+        {DYNAMICS_LINES.map((line) => {
+          const active = visibleIds.includes(line.id);
+          return (
+            <button
+              key={line.id}
+              type="button"
+              onClick={() => toggleLine(line.id)}
+              className={`inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-semibold border transition cursor-pointer ${
+                active
+                  ? 'bg-slate-900 text-white border-slate-900'
+                  : 'bg-white text-slate-500 border-slate-200 hover:bg-slate-50'
+              }`}
+            >
+              <span
+                className="w-2.5 h-2.5 rounded-full shrink-0"
+                style={{ backgroundColor: line.color }}
+              />
+              {line.label}
+            </button>
+          );
+        })}
+      </div>
+
+      {/* SVG Line Chart */}
+      <div className="w-full overflow-x-auto">
+        <svg
+          viewBox={`0 0 ${width} ${height}`}
+          className="w-full min-w-[520px] h-auto select-none"
+          role="img"
+          aria-label={isEn ? '2027 polling dynamics chart' : 'Graphique des dynamiques de sondage 2027'}
+        >
+          {yTicks.map((tick) => {
+            const y = getY(tick);
+            return (
+              <g key={tick}>
+                <line
+                  x1={padLeft}
+                  y1={y}
+                  x2={width - padRight}
+                  y2={y}
+                  stroke="#e2e8f0"
+                  strokeDasharray={tick === 0 ? undefined : '3 3'}
+                />
+                <text
+                  x={padLeft - 8}
+                  y={y + 4}
+                  textAnchor="end"
+                  className="text-[11px] fill-slate-400 font-mono"
+                >
+                  {tick}%
+                </text>
+              </g>
+            );
+          })}
+
+          {series.map((pt, idx) => {
+            const x = getX(idx);
+            const isActive = idx === activeIndex;
+            return (
+              <g
+                key={pt.key || idx}
+                className="cursor-pointer"
+                onMouseEnter={() => setActiveIndex(idx)}
+                onClick={() => setActiveIndex(idx)}
+              >
+                <line
+                  x1={x}
+                  y1={padTop}
+                  x2={x}
+                  y2={padTop + plotH}
+                  stroke={isActive ? '#94a3b8' : 'transparent'}
+                  strokeWidth="1.5"
+                  strokeDasharray="4 3"
+                />
+                <text
+                  x={x}
+                  y={height - 10}
+                  textAnchor="middle"
+                  className={`text-[11px] font-medium ${
+                    isActive ? 'fill-slate-900 font-bold' : 'fill-slate-500'
+                  }`}
+                >
+                  {isEn ? pt.labelEn : pt.labelFr}
+                </text>
+              </g>
+            );
+          })}
+
+          {activeLines.map((line) => {
+            const coords = series
+              .map((pt, idx) => {
+                const raw = pt.values?.[line.id];
+                if (typeof raw !== 'number' || Number.isNaN(raw)) return null;
+                return { x: getX(idx), y: getY(raw), val: raw, idx };
+              })
+              .filter(Boolean);
+
+            if (coords.length === 0) return null;
+            const pathD = coords
+              .map((c, i) => `${i === 0 ? 'M' : 'L'} ${c.x.toFixed(1)} ${c.y.toFixed(1)}`)
+              .join(' ');
+
+            return (
+              <g key={line.id}>
+                {coords.length > 1 && (
+                  <path
+                    d={pathD}
+                    fill="none"
+                    stroke={line.color}
+                    strokeWidth="2.5"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                  />
+                )}
+                {coords.map((c) => (
+                  <circle
+                    key={c.idx}
+                    cx={c.x}
+                    cy={c.y}
+                    r={c.idx === activeIndex ? 5.5 : 3.8}
+                    fill={line.color}
+                    stroke="#ffffff"
+                    strokeWidth="1.5"
+                  />
+                ))}
+              </g>
+            );
+          })}
+        </svg>
+      </div>
+
+      {/* Selected month readout */}
+      {currentPoint && (
+        <div className="flex flex-wrap items-center justify-between gap-2 bg-slate-50 border border-slate-200 rounded-xl px-4 py-2.5 text-xs">
+          <span className="font-bold text-slate-800">
+            {isEn ? currentPoint.labelEn : currentPoint.labelFr}
+          </span>
+          <div className="flex flex-wrap items-center gap-3">
+            {activeLines.map((line) => {
+              const val = currentPoint.values?.[line.id];
+              if (typeof val !== 'number') return null;
+              return (
+                <span key={line.id} className="inline-flex items-center gap-1.5 font-mono text-slate-700">
+                  <span
+                    className="w-2 h-2 rounded-full"
+                    style={{ backgroundColor: line.color }}
+                  />
+                  {line.label.split(' ').slice(-1)[0]}: <strong>{val.toFixed(1)}%</strong>
+                </span>
+              );
+            })}
+          </div>
+        </div>
+      )}
+    </section>
+  );
 }
 
 export default function App() {
@@ -104,7 +370,6 @@ export default function App() {
       return;
     }
 
-    // Default zero-backend mailto fallback pre-filled with all fields
     const subject = encodeURIComponent(`[Élysée 2027 Feedback] Page ${currentPageLabel}`);
     const bodyLines = [
       `Page: ${currentPageLabel} (${lang.toUpperCase()})`,
@@ -177,6 +442,12 @@ export default function App() {
   const overviewData = data.overview || {};
   const keyDynamics = overviewData.keyDynamics || [];
   const overviewKpis = overviewData.kpis || [];
+  const dynamicsSeries =
+    (Array.isArray(data.pollingDynamics) && data.pollingDynamics.length > 0
+      ? data.pollingDynamics
+      : Array.isArray(overviewData.dynamicsSeries) && overviewData.dynamicsSeries.length > 0
+      ? overviewData.dynamicsSeries
+      : DEFAULT_DYNAMICS_SERIES);
 
   const institutionalPillars = [
     {
@@ -392,6 +663,15 @@ export default function App() {
               </div>
             </section>
 
+            <OverviewDynamicsChart
+              series={dynamicsSeries}
+              isEn={isEn}
+              onOpenEvolution={() => {
+                setActiveTab('evolution');
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+              }}
+            />
+
             <section className="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm space-y-5">
               <div className="flex flex-wrap items-center justify-between gap-2 border-b border-slate-100 pb-4">
                 <div>
@@ -400,8 +680,8 @@ export default function App() {
                   </h3>
                   <p className="text-xs text-slate-500 mt-0.5">
                     {isEn
-                      ? 'Structural forces shaping head-to-head runoff projections ahead of April 25, 2027'
-                      : 'Les ressorts électoraux qui structurent les projections de second tour avant le 25 avril 2027'}
+                      ? 'Structural forces shaping head-to-head runoff projections ahead of May 2, 2027'
+                      : 'Les ressorts électoraux qui structurent les projections de second tour avant le 2 mai 2027'}
                   </p>
                 </div>
                 <button
@@ -1184,8 +1464,8 @@ export default function App() {
                 </p>
                 <p>
                   {isEn
-                    ? 'Because France uses a two-round majority voting system, the race unfolds in two distinct strategic phases. In the first round (April 11, 2027), a fragmented multi-party field competes to finish in the top two; unless a candidate wins an outright majority of valid votes cast—a feat never achieved in the Fifth Republic—the two frontrunners advance to a decisive head-to-head runoff two weeks later (April 25, 2027). Reaching the Élysée therefore depends not only on core partisan support, but on the ability to assemble broad second-round voter transfers.'
-                    : 'Organisé selon un scrutin uninominal majoritaire à deux tours, le processus se déroule en deux temps bien distincts. Au premier tour (11 avril 2027), de nombreux candidats s’affrontent pour décrocher l’une des deux premières places ; sauf majorité absolue dès le premier tour — jamais atteinte sous la Ve République — les deux finalistes s’opposent lors d’un duel décisif quinze jours plus tard ( 25 avril 2027). L’accès à l’Élysée repose ainsi autant sur la mobilisation d’un socle électoral que sur la capacité de rassemblement au second tour.'}
+                    ? 'Because France uses a two-round majority voting system, the race unfolds in two distinct strategic phases. In the first round (April 18, 2027), a fragmented multi-party field competes to finish in the top two; unless a candidate wins an outright majority of valid votes cast—a feat never achieved in the Fifth Republic—the two frontrunners advance to a decisive head-to-head runoff two weeks later (May 2, 2027). Reaching the Élysée therefore depends not only on core partisan support, but on the ability to assemble broad second-round voter transfers.'
+                    : 'Organisé selon un scrutin uninominal majoritaire à deux tours, le processus se déroule en deux temps bien distincts. Au premier tour (18 avril 2027), de nombreux candidats s’affrontent pour décrocher l’une des deux premières places ; sauf majorité absolue dès le premier tour — jamais atteinte sous la Ve République — les deux finalistes s’opposent lors d’un duel décisif quinze jours plus tard (2 mai 2027). L’accès à l’Élysée repose ainsi autant sur la mobilisation d’un socle électoral que sur la capacité de rassemblement au second tour.'}
                 </p>
                 <p>
                   {isEn
