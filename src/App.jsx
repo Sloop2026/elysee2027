@@ -400,7 +400,7 @@ function OverviewDynamicsChart({ polls, isEn, onOpenEvolution }) {
                     className="w-2 h-2 rounded-full"
                     style={{ backgroundColor: line.color }}
                   />
-                  {{line.shortLabel ?? line.label.split(' ').slice(-1)[0]}: <strong>{val.toFixed(1)}%</strong>
+                  {line.shortLabel ?? line.label.split(' ').slice(-1)[0]}: <strong>{val.toFixed(1)}%</strong>
                   {typeof m === 'number' && (
                     <span className="text-slate-400">±{m.toFixed(1)}</span>
                   )}
