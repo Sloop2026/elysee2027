@@ -16,12 +16,12 @@
     ]
   },
   "overview": {
-    "headlineEn": "Campaigns resume for 2027 as electronic sponsorship filings open and year-end aggregates confirm Marine Le Pen leading at 31%",
-    "headlineFr": "Reprise de la campagne pour 2027 avec l'ouverture des parrainages électroniques et des agrégateurs confirmant Marine Le Pen en tête à 31 %",
-    "leadParagraph1En": "As France enters January 2027 following the official decree moving the presidential election to April 11 and April 25, candidates and political parties are resuming active schedules ahead of the accelerated March 5 sponsorship and registration deadlines.",
-    "leadParagraph1Fr": "Alors que la France entre en janvier 2027 suite au décret officiel avançant l'élection aux 11 et 25 avril, les candidats et partis politiques reprennent leurs agendas actifs en vue de l'échéance accélérée du 5 mars pour les parrainages et inscriptions.",
-    "leadParagraph2En": "Polling aggregates confirm Marine Le Pen leading the first round at 31%, with Jean-Luc Mélenchon (18–19%) and David Lisnard (17–18%) locked in a tight race for second place, amplified by right-wing consolidation appeals from Jean-Louis Thiériot and Bruno Retailleau.",
-    "leadParagraph2Fr": "Les agrégateurs de sondages confirment Marine Le Pen en tête du premier tour à 31 %, tandis que Jean-Luc Mélenchon (18–19 %) et David Lisnard (17–18 %) se livrent un duel serré pour la deuxième place, amplifié par les appels au rassemblement de Jean-Louis Thiériot et Bruno Retailleau.",
+    "headlineEn": "Campaigns resume for 2027 as electronic sponsorship filings open and Daniel Fasquelle's defection to David Lisnard shakes up the right",
+    "headlineFr": "Reprise de la campagne pour 2027 avec l'ouverture des parrainages électroniques et le ralliement de Daniel Fasquelle à David Lisnard qui secoue la droite",
+    "leadParagraph1En": "As France enters the 100-day countdown to the April 11 first round, political campaigns resume in full force with the opening of electronic sponsorship filings by the Constitutional Council and high-stakes right-wing realignment moves.",
+    "leadParagraph1Fr": "Alors que la France entame le compte à rebours de 100 jours avant le premier tour du 11 avril, les campagnes politiques reprennent de plus belle avec l'ouverture des parrainages électroniques par le Conseil constitutionnel et des mouvements de recomposition décisifs à droite.",
+    "leadParagraph2En": "The conservative race was jolted on January 2 as Daniel Fasquelle, campaign treasurer for Bruno Retailleau, switched his support to surging challenger David Lisnard, amplifying pressures for right-wing unity behind Le Pen's enduring 31% first-round lead.",
+    "leadParagraph2Fr": "La course à droite a été secouée le 2 janvier par le ralliement de Daniel Fasquelle, trésorier de campagne de Bruno Retailleau, au challenger David Lisnard, amplifiant les pressions en faveur d'une union de la droite face à Marine Le Pen, solidement en tête à 31 %.",
     "kpis": [
       {
         "labelEn": "1st-round frontrunner (Marine Le Pen)",
@@ -1217,14 +1217,24 @@
   ],
   "news": [
     {
+      "id": "n_jan2_fasquelle_lisnard",
+      "dateEn": "Jan 2, 2027",
+      "dateFr": "2 janv. 2027",
+      "source": "Parlons Politique / Le Figaro",
+      "titleEn": "Daniel Fasquelle, campaign treasurer for Bruno Retailleau, backs David Lisnard and sparks internal LR debate",
+      "titleFr": "Daniel Fasquelle, trésorier de la campagne de Bruno Retailleau, rallie David Lisnard et ravive les tensions au sein de LR",
+      "summaryEn": "In a major blow to Bruno Retailleau's campaign, LR vice-president and campaign treasurer Daniel Fasquelle announced his support for David Lisnard on January 2, pitting party member votes against surging poll numbers.",
+      "summaryFr": "Coup dur pour la campagne de Bruno Retailleau : le vice-président des Républicains et trésorier de campagne Daniel Fasquelle a annoncé son soutien à David Lisnard le 2 janvier, opposant le vote des militants aux dynamiques des sondages."
+    },
+    {
       "id": "n_jan2_campaign_resumption",
       "dateEn": "Jan 2, 2027",
       "dateFr": "2 janv. 2027",
-      "source": "Le Parisien / AFP",
-      "titleEn": "Presidential contenders resume active campaigning as electronic sponsorship filings open for 2027 race",
-      "titleFr": "Les prétendants à l'Élysée reprennent leur campagne active alors que s'ouvre la transmission électronique des parrainages",
-      "summaryEn": "As candidates resume their public schedules following the year-end break, the Constitutional Council officially opens electronic sponsorship filings on January 1, 2027, kicking off the final administrative sprint toward the March 5 deadlines.",
-      "summaryFr": "Alors que les candidats reprennent leurs agendas publics après la pause de fin d'année, le Conseil constitutionnel ouvre officiellement la transmission électronique des parrainages ce 1er janvier 2027, lançant le sprint administratif final vers l'échéance du 5 mars."
+      "source": "LCP / Le Parisien",
+      "titleEn": "Presidential campaign resumes as electronic sponsorship filings open and candidates unveil early January agendas",
+      "titleFr": "Reprise de la campagne présidentielle avec l'ouverture des parrainages électroniques et les agendas de rentrée",
+      "summaryEn": "As candidates resume active campaigning exactly 100 days before the April 11 first round, the Constitutional Council officially opens electronic sponsorship filings, while contenders set their early January meeting schedules.",
+      "summaryFr": "Alors que la campagne active reprend à exactement 100 jours du premier tour du 11 avril, le Conseil constitutionnel ouvre la transmission électronique des parrainages et les candidats dévoilent leurs agendas de rentrée."
     },
     {
       "id": "n_dec31_yearend_aggregate",
@@ -1304,20 +1314,20 @@
       "titleEn": "Candidates observe year-end holiday campaign pause as electoral logistics adjust to March 5 deadlines",
       "titleFr": "Les candidats marquent une pause de fin d'année tandis que la logistique électorale s'adapte au 5 mars",
       "summaryEn": "As major contenders pause public events for the holiday season, institutional observers note that shifting the election dates to April 11 and 25 accelerates vital administrative deadlines to March 5, 2027.",
-      "summaryFr": "Alors que les principaux prétendants marquent une pause publique pendant les fêtes, les observateurs rappellent que l'avancement du scrutin aux 11 et 25 avril rapproche les démarches administratives au 5 mars 2027."
-    },
-    {
-      "id": "n_dec24_deadlines_shifted",
-      "dateEn": "Dec 24, 2026",
-      "dateFr": "24 déc. 2026",
-      "source": "AFP / Ministère de l'Intérieur",
-      "titleEn": "Shift in 2027 election dates brings sponsorship and registration deadlines forward to March 5",
-      "titleFr": "L'avancement des dates de 2027 rapproche la clôture des parrainages et des inscriptions au 5 mars",
-      "summaryEn": "Following the Élysée's decision to move the presidential ballot to April 11 and 25, administrative deadlines including electoral list registrations and candidate sponsorship filings are officially brought forward to March 5, 2027.",
-      "summaryFr": "Suite à la décision de l'Élysée d'avancer le scrutin aux 11 et 25 avril, les délais administratifs, dont l'inscription sur les listes et le dépôt des parrainages, sont officiellement avancés au 5 mars 2027."
+      "summaryFr": "Alors que les principaux prétendants marquent une pause publique pendant les fêtes, les observateurs rappellent que l'avancement du scrutin aux 11 et 25 avril rapproche les délais administratifs au 5 mars 2027."
     }
   ],
   "factChecks": [
+    {
+      "id": "fc_jan2_fasquelle",
+      "dateEn": "Jan 2, 2027",
+      "dateFr": "2 janv. 2027",
+      "verdict": "TRUE",
+      "claimEn": "\"Daniel Fasquelle, campaign treasurer for Bruno Retailleau, officially announced his support for David Lisnard on January 2, 2027.\"",
+      "claimFr": "\"Daniel Fasquelle, trésorier de campagne de Bruno Retailleau, a officiellement annoncé son soutien à David Lisnard le 2 janvier 2027.\"",
+      "analysisEn": "True: The vice-president of Les Républicains and key organiser of Retailleau's campaign publicly shifted his backing to David Lisnard, triggering an intense internal debate over party legitimacy versus poll numbers.",
+      "analysisFr": "Vrai : Le vice-président des Républicains et cadre clé de la campagne de Retailleau a publiquement basculé son soutien vers David Lisnard, déclenchant un vif débat interne entre légitimité partisane et dynamiques de sondages."
+    },
     {
       "id": "fc_dec31_aggregate_lead",
       "dateEn": "Dec 31, 2026",
