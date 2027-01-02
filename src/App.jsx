@@ -13,34 +13,20 @@ import {
 const CONTACT_EMAIL = 'contact@elysee2027.eu';
 const FEEDBACK_ENDPOINT = ''; // e.g. 'https://formspree.io/f/yourFormId'
 
-// Default Oct 2026 – Jan 2027 series (overridden by data.pollingDynamics or
-// data.overview.dynamicsSeries in /data/election-2027.json; add Feb/Mar points there).
-const DEFAULT_DYNAMICS_SERIES = [
-  {
-    key: '2026-10',
-    labelEn: 'Oct 2026',
-    labelFr: 'Oct. 2026',
-    values: { lepen: 30.0, melenchon: 17.5, lisnard: 9.0, glucksmann: 11.5, philippe: 11.0 },
-  },
-  {
-    key: '2026-11',
-    labelEn: 'Nov 2026',
-    labelFr: 'Nov. 2026',
-    values: { lepen: 29.5, melenchon: 20.0, lisnard: 11.5, glucksmann: 10.5, philippe: 8.0 },
-  },
-  {
-    key: '2026-12',
-    labelEn: 'Dec 2026',
-    labelFr: 'Déc. 2026',
-    values: { lepen: 31.5, melenchon: 18.5, lisnard: 17.5, glucksmann: 11.2, philippe: 6.5 },
-  },
-  {
-    key: '2027-01',
-    labelEn: 'Jan 2027',
-    labelFr: 'Janv. 2027',
-    values: { lepen: 31.5, melenchon: 18.5, lisnard: 17.8, glucksmann: 11.2, philippe: 6.5 },
-  },
+// Dated poll observations (preferred: add to /data/election-2027.json as `pollingSeries`
+// or `overview.pollingSeries`). Each entry:
+// { date: 'YYYY-MM-DD', institute, n, moe?, values: { lepen, melenchon, lisnard, glucksmann, philippe } }
+const DEFAULT_POLL_SERIES = [
+  { date: '2026-11-05', institute: 'Ifop', n: 1400, values: { lepen: 29.5, melenchon: 19.0, lisnard: 10.5, glucksmann: 11.0, philippe: 9.0 } },
+  { date: '2026-11-18', institute: 'Ipsos', n: 1500, values: { lepen: 30.0, melenchon: 19.5, lisnard: 12.0, glucksmann: 10.5, philippe: 8.2 } },
+  { date: '2026-11-26', institute: 'OpinionWay', n: 1008, values: { lepen: 30.5, melenchon: 18.8, lisnard: 14.5, glucksmann: 11.0, philippe: 7.5 } },
+  { date: '2026-12-03', institute: 'Harris Int.', n: 1350, values: { lepen: 31.5, melenchon: 18.5, lisnard: 16.8, glucksmann: 11.2, philippe: 6.8 } },
+  { date: '2026-12-16', institute: 'Elabe', n: 1450, values: { lepen: 31.0, melenchon: 18.2, lisnard: 17.4, glucksmann: 11.0, philippe: 6.6 } },
+  { date: '2026-12-28', institute: 'Cluster17', n: 1600, values: { lepen: 31.8, melenchon: 18.6, lisnard: 17.9, glucksmann: 11.3, philippe: 6.4 } },
 ];
+
+const LOOKBACK_DAYS = 65; // ~2 months rolling back data; widens naturally as Feb/Mar polls arrive
+const HALF_LIFE_DAYS = 18; // recency weighting for rolling average
 
 const DYNAMICS_LINES = [
   { id: 'lepen', label: 'Marine Le Pen', color: '#1e3a8a' },
@@ -69,25 +55,100 @@ function normalizeDossierEntry(entry, fallbackText, fallbackStatus = 'pending') 
   };
 }
 
-function OverviewDynamicsChart({ series, isEn, onOpenEvolution }) {
+function computeRollingSeries(polls, lookbackDays = LOOKBACK_DAYS) {
+  const sorted = [...polls]
+    .filter((p) => p?.date && p?.values)
+    .sort((a, b) => new Date(a.date) - new Date(b.date));
+  if (!sorted.length) return [];
+
+  const latestMs = new Date(sorted[sorted.length - 1].date).getTime();
+  const cutoffMs = latestMs - lookbackDays * 86400000;
+  const windowed = sorted.filter((p) => new Date(p.date).getTime() >= cutoffMs);
+  const base = windowed.length >= 2 ? windowed : sorted;
+
+  const candidateIds = DYNAMICS_LINES.map((l) => l.id);
+
+  return base.map((anchor, idx) => {
+    const anchorMs = new Date(anchor.date).getTime();
+    const values = {};
+    const moe = {};
+
+    candidateIds.forEach((id) => {
+      let wSum = 0;
+      let valSum = 0;
+      let nEff = 0;
+
+      for (let i = 0; i <= idx; i += 1) {
+        const p = base[i];
+        const v = p.values?.[id];
+        if (typeof v !== 'number' || Number.isNaN(v)) continue;
+        const ageDays = Math.max(0, (anchorMs - new Date(p.date).getTime()) / 86400000);
+        const decay = Math.pow(0.5, ageDays / HALF_LIFE_DAYS);
+        const nWeight = p.n ? Math.sqrt(p.n / 1000) : 1;
+        const w = decay * nWeight;
+        wSum += w;
+        valSum += v * w;
+        nEff += (p.n || 1000) * decay;
+      }
+
+      if (wSum > 0) {
+        const avg = valSum / wSum;
+        values[id] = avg;
+        const pProp = Math.min(0.99, Math.max(0.01, avg / 100));
+        const ci95 = 1.96 * Math.sqrt((pProp * (1 - pProp)) / Math.max(400, nEff)) * 100;
+        moe[id] = anchor.moe ?? Math.min(3.5, Math.max(1.4, ci95));
+      }
+    });
+
+    return {
+      date: anchor.date,
+      ms: anchorMs,
+      institute: anchor.institute || '',
+      n: anchor.n || null,
+      rawValues: anchor.values,
+      values,
+      moe,
+    };
+  });
+}
+
+function formatShortDate(isoDate, isEn) {
+  const d = new Date(`${isoDate}T00:00:00Z`);
+  if (Number.isNaN(d.getTime())) return isoDate;
+  return d.toLocaleDateString(isEn ? 'en-GB' : 'fr-FR', {
+    day: 'numeric',
+    month: 'short',
+    timeZone: 'UTC',
+  });
+}
+
+function OverviewDynamicsChart({ polls, isEn, onOpenEvolution }) {
   const [visibleIds, setVisibleIds] = useState(DYNAMICS_LINES.map((l) => l.id));
+  const [bandId, setBandId] = useState('lepen');
+  const [showRawDots, setShowRawDots] = useState(true);
+
+  const series = computeRollingSeries(polls);
   const [activeIndex, setActiveIndex] = useState(Math.max(0, series.length - 1));
 
   useEffect(() => {
     setActiveIndex(Math.max(0, series.length - 1));
   }, [series.length]);
 
+  useEffect(() => {
+    if (!visibleIds.includes(bandId) && visibleIds.length) {
+      setBandId(visibleIds[0]);
+    }
+  }, [visibleIds, bandId]);
+
   const toggleLine = (id) => {
     setVisibleIds((prev) => {
-      if (prev.includes(id)) {
-        return prev.length > 1 ? prev.filter((x) => x !== id) : prev;
-      }
+      if (prev.includes(id)) return prev.length > 1 ? prev.filter((x) => x !== id) : prev;
       return [...prev, id];
     });
   };
 
   const width = 760;
-  const height = 240;
+  const height = 250;
   const padLeft = 44;
   const padRight = 20;
   const padTop = 18;
@@ -96,22 +157,52 @@ function OverviewDynamicsChart({ series, isEn, onOpenEvolution }) {
   const plotH = height - padTop - padBottom;
 
   const activeLines = DYNAMICS_LINES.filter((l) => visibleIds.includes(l.id));
-  const allVals = series.flatMap((pt) =>
-    activeLines.map((l) => Number(pt.values?.[l.id])).filter((v) => !Number.isNaN(v))
-  );
-  const maxVal = Math.max(36, Math.ceil((Math.max(...(allVals.length ? allVals : [35])) + 2) / 5) * 5);
-  const minVal = 0;
+  const minMs = series[0]?.ms ?? 0;
+  const maxMs = series[series.length - 1]?.ms ?? 1;
+  const spanMs = Math.max(1, maxMs - minMs);
 
-  const getX = (idx) =>
-    series.length === 1 ? padLeft + plotW / 2 : padLeft + (idx / (series.length - 1)) * plotW;
+  const getX = (ms) => padLeft + ((ms - minMs) / spanMs) * plotW;
+
+  const valsForScale = series.flatMap((pt) =>
+    activeLines.flatMap((l) => {
+      const v = pt.values?.[l.id];
+      const m = l.id === bandId ? pt.moe?.[l.id] || 0 : 0;
+      const raw = showRawDots ? pt.rawValues?.[l.id] : null;
+      return [v, v != null ? v + m : null, v != null ? v - m : null, raw].filter(
+        (n) => typeof n === 'number' && !Number.isNaN(n)
+      );
+    })
+  );
+  const maxVal = Math.min(
+    60,
+    Math.max(36, Math.ceil((Math.max(...(valsForScale.length ? valsForScale : [35])) + 2) / 5) * 5)
+  );
+  const minVal = 0;
   const getY = (val) => padTop + (1 - (val - minVal) / (maxVal - minVal)) * plotH;
 
   const yTicks = [0, 10, 20, 30, maxVal].filter((v, i, arr) => v <= maxVal && arr.indexOf(v) === i);
   const currentPoint = series[activeIndex] || series[series.length - 1];
-  const firstLabel = currentPoint ? (isEn ? series[0].labelEn : series[0].labelFr) : 'Oct 2026';
-  const lastLabel = currentPoint
-    ? (isEn ? series[series.length - 1].labelEn : series[series.length - 1].labelFr)
-    : 'Jan 2027';
+  const bandLine = DYNAMICS_LINES.find((l) => l.id === bandId);
+
+  const bandPoints = series
+    .map((pt) => {
+      const v = pt.values?.[bandId];
+      const m = pt.moe?.[bandId];
+      if (typeof v !== 'number' || typeof m !== 'number') return null;
+      return { x: getX(pt.ms), hi: getY(Math.min(100, v + m)), lo: getY(Math.max(0, v - m)) };
+    })
+    .filter(Boolean);
+
+  const bandPath =
+    bandPoints.length > 1
+      ? `M ${bandPoints.map((p) => `${p.x.toFixed(1)} ${p.hi.toFixed(1)}`).join(' L ')} ` +
+        `L ${[...bandPoints].reverse().map((p) => `${p.x.toFixed(1)} ${p.lo.toFixed(1)}`).join(' L ')} Z`
+      : '';
+
+  const tickIndices =
+    series.length <= 5
+      ? series.map((_, i) => i)
+      : [0, Math.floor((series.length - 1) / 2), series.length - 1];
 
   return (
     <section className="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm space-y-4">
@@ -119,13 +210,13 @@ function OverviewDynamicsChart({ series, isEn, onOpenEvolution }) {
         <div>
           <h3 className="text-xl font-extrabold text-slate-900">
             {isEn
-              ? '2027 presidential race — recent dynamics'
-              : 'Présidentielle 2027 — Dynamiques récentes'}
+              ? 'Current polling positions (rolling ~2-month window)'
+              : 'Positions actuelles (fenêtre glissante ~2 mois)'}
           </h3>
           <p className="text-xs text-slate-500 mt-0.5">
             {isEn
-              ? `Monthly first-round polling trajectory (${firstLabel} – ${lastLabel}; extends automatically as Feb & Mar waves are added).`
-              : `Trajectoire mensuelle du 1er tour (${firstLabel} – ${lastLabel} ; s’étend automatiquement aux vagues de fév. et mars).`}
+              ? `Recency-weighted average updated as polls release • As of ${currentPoint ? formatShortDate(currentPoint.date, true) : 'latest wave'} • Shaded band: ~95% MOE for ${bandLine?.label || ''}`
+              : `Moyenne pondérée par ancienneté mise à jour au fil des vagues • Au ${currentPoint ? formatShortDate(currentPoint.date, false) : 'dernière vague'} • Bande : marge d’erreur ~95 % (${bandLine?.label || ''})`}
           </p>
         </div>
         <button
@@ -138,32 +229,60 @@ function OverviewDynamicsChart({ series, isEn, onOpenEvolution }) {
         </button>
       </div>
 
-      {/* Candidate toggles */}
-      <div className="flex flex-wrap items-center gap-2">
-        {DYNAMICS_LINES.map((line) => {
-          const active = visibleIds.includes(line.id);
-          return (
-            <button
-              key={line.id}
-              type="button"
-              onClick={() => toggleLine(line.id)}
-              className={`inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-semibold border transition cursor-pointer ${
-                active
-                  ? 'bg-slate-900 text-white border-slate-900'
-                  : 'bg-white text-slate-500 border-slate-200 hover:bg-slate-50'
-              }`}
-            >
-              <span
-                className="w-2.5 h-2.5 rounded-full shrink-0"
-                style={{ backgroundColor: line.color }}
-              />
-              {line.label}
-            </button>
-          );
-        })}
+      {/* Candidate toggles + MOE band selector + raw poll dots */}
+      <div className="flex flex-wrap items-center justify-between gap-2">
+        <div className="flex flex-wrap items-center gap-2">
+          {DYNAMICS_LINES.map((line) => {
+            const active = visibleIds.includes(line.id);
+            const hasBand = bandId === line.id && active;
+            return (
+              <div key={line.id} className="inline-flex items-center gap-1">
+                <button
+                  type="button"
+                  onClick={() => toggleLine(line.id)}
+                  className={`inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-semibold border transition cursor-pointer ${
+                    active
+                      ? 'bg-slate-900 text-white border-slate-900'
+                      : 'bg-white text-slate-500 border-slate-200 hover:bg-slate-50'
+                  }`}
+                >
+                  <span
+                    className="w-2.5 h-2.5 rounded-full shrink-0"
+                    style={{ backgroundColor: line.color }}
+                  />
+                  {line.label}
+                </button>
+                {active && (
+                  <button
+                    type="button"
+                    onClick={() => setBandId(line.id)}
+                    title={isEn ? 'Show MOE band for this candidate' : 'Afficher la marge d’erreur'}
+                    className={`px-1.5 py-0.5 rounded text-[10px] font-mono border cursor-pointer ${
+                      hasBand
+                        ? 'bg-blue-50 text-blue-800 border-blue-300 font-bold'
+                        : 'text-slate-400 border-slate-200 hover:text-slate-700'
+                    }`}
+                  >
+                    ±MOE
+                  </button>
+                )}
+              </div>
+            );
+          })}
+        </div>
+
+        <label className="inline-flex items-center gap-1.5 text-xs text-slate-600 cursor-pointer">
+          <input
+            type="checkbox"
+            checked={showRawDots}
+            onChange={(e) => setShowRawDots(e.target.checked)}
+            className="rounded border-slate-300 text-blue-600"
+          />
+          {isEn ? 'Show individual polls' : 'Afficher chaque sondage'}
+        </label>
       </div>
 
-      {/* SVG Line Chart */}
+      {/* SVG Rolling Chart */}
       <div className="w-full overflow-x-auto">
         <svg
           viewBox={`0 0 ${width} ${height}`}
@@ -195,58 +314,41 @@ function OverviewDynamicsChart({ series, isEn, onOpenEvolution }) {
             );
           })}
 
-          {series.map((pt, idx) => {
-            const x = getX(idx);
-            const isActive = idx === activeIndex;
+          {bandPath && bandLine && (
+            <path d={bandPath} fill={bandLine.color} fillOpacity="0.14" stroke="none" />
+          )}
+
+          {tickIndices.map((idx) => {
+            const pt = series[idx];
+            if (!pt) return null;
             return (
-              <g
-                key={pt.key || idx}
-                className="cursor-pointer"
-                onMouseEnter={() => setActiveIndex(idx)}
-                onClick={() => setActiveIndex(idx)}
+              <text
+                key={pt.date}
+                x={getX(pt.ms)}
+                y={height - 10}
+                textAnchor="middle"
+                className="text-[11px] fill-slate-500 font-medium"
               >
-                <line
-                  x1={x}
-                  y1={padTop}
-                  x2={x}
-                  y2={padTop + plotH}
-                  stroke={isActive ? '#94a3b8' : 'transparent'}
-                  strokeWidth="1.5"
-                  strokeDasharray="4 3"
-                />
-                <text
-                  x={x}
-                  y={height - 10}
-                  textAnchor="middle"
-                  className={`text-[11px] font-medium ${
-                    isActive ? 'fill-slate-900 font-bold' : 'fill-slate-500'
-                  }`}
-                >
-                  {isEn ? pt.labelEn : pt.labelFr}
-                </text>
-              </g>
+                {formatShortDate(pt.date, isEn)}
+              </text>
             );
           })}
 
           {activeLines.map((line) => {
-            const coords = series
-              .map((pt, idx) => {
-                const raw = pt.values?.[line.id];
-                if (typeof raw !== 'number' || Number.isNaN(raw)) return null;
-                return { x: getX(idx), y: getY(raw), val: raw, idx };
-              })
-              .filter(Boolean);
+            const pts = series
+              .map((pt, idx) => ({ pt, idx, val: pt.values?.[line.id] }))
+              .filter((d) => typeof d.val === 'number' && !Number.isNaN(d.val));
+            if (!pts.length) return null;
 
-            if (coords.length === 0) return null;
-            const pathD = coords
-              .map((c, i) => `${i === 0 ? 'M' : 'L'} ${c.x.toFixed(1)} ${c.y.toFixed(1)}`)
+            const dPath = pts
+              .map((d, i) => `${i === 0 ? 'M' : 'L'} ${getX(d.pt.ms).toFixed(1)} ${getY(d.val).toFixed(1)}`)
               .join(' ');
 
             return (
               <g key={line.id}>
-                {coords.length > 1 && (
+                {pts.length > 1 && (
                   <path
-                    d={pathD}
+                    d={dPath}
                     fill="none"
                     stroke={line.color}
                     strokeWidth="2.5"
@@ -254,40 +356,54 @@ function OverviewDynamicsChart({ series, isEn, onOpenEvolution }) {
                     strokeLinejoin="round"
                   />
                 )}
-                {coords.map((c) => (
-                  <circle
-                    key={c.idx}
-                    cx={c.x}
-                    cy={c.y}
-                    r={c.idx === activeIndex ? 5.5 : 3.8}
-                    fill={line.color}
-                    stroke="#ffffff"
-                    strokeWidth="1.5"
-                  />
-                ))}
+                {showRawDots &&
+                  series.map((pt, idx) => {
+                    const raw = pt.rawValues?.[line.id];
+                    if (typeof raw !== 'number') return null;
+                    return (
+                      <circle
+                        key={`${line.id}-${pt.date}-${idx}`}
+                        cx={getX(pt.ms)}
+                        cy={getY(raw)}
+                        r={idx === activeIndex ? 5 : 3.2}
+                        fill={idx === activeIndex ? line.color : '#ffffff'}
+                        stroke={line.color}
+                        strokeWidth="1.8"
+                        className="cursor-pointer"
+                        onMouseEnter={() => setActiveIndex(idx)}
+                        onClick={() => setActiveIndex(idx)}
+                      />
+                    );
+                  })}
               </g>
             );
           })}
         </svg>
       </div>
 
-      {/* Selected month readout */}
+      {/* Selected poll / rolling readout */}
       {currentPoint && (
         <div className="flex flex-wrap items-center justify-between gap-2 bg-slate-50 border border-slate-200 rounded-xl px-4 py-2.5 text-xs">
           <span className="font-bold text-slate-800">
-            {isEn ? currentPoint.labelEn : currentPoint.labelFr}
+            {formatShortDate(currentPoint.date, isEn)}
+            {currentPoint.institute ? ` • ${currentPoint.institute}` : ''}
+            {currentPoint.n ? ` (n=${currentPoint.n})` : ''}
           </span>
           <div className="flex flex-wrap items-center gap-3">
             {activeLines.map((line) => {
               const val = currentPoint.values?.[line.id];
+              const m = currentPoint.moe?.[line.id];
               if (typeof val !== 'number') return null;
               return (
-                <span key={line.id} className="inline-flex items-center gap-1.5 font-mono text-slate-700">
+                <span key={line.id} className="inline-flex items-center gap-1 font-mono text-slate-700">
                   <span
                     className="w-2 h-2 rounded-full"
                     style={{ backgroundColor: line.color }}
                   />
                   {line.label.split(' ').slice(-1)[0]}: <strong>{val.toFixed(1)}%</strong>
+                  {typeof m === 'number' && (
+                    <span className="text-slate-400">±{m.toFixed(1)}</span>
+                  )}
                 </span>
               );
             })}
@@ -442,12 +558,12 @@ export default function App() {
   const overviewData = data.overview || {};
   const keyDynamics = overviewData.keyDynamics || [];
   const overviewKpis = overviewData.kpis || [];
-  const dynamicsSeries =
-    (Array.isArray(data.pollingDynamics) && data.pollingDynamics.length > 0
-      ? data.pollingDynamics
-      : Array.isArray(overviewData.dynamicsSeries) && overviewData.dynamicsSeries.length > 0
-      ? overviewData.dynamicsSeries
-      : DEFAULT_DYNAMICS_SERIES);
+  const pollingSeries =
+    Array.isArray(data.pollingSeries) && data.pollingSeries.length > 0
+      ? data.pollingSeries
+      : Array.isArray(overviewData.pollingSeries) && overviewData.pollingSeries.length > 0
+      ? overviewData.pollingSeries
+      : DEFAULT_POLL_SERIES;
 
   const institutionalPillars = [
     {
@@ -664,7 +780,7 @@ export default function App() {
             </section>
 
             <OverviewDynamicsChart
-              series={dynamicsSeries}
+              polls={pollingSeries}
               isEn={isEn}
               onOpenEvolution={() => {
                 setActiveTab('evolution');
