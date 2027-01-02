@@ -29,11 +29,11 @@ const LOOKBACK_DAYS = 65; // ~2 months rolling back data; widens naturally as Fe
 const HALF_LIFE_DAYS = 18; // recency weighting for rolling average
 
 const DYNAMICS_LINES = [
-  { id: 'lepen', label: 'Marine Le Pen', color: '#1e3a8a' },
-  { id: 'melenchon', label: 'Jean-Luc Mélenchon', color: '#dc2626' },
-  { id: 'lisnard', label: 'David Lisnard', color: '#0284c7' },
-  { id: 'glucksmann', label: 'Raphaël Glucksmann', color: '#e11d48' },
-  { id: 'philippe', label: 'Édouard Philippe', color: '#2563eb' },
+  { id: 'lepen', label: 'Marine Le Pen', shortLabel: 'Le Pen', color: '#1e3a8a' },
+  { id: 'melenchon', label: 'Jean-Luc Mélenchon', shortLabel: Mélenchon', color: '#dc2626' },
+  { id: 'lisnard', label: 'David Lisnard', shorrtLabel: 'Lisnard', color: '#0284c7' },
+  { id: 'glucksmann', label: 'Raphaël Glucksmann', shortLabel: 'Glucksmann', color: '#e11d48' },
+  { id: 'philippe', label: 'Édouard Philippe', shortLabel 'Philippe', color: '#2563eb' },
 ];
 
 function getCandidateDossier(candidate, isEn) {
