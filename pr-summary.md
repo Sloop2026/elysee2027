@@ -1,4 +1,4 @@
-- Updated meta date to January 1, 2027 (`2027-01-01`).
-- Added year-end polling aggregate news item and updated overview headlines and leads for the January 1, 2027 transition.
-- Added verified fact-check regarding historical baseline poll leads heading into the 2027 election year.
-- Maintained 4-column polling matrix and Odoxa statutory tracking across runoffs and scenarios.
+- Updated observatory metadata and display dates to January 2, 2027 (`meta.lastUpdated`: "2027-01-02").
+- Added a new news entry regarding the resumption of active campaign schedules and the official opening of electronic sponsorship transmission via FranceConnect+ as of January 1, 2027.
+- Reaffirmed the 4-column first-round polling matrix (`pollTable`) and institute entries (`institutes`) featuring the latest December baseline survey waves from Ifop, OpinionWay, Cluster17, Toluna Harris Interactive, and Odoxa.
+- Maintained complete cross-section consistency across overview KPIs, runoff matchups, scenarios, and candidate files heading into the accelerated March 5, 2027 administrative deadlines.

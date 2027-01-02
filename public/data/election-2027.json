@@ -1,8 +1,8 @@
 {
   "meta": {
-    "lastUpdated": "2027-01-01",
-    "displayDateEn": "January 1, 2027",
-    "displayDateFr": "1 janvier 2027",
+    "lastUpdated": "2027-01-02",
+    "displayDateEn": "January 2, 2027",
+    "displayDateFr": "2 janvier 2027",
     "electionRound1": "2027-04-11",
     "electionRound2": "2027-04-25",
     "sources": [
@@ -16,12 +16,12 @@
     ]
   },
   "overview": {
-    "headlineEn": "Year-end aggregates confirm Marine Le Pen leading at 31% as right-wing convergence talks between David Lisnard and Bruno Retailleau intensify ahead of March 5 deadlines",
-    "headlineFr": "Les agrégateurs de fin d'année confirment Marine Le Pen en tête à 31 % alors que les pourparlers de convergence entre David Lisnard et Bruno Retailleau s'intensifient avant le 5 mars",
-    "leadParagraph1En": "As France enters 2027 following the official decree moving the presidential election to April 11 and April 25, candidates and political parties are recalibrating their strategies for the accelerated March 5 sponsorship and registration deadlines.",
-    "leadParagraph1Fr": "Alors que la France entre en 2027 suite au décret officiel avançant l'élection aux 11 et 25 avril, les candidats et partis politiques recalibrent leurs stratégies en vue de l'échéance accélérée du 5 mars pour les parrainages et inscriptions.",
-    "leadParagraph2En": "Year-end polling aggregates confirm Marine Le Pen leading the first round at 31%, with Jean-Luc Mélenchon (18–19%) and David Lisnard (17–18%) locked in a tight race for second place, amplified by right-wing consolidation appeals from Jean-Louis Thiériot and Bruno Retailleau.",
-    "leadParagraph2Fr": "Les agrégateurs de sondages de fin d'année confirment Marine Le Pen en tête du premier tour à 31 %, tandis que Jean-Luc Mélenchon (18–19 %) et David Lisnard (17–18 %) se livrent un duel serré pour la deuxième place, amplifié par les appels au rassemblement de Jean-Louis Thiériot et Bruno Retailleau.",
+    "headlineEn": "Campaigns resume for 2027 as electronic sponsorship filings open and year-end aggregates confirm Marine Le Pen leading at 31%",
+    "headlineFr": "Reprise de la campagne pour 2027 avec l'ouverture des parrainages électroniques et des agrégateurs confirmant Marine Le Pen en tête à 31 %",
+    "leadParagraph1En": "As France enters January 2027 following the official decree moving the presidential election to April 11 and April 25, candidates and political parties are resuming active schedules ahead of the accelerated March 5 sponsorship and registration deadlines.",
+    "leadParagraph1Fr": "Alors que la France entre en janvier 2027 suite au décret officiel avançant l'élection aux 11 et 25 avril, les candidats et partis politiques reprennent leurs agendas actifs en vue de l'échéance accélérée du 5 mars pour les parrainages et inscriptions.",
+    "leadParagraph2En": "Polling aggregates confirm Marine Le Pen leading the first round at 31%, with Jean-Luc Mélenchon (18–19%) and David Lisnard (17–18%) locked in a tight race for second place, amplified by right-wing consolidation appeals from Jean-Louis Thiériot and Bruno Retailleau.",
+    "leadParagraph2Fr": "Les agrégateurs de sondages confirment Marine Le Pen en tête du premier tour à 31 %, tandis que Jean-Luc Mélenchon (18–19 %) et David Lisnard (17–18 %) se livrent un duel serré pour la deuxième place, amplifié par les appels au rassemblement de Jean-Louis Thiériot et Bruno Retailleau.",
     "kpis": [
       {
         "labelEn": "1st-round frontrunner (Marine Le Pen)",
@@ -1127,7 +1127,7 @@
         "immigration": {
           "status": "reported",
           "text": "Fin du droit du sol automatique, délai de carence de 5 ans et encadrement strict de l'AME.",
-          "source": "MonVote2027 (2026)"
+          "source": "MonVote2027 / Votons-2027"
         },
         "constitutional": {
           "status": "reported",
@@ -1217,6 +1217,16 @@
   ],
   "news": [
     {
+      "id": "n_jan2_campaign_resumption",
+      "dateEn": "Jan 2, 2027",
+      "dateFr": "2 janv. 2027",
+      "source": "Le Parisien / AFP",
+      "titleEn": "Presidential contenders resume active campaigning as electronic sponsorship filings open for 2027 race",
+      "titleFr": "Les prétendants à l'Élysée reprennent leur campagne active alors que s'ouvre la transmission électronique des parrainages",
+      "summaryEn": "As candidates resume their public schedules following the year-end break, the Constitutional Council officially opens electronic sponsorship filings on January 1, 2027, kicking off the final administrative sprint toward the March 5 deadlines.",
+      "summaryFr": "Alors que les candidats reprennent leurs agendas publics après la pause de fin d'année, le Conseil constitutionnel ouvre officiellement la transmission électronique des parrainages ce 1er janvier 2027, lançant le sprint administratif final vers l'échéance du 5 mars."
+    },
+    {
       "id": "n_dec31_yearend_aggregate",
       "dateEn": "Dec 31, 2026",
       "dateFr": "31 déc. 2026",
@@ -1305,16 +1315,6 @@
       "titleFr": "L'avancement des dates de 2027 rapproche la clôture des parrainages et des inscriptions au 5 mars",
       "summaryEn": "Following the Élysée's decision to move the presidential ballot to April 11 and 25, administrative deadlines including electoral list registrations and candidate sponsorship filings are officially brought forward to March 5, 2027.",
       "summaryFr": "Suite à la décision de l'Élysée d'avancer le scrutin aux 11 et 25 avril, les délais administratifs, dont l'inscription sur les listes et le dépôt des parrainages, sont officiellement avancés au 5 mars 2027."
-    },
-    {
-      "id": "n_dec23_election_dates_official",
-      "dateEn": "Dec 23, 2026",
-      "dateFr": "23 déc. 2026",
-      "source": "Élysée / AFP / Reuters",
-      "titleEn": "France officially brings forward 2027 presidential election to April 11 and 25",
-      "titleFr": "La France avance officiellement l'élection présidentielle de 2027 aux 11 et 25 avril",
-      "summaryEn": "Announced by the Élysée on December 23, 2026, the presidential election dates are moved forward by one week to prevent holding the runoff immediately after the May 1 Labor Day demonstrations.",
-      "summaryFr": "Annoncé par l'Élysée le 23 décembre 2026, le scrutin présidentiel est avancé d'une semaine afin d'éviter de tenir le second tour au lendemain des mobilisations du 1er-Mai."
     }
   ],
   "factChecks": [
