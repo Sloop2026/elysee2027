@@ -1,4 +1,4 @@
-- Updated observatory metadata and display dates to January 2, 2027 (`meta.lastUpdated`: "2027-01-02").
-- Added a new news entry regarding the resumption of active campaign schedules and the official opening of electronic sponsorship transmission via FranceConnect+ as of January 1, 2027.
-- Reaffirmed the 4-column first-round polling matrix (`pollTable`) and institute entries (`institutes`) featuring the latest December baseline survey waves from Ifop, OpinionWay, Cluster17, Toluna Harris Interactive, and Odoxa.
-- Maintained complete cross-section consistency across overview KPIs, runoff matchups, scenarios, and candidate files heading into the accelerated March 5, 2027 administrative deadlines.
+- **Overview**: Updated headline and lead paragraphs to reflect the official campaign resumption and Daniel Fasquelle's high-profile defection from Bruno Retailleau to David Lisnard on January 2, 2027.
+- **News**: Added two new news items for January 2, 2027: Daniel Fasquelle's switch to David Lisnard and the opening of electronic sponsorship filings 100 days ahead of the April 11 first round.
+- **Fact-Checks**: Added a new fact-check verifying Daniel Fasquelle's endorsement shift within Les Républicains.
+- **Meta**: Updated `meta.lastUpdated`, `meta.displayDateEn`, and `meta.displayDateFr` to January 2, 2027.
